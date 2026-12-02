@@ -1,0 +1,74 @@
+{
+	"name": "musculos",
+	"skinFile": "musculos.png",
+	"colorFile": "musculos.gif",
+	"title": "Prancha básica para visão de musculos",
+	"scale":1,	
+	"toolbars": [
+		    {
+			"name": "tools",
+			"tools": [
+				{
+					"name": "annotation",
+					"icon": "annotation.png",
+					"action": "place"
+				},
+				{
+					"name": "remove",
+					"icon": "trash.png",
+					"action": "place"
+				}
+			]
+		},
+		{
+			"name": "symptoms",
+			"tools": [
+				{
+					"name": "fever",
+					"icon": "febre.png",
+					"action": "place"
+				}
+			]
+		},
+		{
+			"name": "treatment",
+			"tools": [
+				{
+					"name": "medicament",
+					"icon": "comprimido.png",
+					"action": "place"
+				},
+				{
+					"name": "oil",
+					"icon": "unguento.png",
+					"action": "place"
+				}
+			]
+		}
+	],
+	"actions": [
+		{
+			"event": "click",
+			"action": "load",
+			"param": "$reference"
+		},
+		{
+			"event": "place",
+			"toolbar": "symptom",
+			"action": "getIDC",
+			"param": "$tool"
+		},
+		{
+			"event": "place",
+			"toolbar": "agent",
+			"action": "getIDC",
+			"param": "$tool"
+		},
+		{
+			"event": "place",
+			"toolbar": "treatment",
+			"action": "getProc",
+			"param": "$tool"
+		}
+	]
+}

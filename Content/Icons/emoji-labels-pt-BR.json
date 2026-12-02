@@ -1,0 +1,7166 @@
+{
+	"😀": {
+		"nome": "Rosto sorridente",
+		"palavras": "feliz, alegria, sorriso, contente, felicidade"
+	},
+	"😁": {
+		"nome": "Rosto sorridente mostrando os dentes",
+		"palavras": "sorriso, felicidade, contente, alegria"
+	},
+	"😂": {
+		"nome": "Rosto chorando de rir",
+		"palavras": "rir, gargalhada, lágrimas de alegria, engraçado, humor"
+	},
+	"🤣": {
+		"nome": "Rosto rolando de rir",
+		"palavras": "rir muito, gargalhada, comédia, morrer de rir"
+	},
+	"😃": {
+		"nome": "Rosto sorridente de boca aberta",
+		"palavras": "feliz, alegria, sorriso, entusiasmo"
+	},
+	"😄": {
+		"nome": "Rosto sorridente com olhos felizes",
+		"palavras": "feliz, alegria, sorriso, contente"
+	},
+	"😅": {
+		"nome": "Rosto sorridente com suor",
+		"palavras": "alívio, nervosismo, constrangimento, ufa, calor"
+	},
+	"😆": {
+		"nome": "Rosto rindo de olhos fechados",
+		"palavras": "gargalhada, rir, alegria, diversão"
+	},
+	"😉": {
+		"nome": "Rosto piscando",
+		"palavras": "piscadela, brincadeira, cumplicidade, flerte"
+	},
+	"😊": {
+		"nome": "Rosto sorridente com olhos fechados",
+		"palavras": "felicidade, carinho, satisfação, gratidão"
+	},
+	"😋": {
+		"nome": "Rosto saboreando comida",
+		"palavras": "delicioso, fome, gostoso, língua, comida"
+	},
+	"😎": {
+		"nome": "Rosto com óculos escuros",
+		"palavras": "legal, estiloso, tranquilo, sol, confiança"
+	},
+	"😍": {
+		"nome": "Rosto com olhos de coração",
+		"palavras": "amor, paixão, apaixonado, encantado, admiração"
+	},
+	"😘": {
+		"nome": "Rosto mandando beijo",
+		"palavras": "beijo, carinho, amor, flerte, afeto"
+	},
+	"😗": {
+		"nome": "Rosto dando beijo",
+		"palavras": "beijo, carinho, amor, afeto"
+	},
+	"😙": {
+		"nome": "Rosto dando beijo com olhos sorridentes",
+		"palavras": "beijo, carinho, amor, felicidade"
+	},
+	"😚": {
+		"nome": "Rosto dando beijo de olhos fechados",
+		"palavras": "beijo, carinho, amor, ternura"
+	},
+	"☺": {
+		"nome": "Branco sorridente rosto",
+		"palavras": "branco sorridente rosto, emoji, U+263A"
+	},
+	"🙂": {
+		"nome": "Rosto levemente sorridente",
+		"palavras": "sorriso, simpatia, cordialidade, felicidade"
+	},
+	"🤗": {
+		"nome": "Rosto oferecendo abraço",
+		"palavras": "abraço, carinho, afeto, acolhimento"
+	},
+	"🤔": {
+		"nome": "Rosto pensativo",
+		"palavras": "pensar, dúvida, reflexão, questionamento, ideia"
+	},
+	"😐": {
+		"nome": "Rosto neutro",
+		"palavras": "indiferença, sem reação, neutro"
+	},
+	"😑": {
+		"nome": "Rosto sem expressão",
+		"palavras": "irritação, cansaço, sem paciência"
+	},
+	"😶": {
+		"nome": "Rosto sem boca",
+		"palavras": "silêncio, sem palavras, segredo"
+	},
+	"🙄": {
+		"nome": "Rosto revirando os olhos",
+		"palavras": "impaciência, irritação, sarcasmo, descrença"
+	},
+	"😏": {
+		"nome": "Rosto com sorriso malicioso",
+		"palavras": "ironia, malícia, confiança, flerte, sarcasmo"
+	},
+	"😣": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F623"
+	},
+	"😥": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F625"
+	},
+	"😮": {
+		"nome": "Rosto com aberto boca",
+		"palavras": "rosto com aberto boca, emoji, U+1F62E"
+	},
+	"🤐": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F910"
+	},
+	"😯": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F62F"
+	},
+	"😪": {
+		"nome": "Rosto sonolento",
+		"palavras": "sono, cansado"
+	},
+	"😫": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F62B"
+	},
+	"😴": {
+		"nome": "Rosto dormindo",
+		"palavras": "sono, dormir, cansaço, descanso"
+	},
+	"😌": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F60C"
+	},
+	"🤓": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F913"
+	},
+	"😛": {
+		"nome": "Rosto com",
+		"palavras": "rosto com, emoji, U+1F61B"
+	},
+	"😜": {
+		"nome": "Rosto com piscando olho",
+		"palavras": "rosto com piscando olho, emoji, U+1F61C"
+	},
+	"😝": {
+		"nome": "Rosto com olhos",
+		"palavras": "rosto com olhos, emoji, U+1F61D"
+	},
+	"🤤": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F924"
+	},
+	"😒": {
+		"nome": "Rosto descontente",
+		"palavras": "desaprovação, tédio, irritação, desdém"
+	},
+	"😓": {
+		"nome": "Rosto com",
+		"palavras": "rosto com, emoji, U+1F613"
+	},
+	"😔": {
+		"nome": "Rosto pensativo e triste",
+		"palavras": "tristeza, decepção, reflexão, abatimento"
+	},
+	"😕": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F615"
+	},
+	"🙃": {
+		"nome": "Rosto de cabeça para baixo",
+		"palavras": "ironia, brincadeira, sarcasmo, bobagem"
+	},
+	"🤑": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F911"
+	},
+	"😲": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F632"
+	},
+	"☹": {
+		"nome": "Branco rosto",
+		"palavras": "branco rosto, emoji, U+2639"
+	},
+	"🙁": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F641"
+	},
+	"😖": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F616"
+	},
+	"😞": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F61E"
+	},
+	"😟": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F61F"
+	},
+	"😤": {
+		"nome": "Rosto com de",
+		"palavras": "rosto com de, emoji, U+1F624"
+	},
+	"😢": {
+		"nome": "Rosto chorando",
+		"palavras": "tristeza, choro, lágrima, pesar"
+	},
+	"😭": {
+		"nome": "Rosto chorando muito",
+		"palavras": "choro intenso, tristeza, desespero, emoção, lágrimas"
+	},
+	"😦": {
+		"nome": "Rosto com aberto boca",
+		"palavras": "rosto com aberto boca, emoji, U+1F626"
+	},
+	"😧": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F627"
+	},
+	"😨": {
+		"nome": "Rosto assustado",
+		"palavras": "medo, preocupação, susto, ansiedade"
+	},
+	"😩": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F629"
+	},
+	"😬": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F62C"
+	},
+	"😰": {
+		"nome": "Rosto ansioso com suor",
+		"palavras": "ansiedade, nervosismo, medo, preocupação"
+	},
+	"😱": {
+		"nome": "Rosto gritando de medo",
+		"palavras": "pavor, susto, choque, terror"
+	},
+	"😳": {
+		"nome": "Rosto corado",
+		"palavras": "vergonha, constrangimento, surpresa, timidez"
+	},
+	"😵": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F635"
+	},
+	"😡": {
+		"nome": "Rosto muito zangado",
+		"palavras": "raiva, irritação, fúria, bravo"
+	},
+	"😠": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F620"
+	},
+	"😇": {
+		"nome": "Sorridente rosto com",
+		"palavras": "sorridente rosto com, emoji, U+1F607"
+	},
+	"🤠": {
+		"nome": "Rosto com",
+		"palavras": "rosto com, emoji, U+1F920"
+	},
+	"🤡": {
+		"nome": "Rosto de palhaço",
+		"palavras": "palhaço, circo, ridículo, brincadeira"
+	},
+	"🤥": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F925"
+	},
+	"😷": {
+		"nome": "Rosto com máscara médica",
+		"palavras": "saúde, médico, doença, proteção"
+	},
+	"🤒": {
+		"nome": "Rosto com termômetro",
+		"palavras": "doente, febre, saúde"
+	},
+	"🤕": {
+		"nome": "Rosto com bandagem na cabeça",
+		"palavras": "machucado, ferimento, saúde"
+	},
+	"🤢": {
+		"nome": "Rosto enjoado",
+		"palavras": "náusea, mal-estar, nojo"
+	},
+	"🤧": {
+		"nome": "Rosto espirrando",
+		"palavras": "espirro, gripe, resfriado"
+	},
+	"😈": {
+		"nome": "Sorridente rosto com",
+		"palavras": "sorridente rosto com, emoji, U+1F608"
+	},
+	"👿": {
+		"nome": "Rosto zangado com chifres",
+		"palavras": "demônio, diabo, raiva, maldade"
+	},
+	"👹": {
+		"nome": "Ogro japonês",
+		"palavras": "monstro, folclore japonês, máscara"
+	},
+	"👺": {
+		"nome": "Tengu japonês",
+		"palavras": "folclore japonês, máscara, criatura"
+	},
+	"💀": {
+		"nome": "Caveira",
+		"palavras": "morte, perigo, humor sombrio, morrer de rir"
+	},
+	"☠": {
+		"nome": "Caveira e cruzossoS",
+		"palavras": "emoji, caveira e cruzossos"
+	},
+	"👻": {
+		"nome": "Fantasma",
+		"palavras": "fantasma, medo, Halloween, assombração"
+	},
+	"👽": {
+		"nome": "Alienígena",
+		"palavras": "extraterrestre, espaço, ET, ficção científica"
+	},
+	"👾": {
+		"nome": "Monstro alienígena pixelado",
+		"palavras": "videogame, espaço, criatura, jogo"
+	},
+	"🤖": {
+		"nome": "Rosto de robô",
+		"palavras": "robô, tecnologia, máquina, inteligência artificial"
+	},
+	"💩": {
+		"nome": "Cocô",
+		"palavras": "fezes, sujeira, porcaria, humor, cocô"
+	},
+	"😺": {
+		"nome": "Sorridente gato rosto com aberto boca",
+		"palavras": "sorridente gato rosto com aberto boca, emoji, U+1F63A"
+	},
+	"😸": {
+		"nome": "Sorridente gato rosto com olhos",
+		"palavras": "sorridente gato rosto com olhos, emoji, U+1F638"
+	},
+	"😹": {
+		"nome": "Gato rosto com lágrimas de alegria",
+		"palavras": "gato rosto com lágrimas de alegria, emoji, U+1F639"
+	},
+	"😻": {
+		"nome": "Sorridente gato rosto com olhos",
+		"palavras": "sorridente gato rosto com olhos, emoji, U+1F63B"
+	},
+	"😼": {
+		"nome": "Gato rosto com sorriso",
+		"palavras": "gato rosto com sorriso, emoji, U+1F63C"
+	},
+	"😽": {
+		"nome": "Beijando gato rosto com fechados olhos",
+		"palavras": "beijando gato rosto com fechados olhos, emoji, U+1F63D"
+	},
+	"🙀": {
+		"nome": "Gato rosto",
+		"palavras": "gato rosto, emoji, U+1F640"
+	},
+	"😿": {
+		"nome": "Chorando gato rosto",
+		"palavras": "chorando gato rosto, emoji, U+1F63F"
+	},
+	"😾": {
+		"nome": "Gato rosto",
+		"palavras": "gato rosto, emoji, U+1F63E"
+	},
+	"🙈": {
+		"nome": "Macaco",
+		"palavras": "macaco, emoji, U+1F648"
+	},
+	"🙉": {
+		"nome": "Macaco",
+		"palavras": "macaco, emoji, U+1F649"
+	},
+	"🙊": {
+		"nome": "Macaco",
+		"palavras": "macaco, emoji, U+1F64A"
+	},
+	"👦": {
+		"nome": "Menino",
+		"palavras": "menino, emoji, U+1F466"
+	},
+	"👦🏻": {
+		"nome": "Menino (pele clara)",
+		"palavras": "menino, emoji, U+1F466, pele clara, tom de pele"
+	},
+	"👦🏼": {
+		"nome": "Menino (pele clara média)",
+		"palavras": "menino, emoji, U+1F466, pele clara média, tom de pele"
+	},
+	"👦🏽": {
+		"nome": "Menino (pele morena média)",
+		"palavras": "menino, emoji, U+1F466, pele morena média, tom de pele"
+	},
+	"👦🏾": {
+		"nome": "Menino (pele morena escura)",
+		"palavras": "menino, emoji, U+1F466, pele morena escura, tom de pele"
+	},
+	"👦🏿": {
+		"nome": "Menino (pele escura)",
+		"palavras": "menino, emoji, U+1F466, pele escura, tom de pele"
+	},
+	"👧": {
+		"nome": "Menina",
+		"palavras": "menina, emoji, U+1F467"
+	},
+	"👧🏻": {
+		"nome": "Menina (pele clara)",
+		"palavras": "menina, emoji, U+1F467, pele clara, tom de pele"
+	},
+	"👧🏼": {
+		"nome": "Menina (pele clara média)",
+		"palavras": "menina, emoji, U+1F467, pele clara média, tom de pele"
+	},
+	"👧🏽": {
+		"nome": "Menina (pele morena média)",
+		"palavras": "menina, emoji, U+1F467, pele morena média, tom de pele"
+	},
+	"👧🏾": {
+		"nome": "Menina (pele morena escura)",
+		"palavras": "menina, emoji, U+1F467, pele morena escura, tom de pele"
+	},
+	"👧🏿": {
+		"nome": "Menina (pele escura)",
+		"palavras": "menina, emoji, U+1F467, pele escura, tom de pele"
+	},
+	"👨": {
+		"nome": "Homem",
+		"palavras": "homem, emoji, U+1F468"
+	},
+	"👨🏻": {
+		"nome": "Homem (pele clara)",
+		"palavras": "homem, emoji, U+1F468, pele clara, tom de pele"
+	},
+	"👨🏼": {
+		"nome": "Homem (pele clara média)",
+		"palavras": "homem, emoji, U+1F468, pele clara média, tom de pele"
+	},
+	"👨🏽": {
+		"nome": "Homem (pele morena média)",
+		"palavras": "homem, emoji, U+1F468, pele morena média, tom de pele"
+	},
+	"👨🏾": {
+		"nome": "Homem (pele morena escura)",
+		"palavras": "homem, emoji, U+1F468, pele morena escura, tom de pele"
+	},
+	"👨🏿": {
+		"nome": "Homem (pele escura)",
+		"palavras": "homem, emoji, U+1F468, pele escura, tom de pele"
+	},
+	"👩": {
+		"nome": "Mulher",
+		"palavras": "mulher, emoji, U+1F469"
+	},
+	"👩🏻": {
+		"nome": "Mulher (pele clara)",
+		"palavras": "mulher, emoji, U+1F469, pele clara, tom de pele"
+	},
+	"👩🏼": {
+		"nome": "Mulher (pele clara média)",
+		"palavras": "mulher, emoji, U+1F469, pele clara média, tom de pele"
+	},
+	"👩🏽": {
+		"nome": "Mulher (pele morena média)",
+		"palavras": "mulher, emoji, U+1F469, pele morena média, tom de pele"
+	},
+	"👩🏾": {
+		"nome": "Mulher (pele morena escura)",
+		"palavras": "mulher, emoji, U+1F469, pele morena escura, tom de pele"
+	},
+	"👩🏿": {
+		"nome": "Mulher (pele escura)",
+		"palavras": "mulher, emoji, U+1F469, pele escura, tom de pele"
+	},
+	"👴": {
+		"nome": "Homem",
+		"palavras": "homem, emoji, U+1F474"
+	},
+	"👴🏻": {
+		"nome": "Homem (pele clara)",
+		"palavras": "homem, emoji, U+1F474, pele clara, tom de pele"
+	},
+	"👴🏼": {
+		"nome": "Homem (pele clara média)",
+		"palavras": "homem, emoji, U+1F474, pele clara média, tom de pele"
+	},
+	"👴🏽": {
+		"nome": "Homem (pele morena média)",
+		"palavras": "homem, emoji, U+1F474, pele morena média, tom de pele"
+	},
+	"👴🏾": {
+		"nome": "Homem (pele morena escura)",
+		"palavras": "homem, emoji, U+1F474, pele morena escura, tom de pele"
+	},
+	"👴🏿": {
+		"nome": "Homem (pele escura)",
+		"palavras": "homem, emoji, U+1F474, pele escura, tom de pele"
+	},
+	"👵": {
+		"nome": "Mulher",
+		"palavras": "mulher, emoji, U+1F475"
+	},
+	"👵🏻": {
+		"nome": "Mulher (pele clara)",
+		"palavras": "mulher, emoji, U+1F475, pele clara, tom de pele"
+	},
+	"👵🏼": {
+		"nome": "Mulher (pele clara média)",
+		"palavras": "mulher, emoji, U+1F475, pele clara média, tom de pele"
+	},
+	"👵🏽": {
+		"nome": "Mulher (pele morena média)",
+		"palavras": "mulher, emoji, U+1F475, pele morena média, tom de pele"
+	},
+	"👵🏾": {
+		"nome": "Mulher (pele morena escura)",
+		"palavras": "mulher, emoji, U+1F475, pele morena escura, tom de pele"
+	},
+	"👵🏿": {
+		"nome": "Mulher (pele escura)",
+		"palavras": "mulher, emoji, U+1F475, pele escura, tom de pele"
+	},
+	"👶": {
+		"nome": "Bebê",
+		"palavras": "bebê, emoji, U+1F476"
+	},
+	"👶🏻": {
+		"nome": "Bebê (pele clara)",
+		"palavras": "bebê, emoji, U+1F476, pele clara, tom de pele"
+	},
+	"👶🏼": {
+		"nome": "Bebê (pele clara média)",
+		"palavras": "bebê, emoji, U+1F476, pele clara média, tom de pele"
+	},
+	"👶🏽": {
+		"nome": "Bebê (pele morena média)",
+		"palavras": "bebê, emoji, U+1F476, pele morena média, tom de pele"
+	},
+	"👶🏾": {
+		"nome": "Bebê (pele morena escura)",
+		"palavras": "bebê, emoji, U+1F476, pele morena escura, tom de pele"
+	},
+	"👶🏿": {
+		"nome": "Bebê (pele escura)",
+		"palavras": "bebê, emoji, U+1F476, pele escura, tom de pele"
+	},
+	"👼": {
+		"nome": "Bebê",
+		"palavras": "bebê, emoji, U+1F47C"
+	},
+	"👼🏻": {
+		"nome": "Bebê (pele clara)",
+		"palavras": "bebê, emoji, U+1F47C, pele clara, tom de pele"
+	},
+	"👼🏼": {
+		"nome": "Bebê (pele clara média)",
+		"palavras": "bebê, emoji, U+1F47C, pele clara média, tom de pele"
+	},
+	"👼🏽": {
+		"nome": "Bebê (pele morena média)",
+		"palavras": "bebê, emoji, U+1F47C, pele morena média, tom de pele"
+	},
+	"👼🏾": {
+		"nome": "Bebê (pele morena escura)",
+		"palavras": "bebê, emoji, U+1F47C, pele morena escura, tom de pele"
+	},
+	"👼🏿": {
+		"nome": "Bebê (pele escura)",
+		"palavras": "bebê, emoji, U+1F47C, pele escura, tom de pele"
+	},
+	"👮": {
+		"nome": "Policial",
+		"palavras": "polícia, segurança, autoridade"
+	},
+	"👮🏻": {
+		"nome": "Policial (pele clara)",
+		"palavras": "polícia, segurança, autoridade, pele clara, tom de pele"
+	},
+	"👮🏼": {
+		"nome": "Policial (pele clara média)",
+		"palavras": "polícia, segurança, autoridade, pele clara média, tom de pele"
+	},
+	"👮🏽": {
+		"nome": "Policial (pele morena média)",
+		"palavras": "polícia, segurança, autoridade, pele morena média, tom de pele"
+	},
+	"👮🏾": {
+		"nome": "Policial (pele morena escura)",
+		"palavras": "polícia, segurança, autoridade, pele morena escura, tom de pele"
+	},
+	"👮🏿": {
+		"nome": "Policial (pele escura)",
+		"palavras": "polícia, segurança, autoridade, pele escura, tom de pele"
+	},
+	"🕵": {
+		"nome": "Detetive",
+		"palavras": "investigação, investigação policial, mistério"
+	},
+	"🕵🏻": {
+		"nome": "Detetive (pele clara)",
+		"palavras": "investigação, investigação policial, mistério, pele clara, tom de pele"
+	},
+	"🕵🏼": {
+		"nome": "Detetive (pele clara média)",
+		"palavras": "investigação, investigação policial, mistério, pele clara média, tom de pele"
+	},
+	"🕵🏽": {
+		"nome": "Detetive (pele morena média)",
+		"palavras": "investigação, investigação policial, mistério, pele morena média, tom de pele"
+	},
+	"🕵🏾": {
+		"nome": "Detetive (pele morena escura)",
+		"palavras": "investigação, investigação policial, mistério, pele morena escura, tom de pele"
+	},
+	"🕵🏿": {
+		"nome": "Detetive (pele escura)",
+		"palavras": "investigação, investigação policial, mistério, pele escura, tom de pele"
+	},
+	"💂": {
+		"nome": "Guarda cerimonial",
+		"palavras": "guarda, segurança, sentinela"
+	},
+	"💂🏻": {
+		"nome": "Guarda cerimonial (pele clara)",
+		"palavras": "guarda, segurança, sentinela, pele clara, tom de pele"
+	},
+	"💂🏼": {
+		"nome": "Guarda cerimonial (pele clara média)",
+		"palavras": "guarda, segurança, sentinela, pele clara média, tom de pele"
+	},
+	"💂🏽": {
+		"nome": "Guarda cerimonial (pele morena média)",
+		"palavras": "guarda, segurança, sentinela, pele morena média, tom de pele"
+	},
+	"💂🏾": {
+		"nome": "Guarda cerimonial (pele morena escura)",
+		"palavras": "guarda, segurança, sentinela, pele morena escura, tom de pele"
+	},
+	"💂🏿": {
+		"nome": "Guarda cerimonial (pele escura)",
+		"palavras": "guarda, segurança, sentinela, pele escura, tom de pele"
+	},
+	"👷": {
+		"nome": "Trabalhador da construção",
+		"palavras": "obra, construção, capacete, profissão"
+	},
+	"👷🏻": {
+		"nome": "Trabalhador da construção (pele clara)",
+		"palavras": "obra, construção, capacete, profissão, pele clara, tom de pele"
+	},
+	"👷🏼": {
+		"nome": "Trabalhador da construção (pele clara média)",
+		"palavras": "obra, construção, capacete, profissão, pele clara média, tom de pele"
+	},
+	"👷🏽": {
+		"nome": "Trabalhador da construção (pele morena média)",
+		"palavras": "obra, construção, capacete, profissão, pele morena média, tom de pele"
+	},
+	"👷🏾": {
+		"nome": "Trabalhador da construção (pele morena escura)",
+		"palavras": "obra, construção, capacete, profissão, pele morena escura, tom de pele"
+	},
+	"👷🏿": {
+		"nome": "Trabalhador da construção (pele escura)",
+		"palavras": "obra, construção, capacete, profissão, pele escura, tom de pele"
+	},
+	"👳": {
+		"nome": "Homem com",
+		"palavras": "homem com, emoji, U+1F473"
+	},
+	"👳🏻": {
+		"nome": "Homem com (pele clara)",
+		"palavras": "homem com, emoji, U+1F473, pele clara, tom de pele"
+	},
+	"👳🏼": {
+		"nome": "Homem com (pele clara média)",
+		"palavras": "homem com, emoji, U+1F473, pele clara média, tom de pele"
+	},
+	"👳🏽": {
+		"nome": "Homem com (pele morena média)",
+		"palavras": "homem com, emoji, U+1F473, pele morena média, tom de pele"
+	},
+	"👳🏾": {
+		"nome": "Homem com (pele morena escura)",
+		"palavras": "homem com, emoji, U+1F473, pele morena escura, tom de pele"
+	},
+	"👳🏿": {
+		"nome": "Homem com (pele escura)",
+		"palavras": "homem com, emoji, U+1F473, pele escura, tom de pele"
+	},
+	"👱": {
+		"nome": "Pessoa com",
+		"palavras": "pessoa com, emoji, U+1F471"
+	},
+	"👱🏻": {
+		"nome": "Pessoa com (pele clara)",
+		"palavras": "pessoa com, emoji, U+1F471, pele clara, tom de pele"
+	},
+	"👱🏼": {
+		"nome": "Pessoa com (pele clara média)",
+		"palavras": "pessoa com, emoji, U+1F471, pele clara média, tom de pele"
+	},
+	"👱🏽": {
+		"nome": "Pessoa com (pele morena média)",
+		"palavras": "pessoa com, emoji, U+1F471, pele morena média, tom de pele"
+	},
+	"👱🏾": {
+		"nome": "Pessoa com (pele morena escura)",
+		"palavras": "pessoa com, emoji, U+1F471, pele morena escura, tom de pele"
+	},
+	"👱🏿": {
+		"nome": "Pessoa com (pele escura)",
+		"palavras": "pessoa com, emoji, U+1F471, pele escura, tom de pele"
+	},
+	"🎅": {
+		"nome": "Papai Noel",
+		"palavras": "Natal, presente, dezembro"
+	},
+	"🎅🏻": {
+		"nome": "Papai Noel (pele clara)",
+		"palavras": "Natal, presente, dezembro, pele clara, tom de pele"
+	},
+	"🎅🏼": {
+		"nome": "Papai Noel (pele clara média)",
+		"palavras": "Natal, presente, dezembro, pele clara média, tom de pele"
+	},
+	"🎅🏽": {
+		"nome": "Papai Noel (pele morena média)",
+		"palavras": "Natal, presente, dezembro, pele morena média, tom de pele"
+	},
+	"🎅🏾": {
+		"nome": "Papai Noel (pele morena escura)",
+		"palavras": "Natal, presente, dezembro, pele morena escura, tom de pele"
+	},
+	"🎅🏿": {
+		"nome": "Papai Noel (pele escura)",
+		"palavras": "Natal, presente, dezembro, pele escura, tom de pele"
+	},
+	"🤶": {
+		"nome": "Mamãe Noel",
+		"palavras": "Natal, presente, dezembro"
+	},
+	"🤶🏻": {
+		"nome": "Mamãe Noel (pele clara)",
+		"palavras": "Natal, presente, dezembro, pele clara, tom de pele"
+	},
+	"🤶🏼": {
+		"nome": "Mamãe Noel (pele clara média)",
+		"palavras": "Natal, presente, dezembro, pele clara média, tom de pele"
+	},
+	"🤶🏽": {
+		"nome": "Mamãe Noel (pele morena média)",
+		"palavras": "Natal, presente, dezembro, pele morena média, tom de pele"
+	},
+	"🤶🏾": {
+		"nome": "Mamãe Noel (pele morena escura)",
+		"palavras": "Natal, presente, dezembro, pele morena escura, tom de pele"
+	},
+	"🤶🏿": {
+		"nome": "Mamãe Noel (pele escura)",
+		"palavras": "Natal, presente, dezembro, pele escura, tom de pele"
+	},
+	"👸": {
+		"nome": "Princesa",
+		"palavras": "realeza, coroa, conto de fadas"
+	},
+	"👸🏻": {
+		"nome": "Princesa (pele clara)",
+		"palavras": "realeza, coroa, conto de fadas, pele clara, tom de pele"
+	},
+	"👸🏼": {
+		"nome": "Princesa (pele clara média)",
+		"palavras": "realeza, coroa, conto de fadas, pele clara média, tom de pele"
+	},
+	"👸🏽": {
+		"nome": "Princesa (pele morena média)",
+		"palavras": "realeza, coroa, conto de fadas, pele morena média, tom de pele"
+	},
+	"👸🏾": {
+		"nome": "Princesa (pele morena escura)",
+		"palavras": "realeza, coroa, conto de fadas, pele morena escura, tom de pele"
+	},
+	"👸🏿": {
+		"nome": "Princesa (pele escura)",
+		"palavras": "realeza, coroa, conto de fadas, pele escura, tom de pele"
+	},
+	"🤴": {
+		"nome": "Príncipe",
+		"palavras": "realeza, coroa, conto de fadas"
+	},
+	"🤴🏻": {
+		"nome": "Príncipe (pele clara)",
+		"palavras": "realeza, coroa, conto de fadas, pele clara, tom de pele"
+	},
+	"🤴🏼": {
+		"nome": "Príncipe (pele clara média)",
+		"palavras": "realeza, coroa, conto de fadas, pele clara média, tom de pele"
+	},
+	"🤴🏽": {
+		"nome": "Príncipe (pele morena média)",
+		"palavras": "realeza, coroa, conto de fadas, pele morena média, tom de pele"
+	},
+	"🤴🏾": {
+		"nome": "Príncipe (pele morena escura)",
+		"palavras": "realeza, coroa, conto de fadas, pele morena escura, tom de pele"
+	},
+	"🤴🏿": {
+		"nome": "Príncipe (pele escura)",
+		"palavras": "realeza, coroa, conto de fadas, pele escura, tom de pele"
+	},
+	"👰": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F470"
+	},
+	"👰🏻": {
+		"nome": "Com (pele clara)",
+		"palavras": "com, emoji, U+1F470, pele clara, tom de pele"
+	},
+	"👰🏼": {
+		"nome": "Com (pele clara média)",
+		"palavras": "com, emoji, U+1F470, pele clara média, tom de pele"
+	},
+	"👰🏽": {
+		"nome": "Com (pele morena média)",
+		"palavras": "com, emoji, U+1F470, pele morena média, tom de pele"
+	},
+	"👰🏾": {
+		"nome": "Com (pele morena escura)",
+		"palavras": "com, emoji, U+1F470, pele morena escura, tom de pele"
+	},
+	"👰🏿": {
+		"nome": "Com (pele escura)",
+		"palavras": "com, emoji, U+1F470, pele escura, tom de pele"
+	},
+	"🤵": {
+		"nome": "Homem",
+		"palavras": "homem, emoji, U+1F935"
+	},
+	"🤵🏻": {
+		"nome": "Homem (pele clara)",
+		"palavras": "homem, emoji, U+1F935, pele clara, tom de pele"
+	},
+	"🤵🏼": {
+		"nome": "Homem (pele clara média)",
+		"palavras": "homem, emoji, U+1F935, pele clara média, tom de pele"
+	},
+	"🤵🏽": {
+		"nome": "Homem (pele morena média)",
+		"palavras": "homem, emoji, U+1F935, pele morena média, tom de pele"
+	},
+	"🤵🏾": {
+		"nome": "Homem (pele morena escura)",
+		"palavras": "homem, emoji, U+1F935, pele morena escura, tom de pele"
+	},
+	"🤵🏿": {
+		"nome": "Homem (pele escura)",
+		"palavras": "homem, emoji, U+1F935, pele escura, tom de pele"
+	},
+	"🤰": {
+		"nome": "Mulher",
+		"palavras": "mulher, emoji, U+1F930"
+	},
+	"🤰🏻": {
+		"nome": "Mulher (pele clara)",
+		"palavras": "mulher, emoji, U+1F930, pele clara, tom de pele"
+	},
+	"🤰🏼": {
+		"nome": "Mulher (pele clara média)",
+		"palavras": "mulher, emoji, U+1F930, pele clara média, tom de pele"
+	},
+	"🤰🏽": {
+		"nome": "Mulher (pele morena média)",
+		"palavras": "mulher, emoji, U+1F930, pele morena média, tom de pele"
+	},
+	"🤰🏾": {
+		"nome": "Mulher (pele morena escura)",
+		"palavras": "mulher, emoji, U+1F930, pele morena escura, tom de pele"
+	},
+	"🤰🏿": {
+		"nome": "Mulher (pele escura)",
+		"palavras": "mulher, emoji, U+1F930, pele escura, tom de pele"
+	},
+	"👲": {
+		"nome": "Homem com",
+		"palavras": "homem com, emoji, U+1F472"
+	},
+	"👲🏻": {
+		"nome": "Homem com (pele clara)",
+		"palavras": "homem com, emoji, U+1F472, pele clara, tom de pele"
+	},
+	"👲🏼": {
+		"nome": "Homem com (pele clara média)",
+		"palavras": "homem com, emoji, U+1F472, pele clara média, tom de pele"
+	},
+	"👲🏽": {
+		"nome": "Homem com (pele morena média)",
+		"palavras": "homem com, emoji, U+1F472, pele morena média, tom de pele"
+	},
+	"👲🏾": {
+		"nome": "Homem com (pele morena escura)",
+		"palavras": "homem com, emoji, U+1F472, pele morena escura, tom de pele"
+	},
+	"👲🏿": {
+		"nome": "Homem com (pele escura)",
+		"palavras": "homem com, emoji, U+1F472, pele escura, tom de pele"
+	},
+	"🙍": {
+		"nome": "Pessoa",
+		"palavras": "pessoa, emoji, U+1F64D"
+	},
+	"🙍🏻": {
+		"nome": "Pessoa (pele clara)",
+		"palavras": "pessoa, emoji, U+1F64D, pele clara, tom de pele"
+	},
+	"🙍🏼": {
+		"nome": "Pessoa (pele clara média)",
+		"palavras": "pessoa, emoji, U+1F64D, pele clara média, tom de pele"
+	},
+	"🙍🏽": {
+		"nome": "Pessoa (pele morena média)",
+		"palavras": "pessoa, emoji, U+1F64D, pele morena média, tom de pele"
+	},
+	"🙍🏾": {
+		"nome": "Pessoa (pele morena escura)",
+		"palavras": "pessoa, emoji, U+1F64D, pele morena escura, tom de pele"
+	},
+	"🙍🏿": {
+		"nome": "Pessoa (pele escura)",
+		"palavras": "pessoa, emoji, U+1F64D, pele escura, tom de pele"
+	},
+	"🙎": {
+		"nome": "Pessoa com rosto",
+		"palavras": "pessoa com rosto, emoji, U+1F64E"
+	},
+	"🙎🏻": {
+		"nome": "Pessoa com rosto (pele clara)",
+		"palavras": "pessoa com rosto, emoji, U+1F64E, pele clara, tom de pele"
+	},
+	"🙎🏼": {
+		"nome": "Pessoa com rosto (pele clara média)",
+		"palavras": "pessoa com rosto, emoji, U+1F64E, pele clara média, tom de pele"
+	},
+	"🙎🏽": {
+		"nome": "Pessoa com rosto (pele morena média)",
+		"palavras": "pessoa com rosto, emoji, U+1F64E, pele morena média, tom de pele"
+	},
+	"🙎🏾": {
+		"nome": "Pessoa com rosto (pele morena escura)",
+		"palavras": "pessoa com rosto, emoji, U+1F64E, pele morena escura, tom de pele"
+	},
+	"🙎🏿": {
+		"nome": "Pessoa com rosto (pele escura)",
+		"palavras": "pessoa com rosto, emoji, U+1F64E, pele escura, tom de pele"
+	},
+	"🙅": {
+		"nome": "Rosto com não",
+		"palavras": "rosto com não, emoji, U+1F645"
+	},
+	"🙅🏻": {
+		"nome": "Rosto com não (pele clara)",
+		"palavras": "rosto com não, emoji, U+1F645, pele clara, tom de pele"
+	},
+	"🙅🏼": {
+		"nome": "Rosto com não (pele clara média)",
+		"palavras": "rosto com não, emoji, U+1F645, pele clara média, tom de pele"
+	},
+	"🙅🏽": {
+		"nome": "Rosto com não (pele morena média)",
+		"palavras": "rosto com não, emoji, U+1F645, pele morena média, tom de pele"
+	},
+	"🙅🏾": {
+		"nome": "Rosto com não (pele morena escura)",
+		"palavras": "rosto com não, emoji, U+1F645, pele morena escura, tom de pele"
+	},
+	"🙅🏿": {
+		"nome": "Rosto com não (pele escura)",
+		"palavras": "rosto com não, emoji, U+1F645, pele escura, tom de pele"
+	},
+	"🙆": {
+		"nome": "Rosto com",
+		"palavras": "rosto com, emoji, U+1F646"
+	},
+	"🙆🏻": {
+		"nome": "Rosto com (pele clara)",
+		"palavras": "rosto com, emoji, U+1F646, pele clara, tom de pele"
+	},
+	"🙆🏼": {
+		"nome": "Rosto com (pele clara média)",
+		"palavras": "rosto com, emoji, U+1F646, pele clara média, tom de pele"
+	},
+	"🙆🏽": {
+		"nome": "Rosto com (pele morena média)",
+		"palavras": "rosto com, emoji, U+1F646, pele morena média, tom de pele"
+	},
+	"🙆🏾": {
+		"nome": "Rosto com (pele morena escura)",
+		"palavras": "rosto com, emoji, U+1F646, pele morena escura, tom de pele"
+	},
+	"🙆🏿": {
+		"nome": "Rosto com (pele escura)",
+		"palavras": "rosto com, emoji, U+1F646, pele escura, tom de pele"
+	},
+	"💁": {
+		"nome": "Pessoa",
+		"palavras": "pessoa, emoji, U+1F481"
+	},
+	"💁🏻": {
+		"nome": "Pessoa (pele clara)",
+		"palavras": "pessoa, emoji, U+1F481, pele clara, tom de pele"
+	},
+	"💁🏼": {
+		"nome": "Pessoa (pele clara média)",
+		"palavras": "pessoa, emoji, U+1F481, pele clara média, tom de pele"
+	},
+	"💁🏽": {
+		"nome": "Pessoa (pele morena média)",
+		"palavras": "pessoa, emoji, U+1F481, pele morena média, tom de pele"
+	},
+	"💁🏾": {
+		"nome": "Pessoa (pele morena escura)",
+		"palavras": "pessoa, emoji, U+1F481, pele morena escura, tom de pele"
+	},
+	"💁🏿": {
+		"nome": "Pessoa (pele escura)",
+		"palavras": "pessoa, emoji, U+1F481, pele escura, tom de pele"
+	},
+	"🙋": {
+		"nome": "Pessoa mão",
+		"palavras": "pessoa mão, emoji, U+1F64B"
+	},
+	"🙋🏻": {
+		"nome": "Pessoa mão (pele clara)",
+		"palavras": "pessoa mão, emoji, U+1F64B, pele clara, tom de pele"
+	},
+	"🙋🏼": {
+		"nome": "Pessoa mão (pele clara média)",
+		"palavras": "pessoa mão, emoji, U+1F64B, pele clara média, tom de pele"
+	},
+	"🙋🏽": {
+		"nome": "Pessoa mão (pele morena média)",
+		"palavras": "pessoa mão, emoji, U+1F64B, pele morena média, tom de pele"
+	},
+	"🙋🏾": {
+		"nome": "Pessoa mão (pele morena escura)",
+		"palavras": "pessoa mão, emoji, U+1F64B, pele morena escura, tom de pele"
+	},
+	"🙋🏿": {
+		"nome": "Pessoa mão (pele escura)",
+		"palavras": "pessoa mão, emoji, U+1F64B, pele escura, tom de pele"
+	},
+	"🙇": {
+		"nome": "Pessoa",
+		"palavras": "pessoa, emoji, U+1F647"
+	},
+	"🙇🏻": {
+		"nome": "Pessoa (pele clara)",
+		"palavras": "pessoa, emoji, U+1F647, pele clara, tom de pele"
+	},
+	"🙇🏼": {
+		"nome": "Pessoa (pele clara média)",
+		"palavras": "pessoa, emoji, U+1F647, pele clara média, tom de pele"
+	},
+	"🙇🏽": {
+		"nome": "Pessoa (pele morena média)",
+		"palavras": "pessoa, emoji, U+1F647, pele morena média, tom de pele"
+	},
+	"🙇🏾": {
+		"nome": "Pessoa (pele morena escura)",
+		"palavras": "pessoa, emoji, U+1F647, pele morena escura, tom de pele"
+	},
+	"🙇🏿": {
+		"nome": "Pessoa (pele escura)",
+		"palavras": "pessoa, emoji, U+1F647, pele escura, tom de pele"
+	},
+	"🤦": {
+		"nome": "Pessoa levando a mão ao rosto",
+		"palavras": "frustração, vergonha, decepção, facepalm"
+	},
+	"🤦🏻": {
+		"nome": "Pessoa levando a mão ao rosto (pele clara)",
+		"palavras": "frustração, vergonha, decepção, facepalm, pele clara, tom de pele"
+	},
+	"🤦🏼": {
+		"nome": "Pessoa levando a mão ao rosto (pele clara média)",
+		"palavras": "frustração, vergonha, decepção, facepalm, pele clara média, tom de pele"
+	},
+	"🤦🏽": {
+		"nome": "Pessoa levando a mão ao rosto (pele morena média)",
+		"palavras": "frustração, vergonha, decepção, facepalm, pele morena média, tom de pele"
+	},
+	"🤦🏾": {
+		"nome": "Pessoa levando a mão ao rosto (pele morena escura)",
+		"palavras": "frustração, vergonha, decepção, facepalm, pele morena escura, tom de pele"
+	},
+	"🤦🏿": {
+		"nome": "Pessoa levando a mão ao rosto (pele escura)",
+		"palavras": "frustração, vergonha, decepção, facepalm, pele escura, tom de pele"
+	},
+	"🤷": {
+		"nome": "Pessoa dando de ombros",
+		"palavras": "não sei, dúvida, indiferença, tanto faz"
+	},
+	"🤷🏻": {
+		"nome": "Pessoa dando de ombros (pele clara)",
+		"palavras": "não sei, dúvida, indiferença, tanto faz, pele clara, tom de pele"
+	},
+	"🤷🏼": {
+		"nome": "Pessoa dando de ombros (pele clara média)",
+		"palavras": "não sei, dúvida, indiferença, tanto faz, pele clara média, tom de pele"
+	},
+	"🤷🏽": {
+		"nome": "Pessoa dando de ombros (pele morena média)",
+		"palavras": "não sei, dúvida, indiferença, tanto faz, pele morena média, tom de pele"
+	},
+	"🤷🏾": {
+		"nome": "Pessoa dando de ombros (pele morena escura)",
+		"palavras": "não sei, dúvida, indiferença, tanto faz, pele morena escura, tom de pele"
+	},
+	"🤷🏿": {
+		"nome": "Pessoa dando de ombros (pele escura)",
+		"palavras": "não sei, dúvida, indiferença, tanto faz, pele escura, tom de pele"
+	},
+	"💆": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F486"
+	},
+	"💆🏻": {
+		"nome": "Rosto (pele clara)",
+		"palavras": "rosto, emoji, U+1F486, pele clara, tom de pele"
+	},
+	"💆🏼": {
+		"nome": "Rosto (pele clara média)",
+		"palavras": "rosto, emoji, U+1F486, pele clara média, tom de pele"
+	},
+	"💆🏽": {
+		"nome": "Rosto (pele morena média)",
+		"palavras": "rosto, emoji, U+1F486, pele morena média, tom de pele"
+	},
+	"💆🏾": {
+		"nome": "Rosto (pele morena escura)",
+		"palavras": "rosto, emoji, U+1F486, pele morena escura, tom de pele"
+	},
+	"💆🏿": {
+		"nome": "Rosto (pele escura)",
+		"palavras": "rosto, emoji, U+1F486, pele escura, tom de pele"
+	},
+	"💇": {
+		"nome": "Pessoa cortando o cabelo",
+		"palavras": "cabeleireiro, salão, beleza, corte de cabelo"
+	},
+	"💇🏻": {
+		"nome": "Pessoa cortando o cabelo (pele clara)",
+		"palavras": "cabeleireiro, salão, beleza, corte de cabelo, pele clara, tom de pele"
+	},
+	"💇🏼": {
+		"nome": "Pessoa cortando o cabelo (pele clara média)",
+		"palavras": "cabeleireiro, salão, beleza, corte de cabelo, pele clara média, tom de pele"
+	},
+	"💇🏽": {
+		"nome": "Pessoa cortando o cabelo (pele morena média)",
+		"palavras": "cabeleireiro, salão, beleza, corte de cabelo, pele morena média, tom de pele"
+	},
+	"💇🏾": {
+		"nome": "Pessoa cortando o cabelo (pele morena escura)",
+		"palavras": "cabeleireiro, salão, beleza, corte de cabelo, pele morena escura, tom de pele"
+	},
+	"💇🏿": {
+		"nome": "Pessoa cortando o cabelo (pele escura)",
+		"palavras": "cabeleireiro, salão, beleza, corte de cabelo, pele escura, tom de pele"
+	},
+	"🚶": {
+		"nome": "Pessoa caminhando",
+		"palavras": "caminhada, andar, passeio, pedestre"
+	},
+	"🚶🏻": {
+		"nome": "Pessoa caminhando (pele clara)",
+		"palavras": "caminhada, andar, passeio, pedestre, pele clara, tom de pele"
+	},
+	"🚶🏼": {
+		"nome": "Pessoa caminhando (pele clara média)",
+		"palavras": "caminhada, andar, passeio, pedestre, pele clara média, tom de pele"
+	},
+	"🚶🏽": {
+		"nome": "Pessoa caminhando (pele morena média)",
+		"palavras": "caminhada, andar, passeio, pedestre, pele morena média, tom de pele"
+	},
+	"🚶🏾": {
+		"nome": "Pessoa caminhando (pele morena escura)",
+		"palavras": "caminhada, andar, passeio, pedestre, pele morena escura, tom de pele"
+	},
+	"🚶🏿": {
+		"nome": "Pessoa caminhando (pele escura)",
+		"palavras": "caminhada, andar, passeio, pedestre, pele escura, tom de pele"
+	},
+	"🏃": {
+		"nome": "Pessoa correndo",
+		"palavras": "corrida, correr, exercício, esporte"
+	},
+	"🏃🏻": {
+		"nome": "Pessoa correndo (pele clara)",
+		"palavras": "corrida, correr, exercício, esporte, pele clara, tom de pele"
+	},
+	"🏃🏼": {
+		"nome": "Pessoa correndo (pele clara média)",
+		"palavras": "corrida, correr, exercício, esporte, pele clara média, tom de pele"
+	},
+	"🏃🏽": {
+		"nome": "Pessoa correndo (pele morena média)",
+		"palavras": "corrida, correr, exercício, esporte, pele morena média, tom de pele"
+	},
+	"🏃🏾": {
+		"nome": "Pessoa correndo (pele morena escura)",
+		"palavras": "corrida, correr, exercício, esporte, pele morena escura, tom de pele"
+	},
+	"🏃🏿": {
+		"nome": "Pessoa correndo (pele escura)",
+		"palavras": "corrida, correr, exercício, esporte, pele escura, tom de pele"
+	},
+	"💃": {
+		"nome": "Mulher dançando",
+		"palavras": "dança, festa, música"
+	},
+	"💃🏻": {
+		"nome": "Mulher dançando (pele clara)",
+		"palavras": "dança, festa, música, pele clara, tom de pele"
+	},
+	"💃🏼": {
+		"nome": "Mulher dançando (pele clara média)",
+		"palavras": "dança, festa, música, pele clara média, tom de pele"
+	},
+	"💃🏽": {
+		"nome": "Mulher dançando (pele morena média)",
+		"palavras": "dança, festa, música, pele morena média, tom de pele"
+	},
+	"💃🏾": {
+		"nome": "Mulher dançando (pele morena escura)",
+		"palavras": "dança, festa, música, pele morena escura, tom de pele"
+	},
+	"💃🏿": {
+		"nome": "Mulher dançando (pele escura)",
+		"palavras": "dança, festa, música, pele escura, tom de pele"
+	},
+	"🕺": {
+		"nome": "Homem dançando",
+		"palavras": "homem dançando, emoji, U+1F57A"
+	},
+	"🕺🏻": {
+		"nome": "Homem dançando (pele clara)",
+		"palavras": "homem dançando, emoji, U+1F57A, pele clara, tom de pele"
+	},
+	"🕺🏼": {
+		"nome": "Homem dançando (pele clara média)",
+		"palavras": "homem dançando, emoji, U+1F57A, pele clara média, tom de pele"
+	},
+	"🕺🏽": {
+		"nome": "Homem dançando (pele morena média)",
+		"palavras": "homem dançando, emoji, U+1F57A, pele morena média, tom de pele"
+	},
+	"🕺🏾": {
+		"nome": "Homem dançando (pele morena escura)",
+		"palavras": "homem dançando, emoji, U+1F57A, pele morena escura, tom de pele"
+	},
+	"🕺🏿": {
+		"nome": "Homem dançando (pele escura)",
+		"palavras": "homem dançando, emoji, U+1F57A, pele escura, tom de pele"
+	},
+	"👯": {
+		"nome": "Mulher com",
+		"palavras": "mulher com, emoji, U+1F46F"
+	},
+	"🕴": {
+		"nome": "Homem",
+		"palavras": "homem, emoji, U+1F574"
+	},
+	"🗣": {
+		"nome": "Falando",
+		"palavras": "falando, emoji, U+1F5E3"
+	},
+	"👤": {
+		"nome": "Silhueta de pessoa",
+		"palavras": "perfil, usuário, pessoa, conta"
+	},
+	"👥": {
+		"nome": "Silhuetas de pessoas",
+		"palavras": "grupo, usuários, pessoas, perfil"
+	},
+	"🤺": {
+		"nome": "Pessoa praticando esgrima",
+		"palavras": "esgrima, esporte, duelo"
+	},
+	"🏇": {
+		"nome": "Cavalo",
+		"palavras": "cavalo, emoji, U+1F3C7"
+	},
+	"⛷": {
+		"nome": "Pessoa esquiando",
+		"palavras": "esqui, neve, esporte de inverno"
+	},
+	"🏂": {
+		"nome": "Pessoa praticando snowboard",
+		"palavras": "snowboard, neve, esporte de inverno"
+	},
+	"🏌": {
+		"nome": "Pessoa jogando golfe",
+		"palavras": "golfe, esporte, taco"
+	},
+	"🏄": {
+		"nome": "Pessoa surfando",
+		"palavras": "surfe, praia, onda, esporte"
+	},
+	"🏄🏻": {
+		"nome": "Pessoa surfando (pele clara)",
+		"palavras": "surfe, praia, onda, esporte, pele clara, tom de pele"
+	},
+	"🏄🏼": {
+		"nome": "Pessoa surfando (pele clara média)",
+		"palavras": "surfe, praia, onda, esporte, pele clara média, tom de pele"
+	},
+	"🏄🏽": {
+		"nome": "Pessoa surfando (pele morena média)",
+		"palavras": "surfe, praia, onda, esporte, pele morena média, tom de pele"
+	},
+	"🏄🏾": {
+		"nome": "Pessoa surfando (pele morena escura)",
+		"palavras": "surfe, praia, onda, esporte, pele morena escura, tom de pele"
+	},
+	"🏄🏿": {
+		"nome": "Pessoa surfando (pele escura)",
+		"palavras": "surfe, praia, onda, esporte, pele escura, tom de pele"
+	},
+	"🚣": {
+		"nome": "Pessoa remando em barco",
+		"palavras": "remo, barco, água, esporte"
+	},
+	"🚣🏻": {
+		"nome": "Pessoa remando em barco (pele clara)",
+		"palavras": "remo, barco, água, esporte, pele clara, tom de pele"
+	},
+	"🚣🏼": {
+		"nome": "Pessoa remando em barco (pele clara média)",
+		"palavras": "remo, barco, água, esporte, pele clara média, tom de pele"
+	},
+	"🚣🏽": {
+		"nome": "Pessoa remando em barco (pele morena média)",
+		"palavras": "remo, barco, água, esporte, pele morena média, tom de pele"
+	},
+	"🚣🏾": {
+		"nome": "Pessoa remando em barco (pele morena escura)",
+		"palavras": "remo, barco, água, esporte, pele morena escura, tom de pele"
+	},
+	"🚣🏿": {
+		"nome": "Pessoa remando em barco (pele escura)",
+		"palavras": "remo, barco, água, esporte, pele escura, tom de pele"
+	},
+	"🏊": {
+		"nome": "Pessoa nadando",
+		"palavras": "pessoa nadando, emoji, símbolo"
+	},
+	"🏊🏻": {
+		"nome": "Pessoa nadando (pele clara)",
+		"palavras": "pessoa nadando, emoji, símbolo, pele clara, tom de pele"
+	},
+	"🏊🏼": {
+		"nome": "Pessoa nadando (pele clara média)",
+		"palavras": "pessoa nadando, emoji, símbolo, pele clara média, tom de pele"
+	},
+	"🏊🏽": {
+		"nome": "Pessoa nadando (pele morena média)",
+		"palavras": "pessoa nadando, emoji, símbolo, pele morena média, tom de pele"
+	},
+	"🏊🏾": {
+		"nome": "Pessoa nadando (pele morena escura)",
+		"palavras": "pessoa nadando, emoji, símbolo, pele morena escura, tom de pele"
+	},
+	"🏊🏿": {
+		"nome": "Pessoa nadando (pele escura)",
+		"palavras": "pessoa nadando, emoji, símbolo, pele escura, tom de pele"
+	},
+	"⛹": {
+		"nome": "Pessoa com",
+		"palavras": "pessoa com, emoji, U+26F9"
+	},
+	"⛹🏻": {
+		"nome": "Pessoa com (pele clara)",
+		"palavras": "pessoa com, emoji, U+26F9, pele clara, tom de pele"
+	},
+	"⛹🏼": {
+		"nome": "Pessoa com (pele clara média)",
+		"palavras": "pessoa com, emoji, U+26F9, pele clara média, tom de pele"
+	},
+	"⛹🏽": {
+		"nome": "Pessoa com (pele morena média)",
+		"palavras": "pessoa com, emoji, U+26F9, pele morena média, tom de pele"
+	},
+	"⛹🏾": {
+		"nome": "Pessoa com (pele morena escura)",
+		"palavras": "pessoa com, emoji, U+26F9, pele morena escura, tom de pele"
+	},
+	"⛹🏿": {
+		"nome": "Pessoa com (pele escura)",
+		"palavras": "pessoa com, emoji, U+26F9, pele escura, tom de pele"
+	},
+	"🏋": {
+		"nome": "Pessoa levantando peso",
+		"palavras": "pessoa levantando peso, emoji, símbolo"
+	},
+	"🏋🏻": {
+		"nome": "Pessoa levantando peso (pele clara)",
+		"palavras": "pessoa levantando peso, emoji, símbolo, pele clara, tom de pele"
+	},
+	"🏋🏼": {
+		"nome": "Pessoa levantando peso (pele clara média)",
+		"palavras": "pessoa levantando peso, emoji, símbolo, pele clara média, tom de pele"
+	},
+	"🏋🏽": {
+		"nome": "Pessoa levantando peso (pele morena média)",
+		"palavras": "pessoa levantando peso, emoji, símbolo, pele morena média, tom de pele"
+	},
+	"🏋🏾": {
+		"nome": "Pessoa levantando peso (pele morena escura)",
+		"palavras": "pessoa levantando peso, emoji, símbolo, pele morena escura, tom de pele"
+	},
+	"🏋🏿": {
+		"nome": "Pessoa levantando peso (pele escura)",
+		"palavras": "pessoa levantando peso, emoji, símbolo, pele escura, tom de pele"
+	},
+	"🚴": {
+		"nome": "Pessoa pedalando bicicleta",
+		"palavras": "pessoa pedalando bicicleta, emoji, símbolo"
+	},
+	"🚴🏻": {
+		"nome": "Pessoa pedalando bicicleta (pele clara)",
+		"palavras": "pessoa pedalando bicicleta, emoji, símbolo, pele clara, tom de pele"
+	},
+	"🚴🏼": {
+		"nome": "Pessoa pedalando bicicleta (pele clara média)",
+		"palavras": "pessoa pedalando bicicleta, emoji, símbolo, pele clara média, tom de pele"
+	},
+	"🚴🏽": {
+		"nome": "Pessoa pedalando bicicleta (pele morena média)",
+		"palavras": "pessoa pedalando bicicleta, emoji, símbolo, pele morena média, tom de pele"
+	},
+	"🚴🏾": {
+		"nome": "Pessoa pedalando bicicleta (pele morena escura)",
+		"palavras": "pessoa pedalando bicicleta, emoji, símbolo, pele morena escura, tom de pele"
+	},
+	"🚴🏿": {
+		"nome": "Pessoa pedalando bicicleta (pele escura)",
+		"palavras": "pessoa pedalando bicicleta, emoji, símbolo, pele escura, tom de pele"
+	},
+	"🚵": {
+		"nome": "MOUNTAem",
+		"palavras": "emoji, mountaem"
+	},
+	"🚵🏻": {
+		"nome": "MOUNTAem (pele clara)",
+		"palavras": "emoji, mountaem, pele clara, tom de pele"
+	},
+	"🚵🏼": {
+		"nome": "MOUNTAem (pele clara média)",
+		"palavras": "emoji, mountaem, pele clara média, tom de pele"
+	},
+	"🚵🏽": {
+		"nome": "MOUNTAem (pele morena média)",
+		"palavras": "emoji, mountaem, pele morena média, tom de pele"
+	},
+	"🚵🏾": {
+		"nome": "MOUNTAem (pele morena escura)",
+		"palavras": "emoji, mountaem, pele morena escura, tom de pele"
+	},
+	"🚵🏿": {
+		"nome": "MOUNTAem (pele escura)",
+		"palavras": "emoji, mountaem, pele escura, tom de pele"
+	},
+	"🏎": {
+		"nome": "Carro",
+		"palavras": "carro, emoji, U+1F3CE"
+	},
+	"🏍": {
+		"nome": "RACemG MOTouCYCLE",
+		"palavras": "emoji, racemg motoucycle"
+	},
+	"🤸": {
+		"nome": "Pessoa",
+		"palavras": "pessoa, emoji, U+1F938"
+	},
+	"🤸🏻": {
+		"nome": "Pessoa (pele clara)",
+		"palavras": "pessoa, emoji, U+1F938, pele clara, tom de pele"
+	},
+	"🤸🏼": {
+		"nome": "Pessoa (pele clara média)",
+		"palavras": "pessoa, emoji, U+1F938, pele clara média, tom de pele"
+	},
+	"🤸🏽": {
+		"nome": "Pessoa (pele morena média)",
+		"palavras": "pessoa, emoji, U+1F938, pele morena média, tom de pele"
+	},
+	"🤸🏾": {
+		"nome": "Pessoa (pele morena escura)",
+		"palavras": "pessoa, emoji, U+1F938, pele morena escura, tom de pele"
+	},
+	"🤸🏿": {
+		"nome": "Pessoa (pele escura)",
+		"palavras": "pessoa, emoji, U+1F938, pele escura, tom de pele"
+	},
+	"🤼": {
+		"nome": "Pessoas lutando",
+		"palavras": "pessoas lutando, emoji, símbolo"
+	},
+	"🤼🏻": {
+		"nome": "Pessoas lutando (pele clara)",
+		"palavras": "pessoas lutando, emoji, símbolo, pele clara, tom de pele"
+	},
+	"🤼🏼": {
+		"nome": "Pessoas lutando (pele clara média)",
+		"palavras": "pessoas lutando, emoji, símbolo, pele clara média, tom de pele"
+	},
+	"🤼🏽": {
+		"nome": "Pessoas lutando (pele morena média)",
+		"palavras": "pessoas lutando, emoji, símbolo, pele morena média, tom de pele"
+	},
+	"🤼🏾": {
+		"nome": "Pessoas lutando (pele morena escura)",
+		"palavras": "pessoas lutando, emoji, símbolo, pele morena escura, tom de pele"
+	},
+	"🤼🏿": {
+		"nome": "Pessoas lutando (pele escura)",
+		"palavras": "pessoas lutando, emoji, símbolo, pele escura, tom de pele"
+	},
+	"🤽": {
+		"nome": "Água",
+		"palavras": "água, emoji, U+1F93D"
+	},
+	"🤽🏻": {
+		"nome": "Água (pele clara)",
+		"palavras": "água, emoji, U+1F93D, pele clara, tom de pele"
+	},
+	"🤽🏼": {
+		"nome": "Água (pele clara média)",
+		"palavras": "água, emoji, U+1F93D, pele clara média, tom de pele"
+	},
+	"🤽🏽": {
+		"nome": "Água (pele morena média)",
+		"palavras": "água, emoji, U+1F93D, pele morena média, tom de pele"
+	},
+	"🤽🏾": {
+		"nome": "Água (pele morena escura)",
+		"palavras": "água, emoji, U+1F93D, pele morena escura, tom de pele"
+	},
+	"🤽🏿": {
+		"nome": "Água (pele escura)",
+		"palavras": "água, emoji, U+1F93D, pele escura, tom de pele"
+	},
+	"🤾": {
+		"nome": "Mãobola",
+		"palavras": "emoji, mãobola"
+	},
+	"🤾🏻": {
+		"nome": "Mãobola (pele clara)",
+		"palavras": "emoji, mãobola, pele clara, tom de pele"
+	},
+	"🤾🏼": {
+		"nome": "Mãobola (pele clara média)",
+		"palavras": "emoji, mãobola, pele clara média, tom de pele"
+	},
+	"🤾🏽": {
+		"nome": "Mãobola (pele morena média)",
+		"palavras": "emoji, mãobola, pele morena média, tom de pele"
+	},
+	"🤾🏾": {
+		"nome": "Mãobola (pele morena escura)",
+		"palavras": "emoji, mãobola, pele morena escura, tom de pele"
+	},
+	"🤾🏿": {
+		"nome": "Mãobola (pele escura)",
+		"palavras": "emoji, mãobola, pele escura, tom de pele"
+	},
+	"🤹": {
+		"nome": "JUGGLemG",
+		"palavras": "emoji, jugglemg"
+	},
+	"🤹🏻": {
+		"nome": "JUGGLemG (pele clara)",
+		"palavras": "emoji, jugglemg, pele clara, tom de pele"
+	},
+	"🤹🏼": {
+		"nome": "JUGGLemG (pele clara média)",
+		"palavras": "emoji, jugglemg, pele clara média, tom de pele"
+	},
+	"🤹🏽": {
+		"nome": "JUGGLemG (pele morena média)",
+		"palavras": "emoji, jugglemg, pele morena média, tom de pele"
+	},
+	"🤹🏾": {
+		"nome": "JUGGLemG (pele morena escura)",
+		"palavras": "emoji, jugglemg, pele morena escura, tom de pele"
+	},
+	"🤹🏿": {
+		"nome": "JUGGLemG (pele escura)",
+		"palavras": "emoji, jugglemg, pele escura, tom de pele"
+	},
+	"👫": {
+		"nome": "Casal de mãos dadas",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👬": {
+		"nome": "Dois homens de mãos dadas",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👭": {
+		"nome": "Duas mulheres de mãos dadas",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"💏": {
+		"nome": "Casal se beijando",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍❤️‍💋‍👨": {
+		"nome": "Mulher e homem se beijando",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍❤️‍💋‍👨": {
+		"nome": "Dois homens se beijando",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍❤️‍💋‍👩": {
+		"nome": "Duas mulheres se beijando",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"💑": {
+		"nome": "Casal com coração",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍❤️‍👨": {
+		"nome": "Casal: mulher e homem com coração",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍❤️‍👨": {
+		"nome": "Casal: dois homens com coração",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍❤️‍👩": {
+		"nome": "Casal: duas mulheres com coração",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👪": {
+		"nome": "Família",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👩‍👦": {
+		"nome": "Família: homem, mulher e menino",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👩‍👧": {
+		"nome": "Família: homem, mulher e menina",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👩‍👧‍👦": {
+		"nome": "Família: homem, mulher, menina e menino",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👩‍👦‍👦": {
+		"nome": "Família: homem, mulher e dois meninos",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👩‍👧‍👧": {
+		"nome": "Família: homem, mulher e duas meninas",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👨‍👦": {
+		"nome": "Família: dois homens e um menino",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👨‍👧": {
+		"nome": "Família: dois homens e uma menina",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👨‍👧‍👦": {
+		"nome": "Família: dois homens, menina e menino",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👨‍👦‍👦": {
+		"nome": "Família: dois homens e dois meninos",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👨‍👨‍👧‍👧": {
+		"nome": "Família: dois homens e duas meninas",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍👩‍👦": {
+		"nome": "Família: duas mulheres e um menino",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍👩‍👧": {
+		"nome": "Família: duas mulheres e uma menina",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍👩‍👧‍👦": {
+		"nome": "Família: duas mulheres, menina e menino",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍👩‍👦‍👦": {
+		"nome": "Família: duas mulheres e dois meninos",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"👩‍👩‍👧‍👧": {
+		"nome": "Família: duas mulheres e duas meninas",
+		"palavras": "família, casal, pessoas, relacionamento, afeto"
+	},
+	"🏻": {
+		"nome": "Emoji  (pele clara)",
+		"palavras": "emoji u+1f3fb, emoji, U+1F3FB, pele clara, tom de pele, variação"
+	},
+	"🏼": {
+		"nome": "Emoji  (pele morena clara)",
+		"palavras": "emoji u+1f3fc, emoji, U+1F3FC, pele morena clara, tom de pele, variação"
+	},
+	"🏽": {
+		"nome": "Emoji  (pele morena)",
+		"palavras": "emoji u+1f3fd, emoji, U+1F3FD, pele morena, tom de pele, variação"
+	},
+	"🏾": {
+		"nome": "Emoji  (pele morena escura)",
+		"palavras": "emoji u+1f3fe, emoji, U+1F3FE, pele morena escura, tom de pele, variação"
+	},
+	"🏿": {
+		"nome": "Emoji  (pele escura)",
+		"palavras": "emoji u+1f3ff, emoji, U+1F3FF, pele escura, tom de pele, variação"
+	},
+	"💪": {
+		"nome": "Braço musculoso",
+		"palavras": "força, músculo, academia, poder, esforço"
+	},
+	"💪🏻": {
+		"nome": "Braço musculoso (pele clara)",
+		"palavras": "força, músculo, academia, poder, esforço, pele clara, tom de pele"
+	},
+	"💪🏼": {
+		"nome": "Braço musculoso (pele clara média)",
+		"palavras": "força, músculo, academia, poder, esforço, pele clara média, tom de pele"
+	},
+	"💪🏽": {
+		"nome": "Braço musculoso (pele morena média)",
+		"palavras": "força, músculo, academia, poder, esforço, pele morena média, tom de pele"
+	},
+	"💪🏾": {
+		"nome": "Braço musculoso (pele morena escura)",
+		"palavras": "força, músculo, academia, poder, esforço, pele morena escura, tom de pele"
+	},
+	"💪🏿": {
+		"nome": "Braço musculoso (pele escura)",
+		"palavras": "força, músculo, academia, poder, esforço, pele escura, tom de pele"
+	},
+	"🤳": {
+		"nome": "Pessoa tirando selfie",
+		"palavras": "pessoa tirando selfie, emoji, símbolo"
+	},
+	"🤳🏻": {
+		"nome": "Pessoa tirando selfie (pele clara)",
+		"palavras": "pessoa tirando selfie, emoji, símbolo, pele clara, tom de pele"
+	},
+	"🤳🏼": {
+		"nome": "Pessoa tirando selfie (pele clara média)",
+		"palavras": "pessoa tirando selfie, emoji, símbolo, pele clara média, tom de pele"
+	},
+	"🤳🏽": {
+		"nome": "Pessoa tirando selfie (pele morena média)",
+		"palavras": "pessoa tirando selfie, emoji, símbolo, pele morena média, tom de pele"
+	},
+	"🤳🏾": {
+		"nome": "Pessoa tirando selfie (pele morena escura)",
+		"palavras": "pessoa tirando selfie, emoji, símbolo, pele morena escura, tom de pele"
+	},
+	"🤳🏿": {
+		"nome": "Pessoa tirando selfie (pele escura)",
+		"palavras": "pessoa tirando selfie, emoji, símbolo, pele escura, tom de pele"
+	},
+	"👈": {
+		"nome": "Branco",
+		"palavras": "branco, emoji, U+1F448"
+	},
+	"👈🏻": {
+		"nome": "Branco (pele clara)",
+		"palavras": "branco, emoji, U+1F448, pele clara, tom de pele"
+	},
+	"👈🏼": {
+		"nome": "Branco (pele clara média)",
+		"palavras": "branco, emoji, U+1F448, pele clara média, tom de pele"
+	},
+	"👈🏽": {
+		"nome": "Branco (pele morena média)",
+		"palavras": "branco, emoji, U+1F448, pele morena média, tom de pele"
+	},
+	"👈🏾": {
+		"nome": "Branco (pele morena escura)",
+		"palavras": "branco, emoji, U+1F448, pele morena escura, tom de pele"
+	},
+	"👈🏿": {
+		"nome": "Branco (pele escura)",
+		"palavras": "branco, emoji, U+1F448, pele escura, tom de pele"
+	},
+	"👉": {
+		"nome": "Branco",
+		"palavras": "branco, emoji, U+1F449"
+	},
+	"👉🏻": {
+		"nome": "Branco (pele clara)",
+		"palavras": "branco, emoji, U+1F449, pele clara, tom de pele"
+	},
+	"👉🏼": {
+		"nome": "Branco (pele clara média)",
+		"palavras": "branco, emoji, U+1F449, pele clara média, tom de pele"
+	},
+	"👉🏽": {
+		"nome": "Branco (pele morena média)",
+		"palavras": "branco, emoji, U+1F449, pele morena média, tom de pele"
+	},
+	"👉🏾": {
+		"nome": "Branco (pele morena escura)",
+		"palavras": "branco, emoji, U+1F449, pele morena escura, tom de pele"
+	},
+	"👉🏿": {
+		"nome": "Branco (pele escura)",
+		"palavras": "branco, emoji, U+1F449, pele escura, tom de pele"
+	},
+	"☝": {
+		"nome": "Branco para cima",
+		"palavras": "branco para cima, emoji, U+261D"
+	},
+	"☝🏻": {
+		"nome": "Branco para cima (pele clara)",
+		"palavras": "branco para cima, emoji, U+261D, pele clara, tom de pele"
+	},
+	"☝🏼": {
+		"nome": "Branco para cima (pele clara média)",
+		"palavras": "branco para cima, emoji, U+261D, pele clara média, tom de pele"
+	},
+	"☝🏽": {
+		"nome": "Branco para cima (pele morena média)",
+		"palavras": "branco para cima, emoji, U+261D, pele morena média, tom de pele"
+	},
+	"☝🏾": {
+		"nome": "Branco para cima (pele morena escura)",
+		"palavras": "branco para cima, emoji, U+261D, pele morena escura, tom de pele"
+	},
+	"☝🏿": {
+		"nome": "Branco para cima (pele escura)",
+		"palavras": "branco para cima, emoji, U+261D, pele escura, tom de pele"
+	},
+	"👆": {
+		"nome": "Branco para cima",
+		"palavras": "branco para cima, emoji, U+1F446"
+	},
+	"👆🏻": {
+		"nome": "Branco para cima (pele clara)",
+		"palavras": "branco para cima, emoji, U+1F446, pele clara, tom de pele"
+	},
+	"👆🏼": {
+		"nome": "Branco para cima (pele clara média)",
+		"palavras": "branco para cima, emoji, U+1F446, pele clara média, tom de pele"
+	},
+	"👆🏽": {
+		"nome": "Branco para cima (pele morena média)",
+		"palavras": "branco para cima, emoji, U+1F446, pele morena média, tom de pele"
+	},
+	"👆🏾": {
+		"nome": "Branco para cima (pele morena escura)",
+		"palavras": "branco para cima, emoji, U+1F446, pele morena escura, tom de pele"
+	},
+	"👆🏿": {
+		"nome": "Branco para cima (pele escura)",
+		"palavras": "branco para cima, emoji, U+1F446, pele escura, tom de pele"
+	},
+	"🖕": {
+		"nome": "Dedo do meio levantado",
+		"palavras": "ofensa, insulto, gesto obsceno"
+	},
+	"🖕🏻": {
+		"nome": "Dedo do meio levantado (pele clara)",
+		"palavras": "ofensa, insulto, gesto obsceno, pele clara, tom de pele"
+	},
+	"🖕🏼": {
+		"nome": "Dedo do meio levantado (pele clara média)",
+		"palavras": "ofensa, insulto, gesto obsceno, pele clara média, tom de pele"
+	},
+	"🖕🏽": {
+		"nome": "Dedo do meio levantado (pele morena média)",
+		"palavras": "ofensa, insulto, gesto obsceno, pele morena média, tom de pele"
+	},
+	"🖕🏾": {
+		"nome": "Dedo do meio levantado (pele morena escura)",
+		"palavras": "ofensa, insulto, gesto obsceno, pele morena escura, tom de pele"
+	},
+	"🖕🏿": {
+		"nome": "Dedo do meio levantado (pele escura)",
+		"palavras": "ofensa, insulto, gesto obsceno, pele escura, tom de pele"
+	},
+	"👇": {
+		"nome": "Branco para baixo",
+		"palavras": "branco para baixo, emoji, U+1F447"
+	},
+	"👇🏻": {
+		"nome": "Branco para baixo (pele clara)",
+		"palavras": "branco para baixo, emoji, U+1F447, pele clara, tom de pele"
+	},
+	"👇🏼": {
+		"nome": "Branco para baixo (pele clara média)",
+		"palavras": "branco para baixo, emoji, U+1F447, pele clara média, tom de pele"
+	},
+	"👇🏽": {
+		"nome": "Branco para baixo (pele morena média)",
+		"palavras": "branco para baixo, emoji, U+1F447, pele morena média, tom de pele"
+	},
+	"👇🏾": {
+		"nome": "Branco para baixo (pele morena escura)",
+		"palavras": "branco para baixo, emoji, U+1F447, pele morena escura, tom de pele"
+	},
+	"👇🏿": {
+		"nome": "Branco para baixo (pele escura)",
+		"palavras": "branco para baixo, emoji, U+1F447, pele escura, tom de pele"
+	},
+	"✌": {
+		"nome": "Mão",
+		"palavras": "mão, emoji, U+270C"
+	},
+	"✌🏻": {
+		"nome": "Mão (pele clara)",
+		"palavras": "mão, emoji, U+270C, pele clara, tom de pele"
+	},
+	"✌🏼": {
+		"nome": "Mão (pele clara média)",
+		"palavras": "mão, emoji, U+270C, pele clara média, tom de pele"
+	},
+	"✌🏽": {
+		"nome": "Mão (pele morena média)",
+		"palavras": "mão, emoji, U+270C, pele morena média, tom de pele"
+	},
+	"✌🏾": {
+		"nome": "Mão (pele morena escura)",
+		"palavras": "mão, emoji, U+270C, pele morena escura, tom de pele"
+	},
+	"✌🏿": {
+		"nome": "Mão (pele escura)",
+		"palavras": "mão, emoji, U+270C, pele escura, tom de pele"
+	},
+	"🤞": {
+		"nome": "Dedos cruzados",
+		"palavras": "boa sorte, esperança, torcida, desejo"
+	},
+	"🤞🏻": {
+		"nome": "Dedos cruzados (pele clara)",
+		"palavras": "boa sorte, esperança, torcida, desejo, pele clara, tom de pele"
+	},
+	"🤞🏼": {
+		"nome": "Dedos cruzados (pele clara média)",
+		"palavras": "boa sorte, esperança, torcida, desejo, pele clara média, tom de pele"
+	},
+	"🤞🏽": {
+		"nome": "Dedos cruzados (pele morena média)",
+		"palavras": "boa sorte, esperança, torcida, desejo, pele morena média, tom de pele"
+	},
+	"🤞🏾": {
+		"nome": "Dedos cruzados (pele morena escura)",
+		"palavras": "boa sorte, esperança, torcida, desejo, pele morena escura, tom de pele"
+	},
+	"🤞🏿": {
+		"nome": "Dedos cruzados (pele escura)",
+		"palavras": "boa sorte, esperança, torcida, desejo, pele escura, tom de pele"
+	},
+	"🖖": {
+		"nome": "Levantadas mão com",
+		"palavras": "levantadas mão com, emoji, U+1F596"
+	},
+	"🖖🏻": {
+		"nome": "Levantadas mão com (pele clara)",
+		"palavras": "levantadas mão com, emoji, U+1F596, pele clara, tom de pele"
+	},
+	"🖖🏼": {
+		"nome": "Levantadas mão com (pele clara média)",
+		"palavras": "levantadas mão com, emoji, U+1F596, pele clara média, tom de pele"
+	},
+	"🖖🏽": {
+		"nome": "Levantadas mão com (pele morena média)",
+		"palavras": "levantadas mão com, emoji, U+1F596, pele morena média, tom de pele"
+	},
+	"🖖🏾": {
+		"nome": "Levantadas mão com (pele morena escura)",
+		"palavras": "levantadas mão com, emoji, U+1F596, pele morena escura, tom de pele"
+	},
+	"🖖🏿": {
+		"nome": "Levantadas mão com (pele escura)",
+		"palavras": "levantadas mão com, emoji, U+1F596, pele escura, tom de pele"
+	},
+	"🤘": {
+		"nome": "Sinal de rock com a mão",
+		"palavras": "rock, música, show, metal"
+	},
+	"🤘🏻": {
+		"nome": "Sinal de rock com a mão (pele clara)",
+		"palavras": "rock, música, show, metal, pele clara, tom de pele"
+	},
+	"🤘🏼": {
+		"nome": "Sinal de rock com a mão (pele clara média)",
+		"palavras": "rock, música, show, metal, pele clara média, tom de pele"
+	},
+	"🤘🏽": {
+		"nome": "Sinal de rock com a mão (pele morena média)",
+		"palavras": "rock, música, show, metal, pele morena média, tom de pele"
+	},
+	"🤘🏾": {
+		"nome": "Sinal de rock com a mão (pele morena escura)",
+		"palavras": "rock, música, show, metal, pele morena escura, tom de pele"
+	},
+	"🤘🏿": {
+		"nome": "Sinal de rock com a mão (pele escura)",
+		"palavras": "rock, música, show, metal, pele escura, tom de pele"
+	},
+	"🤙": {
+		"nome": "Sinal de me liga",
+		"palavras": "telefone, ligar, contato, hang loose"
+	},
+	"🤙🏻": {
+		"nome": "Sinal de me liga (pele clara)",
+		"palavras": "telefone, ligar, contato, hang loose, pele clara, tom de pele"
+	},
+	"🤙🏼": {
+		"nome": "Sinal de me liga (pele clara média)",
+		"palavras": "telefone, ligar, contato, hang loose, pele clara média, tom de pele"
+	},
+	"🤙🏽": {
+		"nome": "Sinal de me liga (pele morena média)",
+		"palavras": "telefone, ligar, contato, hang loose, pele morena média, tom de pele"
+	},
+	"🤙🏾": {
+		"nome": "Sinal de me liga (pele morena escura)",
+		"palavras": "telefone, ligar, contato, hang loose, pele morena escura, tom de pele"
+	},
+	"🤙🏿": {
+		"nome": "Sinal de me liga (pele escura)",
+		"palavras": "telefone, ligar, contato, hang loose, pele escura, tom de pele"
+	},
+	"🖐": {
+		"nome": "Levantadas mão com",
+		"palavras": "levantadas mão com, emoji, U+1F590"
+	},
+	"🖐🏻": {
+		"nome": "Levantadas mão com (pele clara)",
+		"palavras": "levantadas mão com, emoji, U+1F590, pele clara, tom de pele"
+	},
+	"🖐🏼": {
+		"nome": "Levantadas mão com (pele clara média)",
+		"palavras": "levantadas mão com, emoji, U+1F590, pele clara média, tom de pele"
+	},
+	"🖐🏽": {
+		"nome": "Levantadas mão com (pele morena média)",
+		"palavras": "levantadas mão com, emoji, U+1F590, pele morena média, tom de pele"
+	},
+	"🖐🏾": {
+		"nome": "Levantadas mão com (pele morena escura)",
+		"palavras": "levantadas mão com, emoji, U+1F590, pele morena escura, tom de pele"
+	},
+	"🖐🏿": {
+		"nome": "Levantadas mão com (pele escura)",
+		"palavras": "levantadas mão com, emoji, U+1F590, pele escura, tom de pele"
+	},
+	"✋": {
+		"nome": "Mão levantada",
+		"palavras": "pare, espera, cumprimento, mão levantada"
+	},
+	"✋🏻": {
+		"nome": "Mão levantada (pele clara)",
+		"palavras": "pare, espera, cumprimento, mão levantada, pele clara, tom de pele"
+	},
+	"✋🏼": {
+		"nome": "Mão levantada (pele clara média)",
+		"palavras": "pare, espera, cumprimento, mão levantada, pele clara média, tom de pele"
+	},
+	"✋🏽": {
+		"nome": "Mão levantada (pele morena média)",
+		"palavras": "pare, espera, cumprimento, mão levantada, pele morena média, tom de pele"
+	},
+	"✋🏾": {
+		"nome": "Mão levantada (pele morena escura)",
+		"palavras": "pare, espera, cumprimento, mão levantada, pele morena escura, tom de pele"
+	},
+	"✋🏿": {
+		"nome": "Mão levantada (pele escura)",
+		"palavras": "pare, espera, cumprimento, mão levantada, pele escura, tom de pele"
+	},
+	"👌": {
+		"nome": "Sinal de OK com a mão",
+		"palavras": "ok, certo, perfeito, aprovação"
+	},
+	"👌🏻": {
+		"nome": "Sinal de OK com a mão (pele clara)",
+		"palavras": "ok, certo, perfeito, aprovação, pele clara, tom de pele"
+	},
+	"👌🏼": {
+		"nome": "Sinal de OK com a mão (pele clara média)",
+		"palavras": "ok, certo, perfeito, aprovação, pele clara média, tom de pele"
+	},
+	"👌🏽": {
+		"nome": "Sinal de OK com a mão (pele morena média)",
+		"palavras": "ok, certo, perfeito, aprovação, pele morena média, tom de pele"
+	},
+	"👌🏾": {
+		"nome": "Sinal de OK com a mão (pele morena escura)",
+		"palavras": "ok, certo, perfeito, aprovação, pele morena escura, tom de pele"
+	},
+	"👌🏿": {
+		"nome": "Sinal de OK com a mão (pele escura)",
+		"palavras": "ok, certo, perfeito, aprovação, pele escura, tom de pele"
+	},
+	"👍": {
+		"nome": "Polegar para cima",
+		"palavras": "positivo, aprovado, gostei, sim, concordância"
+	},
+	"👍🏻": {
+		"nome": "Polegar para cima (pele clara)",
+		"palavras": "positivo, aprovado, gostei, sim, concordância, pele clara, tom de pele"
+	},
+	"👍🏼": {
+		"nome": "Polegar para cima (pele clara média)",
+		"palavras": "positivo, aprovado, gostei, sim, concordância, pele clara média, tom de pele"
+	},
+	"👍🏽": {
+		"nome": "Polegar para cima (pele morena média)",
+		"palavras": "positivo, aprovado, gostei, sim, concordância, pele morena média, tom de pele"
+	},
+	"👍🏾": {
+		"nome": "Polegar para cima (pele morena escura)",
+		"palavras": "positivo, aprovado, gostei, sim, concordância, pele morena escura, tom de pele"
+	},
+	"👍🏿": {
+		"nome": "Polegar para cima (pele escura)",
+		"palavras": "positivo, aprovado, gostei, sim, concordância, pele escura, tom de pele"
+	},
+	"👎": {
+		"nome": "Polegar para baixo",
+		"palavras": "negativo, reprovação, não gostei, discordância"
+	},
+	"👎🏻": {
+		"nome": "Polegar para baixo (pele clara)",
+		"palavras": "negativo, reprovação, não gostei, discordância, pele clara, tom de pele"
+	},
+	"👎🏼": {
+		"nome": "Polegar para baixo (pele clara média)",
+		"palavras": "negativo, reprovação, não gostei, discordância, pele clara média, tom de pele"
+	},
+	"👎🏽": {
+		"nome": "Polegar para baixo (pele morena média)",
+		"palavras": "negativo, reprovação, não gostei, discordância, pele morena média, tom de pele"
+	},
+	"👎🏾": {
+		"nome": "Polegar para baixo (pele morena escura)",
+		"palavras": "negativo, reprovação, não gostei, discordância, pele morena escura, tom de pele"
+	},
+	"👎🏿": {
+		"nome": "Polegar para baixo (pele escura)",
+		"palavras": "negativo, reprovação, não gostei, discordância, pele escura, tom de pele"
+	},
+	"✊": {
+		"nome": "Levantadas",
+		"palavras": "levantadas, emoji, U+270A"
+	},
+	"✊🏻": {
+		"nome": "Levantadas (pele clara)",
+		"palavras": "levantadas, emoji, U+270A, pele clara, tom de pele"
+	},
+	"✊🏼": {
+		"nome": "Levantadas (pele clara média)",
+		"palavras": "levantadas, emoji, U+270A, pele clara média, tom de pele"
+	},
+	"✊🏽": {
+		"nome": "Levantadas (pele morena média)",
+		"palavras": "levantadas, emoji, U+270A, pele morena média, tom de pele"
+	},
+	"✊🏾": {
+		"nome": "Levantadas (pele morena escura)",
+		"palavras": "levantadas, emoji, U+270A, pele morena escura, tom de pele"
+	},
+	"✊🏿": {
+		"nome": "Levantadas (pele escura)",
+		"palavras": "levantadas, emoji, U+270A, pele escura, tom de pele"
+	},
+	"👊": {
+		"nome": "Mão sinal",
+		"palavras": "mão sinal, emoji, U+1F44A"
+	},
+	"👊🏻": {
+		"nome": "Mão sinal (pele clara)",
+		"palavras": "mão sinal, emoji, U+1F44A, pele clara, tom de pele"
+	},
+	"👊🏼": {
+		"nome": "Mão sinal (pele clara média)",
+		"palavras": "mão sinal, emoji, U+1F44A, pele clara média, tom de pele"
+	},
+	"👊🏽": {
+		"nome": "Mão sinal (pele morena média)",
+		"palavras": "mão sinal, emoji, U+1F44A, pele morena média, tom de pele"
+	},
+	"👊🏾": {
+		"nome": "Mão sinal (pele morena escura)",
+		"palavras": "mão sinal, emoji, U+1F44A, pele morena escura, tom de pele"
+	},
+	"👊🏿": {
+		"nome": "Mão sinal (pele escura)",
+		"palavras": "mão sinal, emoji, U+1F44A, pele escura, tom de pele"
+	},
+	"🤛": {
+		"nome": "Esquerda-FACemG",
+		"palavras": "emoji, esquerda-facemg"
+	},
+	"🤛🏻": {
+		"nome": "Esquerda-FACemG (pele clara)",
+		"palavras": "emoji, esquerda-facemg, pele clara, tom de pele"
+	},
+	"🤛🏼": {
+		"nome": "Esquerda-FACemG (pele clara média)",
+		"palavras": "emoji, esquerda-facemg, pele clara média, tom de pele"
+	},
+	"🤛🏽": {
+		"nome": "Esquerda-FACemG (pele morena média)",
+		"palavras": "emoji, esquerda-facemg, pele morena média, tom de pele"
+	},
+	"🤛🏾": {
+		"nome": "Esquerda-FACemG (pele morena escura)",
+		"palavras": "emoji, esquerda-facemg, pele morena escura, tom de pele"
+	},
+	"🤛🏿": {
+		"nome": "Esquerda-FACemG (pele escura)",
+		"palavras": "emoji, esquerda-facemg, pele escura, tom de pele"
+	},
+	"🤜": {
+		"nome": "Direita-FACemG",
+		"palavras": "emoji, direita-facemg"
+	},
+	"🤜🏻": {
+		"nome": "Direita-FACemG (pele clara)",
+		"palavras": "emoji, direita-facemg, pele clara, tom de pele"
+	},
+	"🤜🏼": {
+		"nome": "Direita-FACemG (pele clara média)",
+		"palavras": "emoji, direita-facemg, pele clara média, tom de pele"
+	},
+	"🤜🏽": {
+		"nome": "Direita-FACemG (pele morena média)",
+		"palavras": "emoji, direita-facemg, pele morena média, tom de pele"
+	},
+	"🤜🏾": {
+		"nome": "Direita-FACemG (pele morena escura)",
+		"palavras": "emoji, direita-facemg, pele morena escura, tom de pele"
+	},
+	"🤜🏿": {
+		"nome": "Direita-FACemG (pele escura)",
+		"palavras": "emoji, direita-facemg, pele escura, tom de pele"
+	},
+	"🤚": {
+		"nome": "Levantadas de mão",
+		"palavras": "levantadas de mão, emoji, U+1F91A"
+	},
+	"🤚🏻": {
+		"nome": "Levantadas de mão (pele clara)",
+		"palavras": "levantadas de mão, emoji, U+1F91A, pele clara, tom de pele"
+	},
+	"🤚🏼": {
+		"nome": "Levantadas de mão (pele clara média)",
+		"palavras": "levantadas de mão, emoji, U+1F91A, pele clara média, tom de pele"
+	},
+	"🤚🏽": {
+		"nome": "Levantadas de mão (pele morena média)",
+		"palavras": "levantadas de mão, emoji, U+1F91A, pele morena média, tom de pele"
+	},
+	"🤚🏾": {
+		"nome": "Levantadas de mão (pele morena escura)",
+		"palavras": "levantadas de mão, emoji, U+1F91A, pele morena escura, tom de pele"
+	},
+	"🤚🏿": {
+		"nome": "Levantadas de mão (pele escura)",
+		"palavras": "levantadas de mão, emoji, U+1F91A, pele escura, tom de pele"
+	},
+	"👋": {
+		"nome": "Mão acenando",
+		"palavras": "oi, olá, tchau, despedida, saudação"
+	},
+	"👋🏻": {
+		"nome": "Mão acenando (pele clara)",
+		"palavras": "oi, olá, tchau, despedida, saudação, pele clara, tom de pele"
+	},
+	"👋🏼": {
+		"nome": "Mão acenando (pele clara média)",
+		"palavras": "oi, olá, tchau, despedida, saudação, pele clara média, tom de pele"
+	},
+	"👋🏽": {
+		"nome": "Mão acenando (pele morena média)",
+		"palavras": "oi, olá, tchau, despedida, saudação, pele morena média, tom de pele"
+	},
+	"👋🏾": {
+		"nome": "Mão acenando (pele morena escura)",
+		"palavras": "oi, olá, tchau, despedida, saudação, pele morena escura, tom de pele"
+	},
+	"👋🏿": {
+		"nome": "Mão acenando (pele escura)",
+		"palavras": "oi, olá, tchau, despedida, saudação, pele escura, tom de pele"
+	},
+	"👏": {
+		"nome": "Mãos aplaudindo",
+		"palavras": "aplausos, parabéns, reconhecimento, comemoração"
+	},
+	"👏🏻": {
+		"nome": "Mãos aplaudindo (pele clara)",
+		"palavras": "aplausos, parabéns, reconhecimento, comemoração, pele clara, tom de pele"
+	},
+	"👏🏼": {
+		"nome": "Mãos aplaudindo (pele clara média)",
+		"palavras": "aplausos, parabéns, reconhecimento, comemoração, pele clara média, tom de pele"
+	},
+	"👏🏽": {
+		"nome": "Mãos aplaudindo (pele morena média)",
+		"palavras": "aplausos, parabéns, reconhecimento, comemoração, pele morena média, tom de pele"
+	},
+	"👏🏾": {
+		"nome": "Mãos aplaudindo (pele morena escura)",
+		"palavras": "aplausos, parabéns, reconhecimento, comemoração, pele morena escura, tom de pele"
+	},
+	"👏🏿": {
+		"nome": "Mãos aplaudindo (pele escura)",
+		"palavras": "aplausos, parabéns, reconhecimento, comemoração, pele escura, tom de pele"
+	},
+	"✍": {
+		"nome": "Mão",
+		"palavras": "mão, emoji, U+270D"
+	},
+	"✍🏻": {
+		"nome": "Mão (pele clara)",
+		"palavras": "mão, emoji, U+270D, pele clara, tom de pele"
+	},
+	"✍🏼": {
+		"nome": "Mão (pele clara média)",
+		"palavras": "mão, emoji, U+270D, pele clara média, tom de pele"
+	},
+	"✍🏽": {
+		"nome": "Mão (pele morena média)",
+		"palavras": "mão, emoji, U+270D, pele morena média, tom de pele"
+	},
+	"✍🏾": {
+		"nome": "Mão (pele morena escura)",
+		"palavras": "mão, emoji, U+270D, pele morena escura, tom de pele"
+	},
+	"✍🏿": {
+		"nome": "Mão (pele escura)",
+		"palavras": "mão, emoji, U+270D, pele escura, tom de pele"
+	},
+	"👐": {
+		"nome": "Aberto mãos sinal",
+		"palavras": "aberto mãos sinal, emoji, U+1F450"
+	},
+	"👐🏻": {
+		"nome": "Aberto mãos sinal (pele clara)",
+		"palavras": "aberto mãos sinal, emoji, U+1F450, pele clara, tom de pele"
+	},
+	"👐🏼": {
+		"nome": "Aberto mãos sinal (pele clara média)",
+		"palavras": "aberto mãos sinal, emoji, U+1F450, pele clara média, tom de pele"
+	},
+	"👐🏽": {
+		"nome": "Aberto mãos sinal (pele morena média)",
+		"palavras": "aberto mãos sinal, emoji, U+1F450, pele morena média, tom de pele"
+	},
+	"👐🏾": {
+		"nome": "Aberto mãos sinal (pele morena escura)",
+		"palavras": "aberto mãos sinal, emoji, U+1F450, pele morena escura, tom de pele"
+	},
+	"👐🏿": {
+		"nome": "Aberto mãos sinal (pele escura)",
+		"palavras": "aberto mãos sinal, emoji, U+1F450, pele escura, tom de pele"
+	},
+	"🙌": {
+		"nome": "Mãos erguidas em comemoração",
+		"palavras": "comemoração, vitória, alegria, celebração"
+	},
+	"🙌🏻": {
+		"nome": "Mãos erguidas em comemoração (pele clara)",
+		"palavras": "comemoração, vitória, alegria, celebração, pele clara, tom de pele"
+	},
+	"🙌🏼": {
+		"nome": "Mãos erguidas em comemoração (pele clara média)",
+		"palavras": "comemoração, vitória, alegria, celebração, pele clara média, tom de pele"
+	},
+	"🙌🏽": {
+		"nome": "Mãos erguidas em comemoração (pele morena média)",
+		"palavras": "comemoração, vitória, alegria, celebração, pele morena média, tom de pele"
+	},
+	"🙌🏾": {
+		"nome": "Mãos erguidas em comemoração (pele morena escura)",
+		"palavras": "comemoração, vitória, alegria, celebração, pele morena escura, tom de pele"
+	},
+	"🙌🏿": {
+		"nome": "Mãos erguidas em comemoração (pele escura)",
+		"palavras": "comemoração, vitória, alegria, celebração, pele escura, tom de pele"
+	},
+	"🙏": {
+		"nome": "Mãos juntas",
+		"palavras": "agradecimento, oração, por favor, pedido, gratidão"
+	},
+	"🙏🏻": {
+		"nome": "Mãos juntas (pele clara)",
+		"palavras": "agradecimento, oração, por favor, pedido, gratidão, pele clara, tom de pele"
+	},
+	"🙏🏼": {
+		"nome": "Mãos juntas (pele clara média)",
+		"palavras": "agradecimento, oração, por favor, pedido, gratidão, pele clara média, tom de pele"
+	},
+	"🙏🏽": {
+		"nome": "Mãos juntas (pele morena média)",
+		"palavras": "agradecimento, oração, por favor, pedido, gratidão, pele morena média, tom de pele"
+	},
+	"🙏🏾": {
+		"nome": "Mãos juntas (pele morena escura)",
+		"palavras": "agradecimento, oração, por favor, pedido, gratidão, pele morena escura, tom de pele"
+	},
+	"🙏🏿": {
+		"nome": "Mãos juntas (pele escura)",
+		"palavras": "agradecimento, oração, por favor, pedido, gratidão, pele escura, tom de pele"
+	},
+	"🤝": {
+		"nome": "Aperto de mãos",
+		"palavras": "acordo, parceria, cumprimento, negociação, confiança"
+	},
+	"🤝🏻": {
+		"nome": "Aperto de mãos (pele clara)",
+		"palavras": "acordo, parceria, cumprimento, negociação, confiança, pele clara, tom de pele"
+	},
+	"🤝🏼": {
+		"nome": "Aperto de mãos (pele clara média)",
+		"palavras": "acordo, parceria, cumprimento, negociação, confiança, pele clara média, tom de pele"
+	},
+	"🤝🏽": {
+		"nome": "Aperto de mãos (pele morena média)",
+		"palavras": "acordo, parceria, cumprimento, negociação, confiança, pele morena média, tom de pele"
+	},
+	"🤝🏾": {
+		"nome": "Aperto de mãos (pele morena escura)",
+		"palavras": "acordo, parceria, cumprimento, negociação, confiança, pele morena escura, tom de pele"
+	},
+	"🤝🏿": {
+		"nome": "Aperto de mãos (pele escura)",
+		"palavras": "acordo, parceria, cumprimento, negociação, confiança, pele escura, tom de pele"
+	},
+	"💅": {
+		"nome": "Esmalte nas unhas",
+		"palavras": "esmalte nas unhas, emoji, símbolo"
+	},
+	"💅🏻": {
+		"nome": "Esmalte nas unhas (pele clara)",
+		"palavras": "esmalte nas unhas, emoji, símbolo, pele clara, tom de pele"
+	},
+	"💅🏼": {
+		"nome": "Esmalte nas unhas (pele clara média)",
+		"palavras": "esmalte nas unhas, emoji, símbolo, pele clara média, tom de pele"
+	},
+	"💅🏽": {
+		"nome": "Esmalte nas unhas (pele morena média)",
+		"palavras": "esmalte nas unhas, emoji, símbolo, pele morena média, tom de pele"
+	},
+	"💅🏾": {
+		"nome": "Esmalte nas unhas (pele morena escura)",
+		"palavras": "esmalte nas unhas, emoji, símbolo, pele morena escura, tom de pele"
+	},
+	"💅🏿": {
+		"nome": "Esmalte nas unhas (pele escura)",
+		"palavras": "esmalte nas unhas, emoji, símbolo, pele escura, tom de pele"
+	},
+	"👂": {
+		"nome": "Orelha",
+		"palavras": "emoji, orelha"
+	},
+	"👂🏻": {
+		"nome": "Orelha (pele clara)",
+		"palavras": "emoji, orelha, pele clara, tom de pele"
+	},
+	"👂🏼": {
+		"nome": "Orelha (pele clara média)",
+		"palavras": "emoji, orelha, pele clara média, tom de pele"
+	},
+	"👂🏽": {
+		"nome": "Orelha (pele morena média)",
+		"palavras": "emoji, orelha, pele morena média, tom de pele"
+	},
+	"👂🏾": {
+		"nome": "Orelha (pele morena escura)",
+		"palavras": "emoji, orelha, pele morena escura, tom de pele"
+	},
+	"👂🏿": {
+		"nome": "Orelha (pele escura)",
+		"palavras": "emoji, orelha, pele escura, tom de pele"
+	},
+	"👃": {
+		"nome": "Nariz",
+		"palavras": "emoji, nariz"
+	},
+	"👃🏻": {
+		"nome": "Nariz (pele clara)",
+		"palavras": "emoji, nariz, pele clara, tom de pele"
+	},
+	"👃🏼": {
+		"nome": "Nariz (pele clara média)",
+		"palavras": "emoji, nariz, pele clara média, tom de pele"
+	},
+	"👃🏽": {
+		"nome": "Nariz (pele morena média)",
+		"palavras": "emoji, nariz, pele morena média, tom de pele"
+	},
+	"👃🏾": {
+		"nome": "Nariz (pele morena escura)",
+		"palavras": "emoji, nariz, pele morena escura, tom de pele"
+	},
+	"👃🏿": {
+		"nome": "Nariz (pele escura)",
+		"palavras": "emoji, nariz, pele escura, tom de pele"
+	},
+	"👣": {
+		"nome": "PéPRemTS",
+		"palavras": "emoji, pépremts"
+	},
+	"👀": {
+		"nome": "Olhos",
+		"palavras": "olhos, emoji, U+1F440"
+	},
+	"👁": {
+		"nome": "Olho",
+		"palavras": "olho, emoji, U+1F441"
+	},
+	"👁‍🗨": {
+		"nome": "Olho fala",
+		"palavras": "olho fala, emoji, U+1F441 U+200D U+1F5E8"
+	},
+	"👅": {
+		"nome": "Língua",
+		"palavras": "emoji, língua"
+	},
+	"👄": {
+		"nome": "Boca",
+		"palavras": "boca, emoji, U+1F444"
+	},
+	"💋": {
+		"nome": "Marca de beijo",
+		"palavras": "beijo, amor, romance"
+	},
+	"💘": {
+		"nome": "Coração com flecha",
+		"palavras": "cupido, paixão, romance"
+	},
+	"❤": {
+		"nome": "Coração vermelho",
+		"palavras": "amor, paixão, carinho, romance"
+	},
+	"💓": {
+		"nome": "Coração pulsante",
+		"palavras": "amor, emoção, batimento"
+	},
+	"💔": {
+		"nome": "Coração partido",
+		"palavras": "desilusão, separação, tristeza, amor perdido"
+	},
+	"💕": {
+		"nome": "Dois corações",
+		"palavras": "amor, casal, carinho"
+	},
+	"💖": {
+		"nome": "Coração brilhante",
+		"palavras": "amor, brilho, carinho"
+	},
+	"💗": {
+		"nome": "Coração crescendo",
+		"palavras": "amor, carinho, emoção"
+	},
+	"💙": {
+		"nome": "Coração azul",
+		"palavras": "confiança, amizade, carinho, tranquilidade"
+	},
+	"💚": {
+		"nome": "Coração verde",
+		"palavras": "natureza, esperança, saúde, carinho"
+	},
+	"💛": {
+		"nome": "Coração amarelo",
+		"palavras": "amizade, alegria, carinho, felicidade"
+	},
+	"💜": {
+		"nome": "Coração roxo",
+		"palavras": "carinho, afeto, fantasia"
+	},
+	"🖤": {
+		"nome": "Coração preto",
+		"palavras": "luto, humor sombrio, estilo, tristeza"
+	},
+	"💝": {
+		"nome": "Coração com laço",
+		"palavras": "presente, amor, carinho"
+	},
+	"💞": {
+		"nome": "Corações girando",
+		"palavras": "amor, romance, paixão"
+	},
+	"💟": {
+		"nome": "Coração",
+		"palavras": "coração, emoji, U+1F49F"
+	},
+	"❣": {
+		"nome": "Coração",
+		"palavras": "coração, emoji, U+2763"
+	},
+	"💌": {
+		"nome": "Amor",
+		"palavras": "amor, emoji, U+1F48C"
+	},
+	"💤": {
+		"nome": "Símbolo de sono",
+		"palavras": "dormir, sono, cansaço, ronco"
+	},
+	"💢": {
+		"nome": "Símbolo",
+		"palavras": "emoji, símbolo"
+	},
+	"💣": {
+		"nome": "Bomba",
+		"palavras": "emoji, bomba"
+	},
+	"💥": {
+		"nome": "Explosão",
+		"palavras": "impacto, colisão, surpresa, efeito"
+	},
+	"💦": {
+		"nome": "SPLASHemG símbolo",
+		"palavras": "emoji, splashemg símbolo"
+	},
+	"💨": {
+		"nome": "Símbolo",
+		"palavras": "emoji, símbolo"
+	},
+	"💫": {
+		"nome": "Tontura com estrelas",
+		"palavras": "estrela, vertigem, encanto, brilho"
+	},
+	"💬": {
+		"nome": "Balão de fala",
+		"palavras": "conversa, mensagem, diálogo, comentário"
+	},
+	"🗨": {
+		"nome": "Fala",
+		"palavras": "fala, emoji, U+1F5E8"
+	},
+	"🗯": {
+		"nome": "Direita",
+		"palavras": "emoji, direita"
+	},
+	"💭": {
+		"nome": "Balão de pensamento",
+		"palavras": "pensamento, ideia, imaginar, reflexão"
+	},
+	"🕳": {
+		"nome": "Buraco",
+		"palavras": "buraco, emoji, símbolo"
+	},
+	"👓": {
+		"nome": "OlhoGLASSES",
+		"palavras": "emoji, olhoglasses"
+	},
+	"🕶": {
+		"nome": "SolGLASSES",
+		"palavras": "emoji, solglasses"
+	},
+	"👔": {
+		"nome": "Gravata",
+		"palavras": "gravata, emoji, símbolo"
+	},
+	"👕": {
+		"nome": "T-camisa",
+		"palavras": "emoji, t-camisa"
+	},
+	"👖": {
+		"nome": "Calça jeans",
+		"palavras": "calça jeans, emoji, símbolo"
+	},
+	"👗": {
+		"nome": "Vestido",
+		"palavras": "vestido, emoji, símbolo"
+	},
+	"👘": {
+		"nome": "KIMsobreO",
+		"palavras": "emoji, kimsobreo"
+	},
+	"👙": {
+		"nome": "BIKemI",
+		"palavras": "emoji, bikemi"
+	},
+	"👚": {
+		"nome": "MulherS",
+		"palavras": "emoji, mulhers"
+	},
+	"👛": {
+		"nome": "Carteira feminina",
+		"palavras": "carteira feminina, emoji, símbolo"
+	},
+	"👜": {
+		"nome": "Mãobolsa",
+		"palavras": "emoji, mãobolsa"
+	},
+	"👝": {
+		"nome": "Bolsa pequena",
+		"palavras": "bolsa pequena, emoji, símbolo"
+	},
+	"🛍": {
+		"nome": "SHOPPemG bolsaS",
+		"palavras": "emoji, shoppemg bolsas"
+	},
+	"🎒": {
+		"nome": "Escola",
+		"palavras": "escola, emoji, U+1F392"
+	},
+	"👞": {
+		"nome": "HomemS",
+		"palavras": "emoji, homems"
+	},
+	"👟": {
+		"nome": "Tênis",
+		"palavras": "tênis, emoji, símbolo"
+	},
+	"👠": {
+		"nome": "Sapato de salto alto",
+		"palavras": "sapato de salto alto, emoji, símbolo"
+	},
+	"👡": {
+		"nome": "MulherS SeAL",
+		"palavras": "emoji, mulhers seal"
+	},
+	"👢": {
+		"nome": "MulherS",
+		"palavras": "emoji, mulhers"
+	},
+	"👑": {
+		"nome": "Coroa",
+		"palavras": "emoji, coroa"
+	},
+	"👒": {
+		"nome": "MulherS",
+		"palavras": "emoji, mulhers"
+	},
+	"🎩": {
+		"nome": "Cartola",
+		"palavras": "cartola, emoji, símbolo"
+	},
+	"🎓": {
+		"nome": "GRADUATIsobre",
+		"palavras": "emoji, graduatisobre"
+	},
+	"⛑": {
+		"nome": "Com branco cruz",
+		"palavras": "com branco cruz, emoji, U+26D1"
+	},
+	"📿": {
+		"nome": "Contas de oração",
+		"palavras": "contas de oração, emoji, símbolo"
+	},
+	"💄": {
+		"nome": "LIPSmarca de seleção",
+		"palavras": "emoji, lipsmarca de seleção"
+	},
+	"💍": {
+		"nome": "RemG",
+		"palavras": "emoji, remg"
+	},
+	"💎": {
+		"nome": "STsobreE",
+		"palavras": "emoji, stsobree"
+	},
+	"🐵": {
+		"nome": "Rosto de macaco",
+		"palavras": "macaco, animal, primata"
+	},
+	"🐒": {
+		"nome": "Macaco",
+		"palavras": "macaco, emoji, U+1F412"
+	},
+	"🦍": {
+		"nome": "GouILLA",
+		"palavras": "emoji, gouilla"
+	},
+	"🐶": {
+		"nome": "Rosto de cachorro",
+		"palavras": "cachorro, cão, animal de estimação"
+	},
+	"🐕": {
+		"nome": "Cachorro",
+		"palavras": "cachorro, emoji, U+1F415"
+	},
+	"🐩": {
+		"nome": "Poodle",
+		"palavras": "poodle, emoji, símbolo"
+	},
+	"🐺": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F43A"
+	},
+	"🦊": {
+		"nome": "Raposa",
+		"palavras": "animal, astúcia, natureza"
+	},
+	"🐱": {
+		"nome": "Rosto de gato",
+		"palavras": "gato, felino, animal de estimação"
+	},
+	"🐈": {
+		"nome": "Gato",
+		"palavras": "gato, emoji, U+1F408"
+	},
+	"🦁": {
+		"nome": "Leão",
+		"palavras": "animal, felino, savana"
+	},
+	"🐯": {
+		"nome": "Tigre rosto",
+		"palavras": "tigre rosto, emoji, U+1F42F"
+	},
+	"🐅": {
+		"nome": "Tigre",
+		"palavras": "tigre, emoji, U+1F405"
+	},
+	"🐆": {
+		"nome": "Leopardo",
+		"palavras": "leopardo, emoji, símbolo"
+	},
+	"🐴": {
+		"nome": "Cavalo rosto",
+		"palavras": "cavalo rosto, emoji, U+1F434"
+	},
+	"🐎": {
+		"nome": "Cavalo",
+		"palavras": "cavalo, emoji, U+1F40E"
+	},
+	"🦌": {
+		"nome": "Cervo",
+		"palavras": "cervo, emoji, símbolo"
+	},
+	"🦄": {
+		"nome": "Unicórnio",
+		"palavras": "fantasia, magia, cavalo"
+	},
+	"🐮": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F42E"
+	},
+	"🐂": {
+		"nome": "Boi",
+		"palavras": "boi, emoji, símbolo"
+	},
+	"🐃": {
+		"nome": "Água",
+		"palavras": "água, emoji, U+1F403"
+	},
+	"🐄": {
+		"nome": "Vaca",
+		"palavras": "emoji, vaca"
+	},
+	"🐷": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F437"
+	},
+	"🐖": {
+		"nome": "Porco",
+		"palavras": "emoji, porco"
+	},
+	"🐗": {
+		"nome": "Javali",
+		"palavras": "javali, emoji, símbolo"
+	},
+	"🐽": {
+		"nome": "Porco nariz",
+		"palavras": "emoji, porco nariz"
+	},
+	"🐏": {
+		"nome": "Carneiro",
+		"palavras": "carneiro, emoji, símbolo"
+	},
+	"🐑": {
+		"nome": "Ovelha",
+		"palavras": "ovelha, emoji, símbolo"
+	},
+	"🐐": {
+		"nome": "Cabra",
+		"palavras": "cabra, emoji, símbolo"
+	},
+	"🐪": {
+		"nome": "Camelo",
+		"palavras": "camelo, emoji, símbolo"
+	},
+	"🐫": {
+		"nome": "Camelo de duas corcovas",
+		"palavras": "camelo de duas corcovas, emoji, símbolo"
+	},
+	"🐘": {
+		"nome": "Elefante",
+		"palavras": "elefante, emoji, símbolo"
+	},
+	"🦏": {
+		"nome": "RHemOCEROS",
+		"palavras": "emoji, rhemoceros"
+	},
+	"🐭": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F42D"
+	},
+	"🐁": {
+		"nome": "Rato",
+		"palavras": "emoji, rato"
+	},
+	"🐀": {
+		"nome": "Rato",
+		"palavras": "emoji, rato"
+	},
+	"🐹": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F439"
+	},
+	"🐰": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F430"
+	},
+	"🐇": {
+		"nome": "Coelho",
+		"palavras": "emoji, coelho"
+	},
+	"🐿": {
+		"nome": "Esquilo",
+		"palavras": "esquilo, emoji, símbolo"
+	},
+	"🦇": {
+		"nome": "Morcego",
+		"palavras": "morcego, emoji, símbolo"
+	},
+	"🐻": {
+		"nome": "Urso",
+		"palavras": "animal, floresta, natureza"
+	},
+	"🐨": {
+		"nome": "Coala",
+		"palavras": "coala, emoji, símbolo"
+	},
+	"🐼": {
+		"nome": "Panda",
+		"palavras": "urso, animal, China"
+	},
+	"🐾": {
+		"nome": "PRemTS",
+		"palavras": "emoji, premts"
+	},
+	"🦃": {
+		"nome": "TURchave",
+		"palavras": "emoji, turchave"
+	},
+	"🐔": {
+		"nome": "Galinha",
+		"palavras": "galinha, emoji, símbolo"
+	},
+	"🐓": {
+		"nome": "Galo",
+		"palavras": "galo, emoji, símbolo"
+	},
+	"🐣": {
+		"nome": "HATCHemG",
+		"palavras": "emoji, hatchemg"
+	},
+	"🐤": {
+		"nome": "Bebê",
+		"palavras": "bebê, emoji, U+1F424"
+	},
+	"🐥": {
+		"nome": "Bebê",
+		"palavras": "bebê, emoji, U+1F425"
+	},
+	"🐦": {
+		"nome": "Pássaro",
+		"palavras": "pássaro, emoji, U+1F426"
+	},
+	"🐧": {
+		"nome": "PENGUem",
+		"palavras": "emoji, penguem"
+	},
+	"🕊": {
+		"nome": "De",
+		"palavras": "de, emoji, U+1F54A"
+	},
+	"🦅": {
+		"nome": "Águia",
+		"palavras": "águia, emoji, símbolo"
+	},
+	"🦆": {
+		"nome": "Pato",
+		"palavras": "pato, emoji, símbolo"
+	},
+	"🦉": {
+		"nome": "Coruja",
+		"palavras": "coruja, emoji, símbolo"
+	},
+	"🐸": {
+		"nome": "Sapo",
+		"palavras": "anfíbio, lago, natureza"
+	},
+	"🐊": {
+		"nome": "Crocodilo",
+		"palavras": "crocodilo, emoji, símbolo"
+	},
+	"🐢": {
+		"nome": "Tartaruga",
+		"palavras": "tartaruga, emoji, símbolo"
+	},
+	"🦎": {
+		"nome": "Lagarto",
+		"palavras": "lagarto, emoji, símbolo"
+	},
+	"🐍": {
+		"nome": "Cobra",
+		"palavras": "cobra, emoji, símbolo"
+	},
+	"🐲": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F432"
+	},
+	"🐉": {
+		"nome": "Dragão",
+		"palavras": "emoji, dragão"
+	},
+	"🐳": {
+		"nome": "Baleia",
+		"palavras": "baleia, emoji, U+1F433"
+	},
+	"🐋": {
+		"nome": "Baleia",
+		"palavras": "baleia, emoji, U+1F40B"
+	},
+	"🐬": {
+		"nome": "Golfinho",
+		"palavras": "emoji, golfinho"
+	},
+	"🐟": {
+		"nome": "Peixe",
+		"palavras": "peixe, emoji, U+1F41F"
+	},
+	"🐠": {
+		"nome": "Peixe",
+		"palavras": "peixe, emoji, U+1F420"
+	},
+	"🐡": {
+		"nome": "BLOWpeixe",
+		"palavras": "emoji, blowpeixe"
+	},
+	"🦈": {
+		"nome": "Tubarão",
+		"palavras": "tubarão, emoji, símbolo"
+	},
+	"🐙": {
+		"nome": "Polvo",
+		"palavras": "polvo, emoji, símbolo"
+	},
+	"🐚": {
+		"nome": "Concha",
+		"palavras": "concha, emoji, símbolo"
+	},
+	"🦀": {
+		"nome": "Caranguejo",
+		"palavras": "caranguejo, emoji, símbolo"
+	},
+	"🦐": {
+		"nome": "Camarão",
+		"palavras": "camarão, emoji, símbolo"
+	},
+	"🦑": {
+		"nome": "Lula",
+		"palavras": "lula, emoji, símbolo"
+	},
+	"🦋": {
+		"nome": "Borboleta",
+		"palavras": "inseto, transformação, natureza"
+	},
+	"🐌": {
+		"nome": "Caracol",
+		"palavras": "caracol, emoji, símbolo"
+	},
+	"🐛": {
+		"nome": "Lagarta",
+		"palavras": "lagarta, emoji, símbolo"
+	},
+	"🐜": {
+		"nome": "Formiga",
+		"palavras": "formiga, emoji, símbolo"
+	},
+	"🐝": {
+		"nome": "Abelha",
+		"palavras": "inseto, mel, colmeia, natureza"
+	},
+	"🐞": {
+		"nome": "AbelhaTLE",
+		"palavras": "emoji, abelhatle"
+	},
+	"🕷": {
+		"nome": "Aranha",
+		"palavras": "aranha, emoji, símbolo"
+	},
+	"🕸": {
+		"nome": "Teia de aranha",
+		"palavras": "teia de aranha, emoji, símbolo"
+	},
+	"🦂": {
+		"nome": "SCouPIsobre",
+		"palavras": "emoji, scoupisobre"
+	},
+	"💐": {
+		"nome": "Buquê de flores",
+		"palavras": "buquê de flores, emoji, símbolo"
+	},
+	"🌸": {
+		"nome": "Flor de cerejeira",
+		"palavras": "flor de cerejeira, emoji, símbolo"
+	},
+	"💮": {
+		"nome": "Branco flor",
+		"palavras": "branco flor, emoji, U+1F4AE"
+	},
+	"🏵": {
+		"nome": "Roseta",
+		"palavras": "roseta, emoji, símbolo"
+	},
+	"🌹": {
+		"nome": "Rosa",
+		"palavras": "flor, amor, romance, jardim"
+	},
+	"🥀": {
+		"nome": "Flor",
+		"palavras": "flor, emoji, U+1F940"
+	},
+	"🌺": {
+		"nome": "Hibisco",
+		"palavras": "hibisco, emoji, símbolo"
+	},
+	"🌻": {
+		"nome": "Girassol",
+		"palavras": "flor, sol, jardim, natureza"
+	},
+	"🌼": {
+		"nome": "Flor amarela",
+		"palavras": "flor amarela, emoji, símbolo"
+	},
+	"🌷": {
+		"nome": "Tulipa",
+		"palavras": "tulipa, emoji, símbolo"
+	},
+	"🌱": {
+		"nome": "Muda de planta",
+		"palavras": "crescimento, natureza, sustentabilidade"
+	},
+	"🌲": {
+		"nome": "Árvore",
+		"palavras": "árvore, emoji, U+1F332"
+	},
+	"🌳": {
+		"nome": "Árvore de folhas verdes",
+		"palavras": "árvore, natureza, meio ambiente"
+	},
+	"🌴": {
+		"nome": "Palma árvore",
+		"palavras": "palma árvore, emoji, U+1F334"
+	},
+	"🌵": {
+		"nome": "Cacto",
+		"palavras": "cacto, emoji, símbolo"
+	},
+	"🌾": {
+		"nome": "De",
+		"palavras": "de, emoji, U+1F33E"
+	},
+	"🌿": {
+		"nome": "Erva",
+		"palavras": "erva, emoji, símbolo"
+	},
+	"☘": {
+		"nome": "Trevo",
+		"palavras": "trevo, emoji, símbolo"
+	},
+	"🍀": {
+		"nome": "Folha",
+		"palavras": "folha, emoji, U+1F340"
+	},
+	"🍁": {
+		"nome": "Folha",
+		"palavras": "folha, emoji, U+1F341"
+	},
+	"🍂": {
+		"nome": "Folha",
+		"palavras": "folha, emoji, U+1F342"
+	},
+	"🍃": {
+		"nome": "Folha",
+		"palavras": "folha, emoji, U+1F343"
+	},
+	"🍇": {
+		"nome": "Uvas",
+		"palavras": "fruta, vinho, alimento"
+	},
+	"🍈": {
+		"nome": "MELsobre",
+		"palavras": "emoji, melsobre"
+	},
+	"🍉": {
+		"nome": "Melancia",
+		"palavras": "fruta, verão, alimento"
+	},
+	"🍊": {
+		"nome": "TANGERemE",
+		"palavras": "emoji, tangereme"
+	},
+	"🍋": {
+		"nome": "LEMsobre",
+		"palavras": "emoji, lemsobre"
+	},
+	"🍌": {
+		"nome": "Banana",
+		"palavras": "fruta, alimento, comida"
+	},
+	"🍍": {
+		"nome": "Abacaxi",
+		"palavras": "fruta, tropical, alimento"
+	},
+	"🍎": {
+		"nome": "Maçã vermelha",
+		"palavras": "fruta, alimento, comida"
+	},
+	"🍏": {
+		"nome": "Verde maçã",
+		"palavras": "verde maçã, emoji, U+1F34F"
+	},
+	"🍐": {
+		"nome": "Porelha",
+		"palavras": "emoji, porelha"
+	},
+	"🍑": {
+		"nome": "Pêssego",
+		"palavras": "fruta, alimento, duplo sentido"
+	},
+	"🍒": {
+		"nome": "Cerejas",
+		"palavras": "fruta, alimento"
+	},
+	"🍓": {
+		"nome": "Morango",
+		"palavras": "fruta, vermelho, alimento"
+	},
+	"🥝": {
+		"nome": "Kiwi",
+		"palavras": "kiwi, emoji, símbolo"
+	},
+	"🍅": {
+		"nome": "Tomate",
+		"palavras": "tomate, emoji, símbolo"
+	},
+	"🥑": {
+		"nome": "Abacate",
+		"palavras": "fruta, comida, alimento"
+	},
+	"🍆": {
+		"nome": "Berinjela",
+		"palavras": "legume, alimento, comida, duplo sentido"
+	},
+	"🥔": {
+		"nome": "Batata",
+		"palavras": "batata, emoji, símbolo"
+	},
+	"🥕": {
+		"nome": "Cenoura",
+		"palavras": "legume, comida, alimento"
+	},
+	"🌽": {
+		"nome": "Espiga de milho",
+		"palavras": "milho, comida, alimento"
+	},
+	"🌶": {
+		"nome": "Pimenta",
+		"palavras": "pimenta, emoji, símbolo"
+	},
+	"🥒": {
+		"nome": "Pepino",
+		"palavras": "pepino, emoji, símbolo"
+	},
+	"🍄": {
+		"nome": "Cogumelo",
+		"palavras": "cogumelo, emoji, símbolo"
+	},
+	"🥜": {
+		"nome": "Amendoim",
+		"palavras": "amendoim, emoji, símbolo"
+	},
+	"🌰": {
+		"nome": "Castanha",
+		"palavras": "castanha, emoji, símbolo"
+	},
+	"🍞": {
+		"nome": "Pão",
+		"palavras": "padaria, alimento, café da manhã"
+	},
+	"🥐": {
+		"nome": "Croissant",
+		"palavras": "pão, padaria, café da manhã"
+	},
+	"🥖": {
+		"nome": "Pão",
+		"palavras": "pão, emoji, U+1F956"
+	},
+	"🥞": {
+		"nome": "Panquecas",
+		"palavras": "panquecas, emoji, símbolo"
+	},
+	"🧀": {
+		"nome": "Fatia de queijo",
+		"palavras": "queijo, laticínio, comida"
+	},
+	"🍖": {
+		"nome": "Sobre osso",
+		"palavras": "emoji, sobre osso"
+	},
+	"🍗": {
+		"nome": "Perna",
+		"palavras": "emoji, perna"
+	},
+	"🥓": {
+		"nome": "BACsobre",
+		"palavras": "emoji, bacsobre"
+	},
+	"🍔": {
+		"nome": "Hambúrguer",
+		"palavras": "lanche, fast food, comida"
+	},
+	"🍟": {
+		"nome": "Batatas fritas",
+		"palavras": "lanche, fast food, comida"
+	},
+	"🍕": {
+		"nome": "Pizza",
+		"palavras": "comida, fatia, restaurante"
+	},
+	"🌭": {
+		"nome": "Cachorro",
+		"palavras": "cachorro, emoji, U+1F32D"
+	},
+	"🌮": {
+		"nome": "Taco",
+		"palavras": "comida mexicana, alimento"
+	},
+	"🌯": {
+		"nome": "Burrito",
+		"palavras": "burrito, emoji, símbolo"
+	},
+	"🥙": {
+		"nome": "FLATpão",
+		"palavras": "emoji, flatpão"
+	},
+	"🥚": {
+		"nome": "Ovo",
+		"palavras": "ovo, emoji, símbolo"
+	},
+	"🍳": {
+		"nome": "Cozinhando",
+		"palavras": "cozinhando, emoji, U+1F373"
+	},
+	"🥘": {
+		"nome": "De",
+		"palavras": "de, emoji, U+1F958"
+	},
+	"🍲": {
+		"nome": "De",
+		"palavras": "de, emoji, U+1F372"
+	},
+	"🥗": {
+		"nome": "Verde",
+		"palavras": "verde, emoji, U+1F957"
+	},
+	"🍿": {
+		"nome": "POPCouN",
+		"palavras": "emoji, popcoun"
+	},
+	"🍱": {
+		"nome": "Marmita japonesa",
+		"palavras": "marmita japonesa, emoji, símbolo"
+	},
+	"🍘": {
+		"nome": "Biscoito de arroz japonês",
+		"palavras": "biscoito de arroz japonês, emoji, símbolo"
+	},
+	"🍙": {
+		"nome": "Bola",
+		"palavras": "emoji, bola"
+	},
+	"🍚": {
+		"nome": "COokED",
+		"palavras": "emoji, cooked"
+	},
+	"🍛": {
+		"nome": "E",
+		"palavras": "emoji, e"
+	},
+	"🍜": {
+		"nome": "ScháMemG",
+		"palavras": "emoji, schámemg"
+	},
+	"🍝": {
+		"nome": "Espaguete",
+		"palavras": "espaguete, emoji, símbolo"
+	},
+	"🍠": {
+		"nome": "Batata-doce assada",
+		"palavras": "batata-doce assada, emoji, símbolo"
+	},
+	"🍢": {
+		"nome": "Espetinho japonês",
+		"palavras": "espetinho japonês, emoji, símbolo"
+	},
+	"🍣": {
+		"nome": "Sushi",
+		"palavras": "comida japonesa, peixe, arroz"
+	},
+	"🍤": {
+		"nome": "Camarão frito",
+		"palavras": "camarão frito, emoji, símbolo"
+	},
+	"🍥": {
+		"nome": "Peixe bolo com",
+		"palavras": "peixe bolo com, emoji, U+1F365"
+	},
+	"🍡": {
+		"nome": "Dango japonês",
+		"palavras": "dango japonês, emoji, símbolo"
+	},
+	"🍦": {
+		"nome": "Sorvete de casquinha",
+		"palavras": "sorvete de casquinha, emoji, símbolo"
+	},
+	"🍧": {
+		"nome": "Raspadinha de gelo",
+		"palavras": "raspadinha de gelo, emoji, símbolo"
+	},
+	"🍨": {
+		"nome": "Taça de sorvete",
+		"palavras": "taça de sorvete, emoji, símbolo"
+	},
+	"🍩": {
+		"nome": "Rosquinha",
+		"palavras": "rosquinha, emoji, símbolo"
+	},
+	"🍪": {
+		"nome": "COokIE",
+		"palavras": "emoji, cookie"
+	},
+	"🎂": {
+		"nome": "Bolo de aniversário",
+		"palavras": "aniversário, festa, parabéns"
+	},
+	"🍰": {
+		"nome": "Fatia de bolo",
+		"palavras": "sobremesa, aniversário, doce"
+	},
+	"🍫": {
+		"nome": "Barra de chocolate",
+		"palavras": "chocolate, doce, sobremesa"
+	},
+	"🍬": {
+		"nome": "CeY",
+		"palavras": "emoji, cey"
+	},
+	"🍭": {
+		"nome": "Pirulito",
+		"palavras": "pirulito, emoji, símbolo"
+	},
+	"🍮": {
+		"nome": "CUestrelaD",
+		"palavras": "emoji, cuestrelad"
+	},
+	"🍯": {
+		"nome": "HsobreEY",
+		"palavras": "emoji, hsobreey"
+	},
+	"🍼": {
+		"nome": "Bebê garrafa",
+		"palavras": "bebê garrafa, emoji, U+1F37C"
+	},
+	"🥛": {
+		"nome": "Copo de",
+		"palavras": "copo de, emoji, U+1F95B"
+	},
+	"☕": {
+		"nome": "Xícara de café",
+		"palavras": "café, bebida, cafeína, cafeteria"
+	},
+	"🍵": {
+		"nome": "CháCpara cima comOUT mãoLE",
+		"palavras": "emoji, chácpara cima comout mãole"
+	},
+	"🍶": {
+		"nome": "Garrafa",
+		"palavras": "garrafa, emoji, U+1F376"
+	},
+	"🍾": {
+		"nome": "Garrafa com",
+		"palavras": "garrafa com, emoji, U+1F37E"
+	},
+	"🍷": {
+		"nome": "Taça de vinho",
+		"palavras": "vinho, bebida, jantar"
+	},
+	"🍸": {
+		"nome": "Copo",
+		"palavras": "copo, emoji, U+1F378"
+	},
+	"🍹": {
+		"nome": "DRemK",
+		"palavras": "emoji, dremk"
+	},
+	"🍺": {
+		"nome": "Caneca de cerveja",
+		"palavras": "cerveja, bar, bebida"
+	},
+	"🍻": {
+		"nome": "Cerveja",
+		"palavras": "cerveja, emoji, U+1F37B"
+	},
+	"🥂": {
+		"nome": "CLemKemG",
+		"palavras": "emoji, clemkemg"
+	},
+	"🥃": {
+		"nome": "Copo",
+		"palavras": "copo, emoji, U+1F943"
+	},
+	"🍽": {
+		"nome": "Garfo faca com prato",
+		"palavras": "garfo faca com prato, emoji, U+1F37D"
+	},
+	"🍴": {
+		"nome": "Garfo faca",
+		"palavras": "garfo faca, emoji, U+1F374"
+	},
+	"🥄": {
+		"nome": "Colher",
+		"palavras": "colher, emoji, U+1F944"
+	},
+	"🔪": {
+		"nome": "Faca de cozinha",
+		"palavras": "faca de cozinha, emoji, símbolo"
+	},
+	"🏺": {
+		"nome": "AMPHouA",
+		"palavras": "emoji, amphoua"
+	},
+	"🌍": {
+		"nome": "Globo terrestre mostrando Europa e África",
+		"palavras": "mundo, planeta, terra, viagem"
+	},
+	"🌎": {
+		"nome": "Globo terrestre mostrando as Américas",
+		"palavras": "mundo, planeta, terra"
+	},
+	"🌏": {
+		"nome": "Terra globo",
+		"palavras": "terra globo, emoji, U+1F30F"
+	},
+	"🌐": {
+		"nome": "Globo com",
+		"palavras": "globo com, emoji, U+1F310"
+	},
+	"🗺": {
+		"nome": "Mundo",
+		"palavras": "mundo, emoji, U+1F5FA"
+	},
+	"🗾": {
+		"nome": "De japão",
+		"palavras": "de japão, emoji, U+1F5FE"
+	},
+	"🏔": {
+		"nome": "Neve",
+		"palavras": "neve, emoji, U+1F3D4"
+	},
+	"⛰": {
+		"nome": "MOUNTAem",
+		"palavras": "emoji, mountaem"
+	},
+	"🌋": {
+		"nome": "VOLCAnão",
+		"palavras": "emoji, volcanão"
+	},
+	"🗻": {
+		"nome": "Monte Fuji",
+		"palavras": "monte fuji, emoji, símbolo"
+	},
+	"🏕": {
+		"nome": "CAMPemG",
+		"palavras": "emoji, campemg"
+	},
+	"🏖": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F3D6"
+	},
+	"🏜": {
+		"nome": "Deserto",
+		"palavras": "deserto, emoji, símbolo"
+	},
+	"🏝": {
+		"nome": "ISLe",
+		"palavras": "emoji, isle"
+	},
+	"🏞": {
+		"nome": "NATIsobreAL",
+		"palavras": "emoji, natisobreal"
+	},
+	"🏟": {
+		"nome": "Estádio",
+		"palavras": "estádio, emoji, símbolo"
+	},
+	"🏛": {
+		"nome": "BUILDemG",
+		"palavras": "emoji, buildemg"
+	},
+	"🏗": {
+		"nome": "BUILDemG CsobreSTRUCTIsobre",
+		"palavras": "emoji, buildemg csobrestructisobre"
+	},
+	"🏘": {
+		"nome": "Casa",
+		"palavras": "casa, emoji, U+1F3D8"
+	},
+	"🏙": {
+		"nome": "Paisagem urbana",
+		"palavras": "paisagem urbana, emoji, símbolo"
+	},
+	"🏚": {
+		"nome": "Casa",
+		"palavras": "casa, emoji, U+1F3DA"
+	},
+	"🏠": {
+		"nome": "Casa",
+		"palavras": "moradia, lar, residência"
+	},
+	"🏡": {
+		"nome": "Casa com",
+		"palavras": "casa com, emoji, U+1F3E1"
+	},
+	"🏢": {
+		"nome": "Prédio comercial",
+		"palavras": "escritório, empresa, trabalho"
+	},
+	"🏣": {
+		"nome": "Escritório",
+		"palavras": "escritório, emoji, U+1F3E3"
+	},
+	"🏤": {
+		"nome": "Escritório",
+		"palavras": "escritório, emoji, U+1F3E4"
+	},
+	"🏥": {
+		"nome": "Hospital",
+		"palavras": "saúde, medicina, emergência"
+	},
+	"🏦": {
+		"nome": "Banco",
+		"palavras": "emoji, banco"
+	},
+	"🏨": {
+		"nome": "Hotel",
+		"palavras": "hotel, emoji, símbolo"
+	},
+	"🏩": {
+		"nome": "Amor",
+		"palavras": "amor, emoji, U+1F3E9"
+	},
+	"🏪": {
+		"nome": "CsobreVENIENCE STouE",
+		"palavras": "emoji, csobrevenience stoue"
+	},
+	"🏫": {
+		"nome": "Escola",
+		"palavras": "educação, ensino, estudante"
+	},
+	"🏬": {
+		"nome": "STouE",
+		"palavras": "emoji, stoue"
+	},
+	"🏭": {
+		"nome": "FACTouY",
+		"palavras": "emoji, factouy"
+	},
+	"🏯": {
+		"nome": "Japonês",
+		"palavras": "emoji, japonês"
+	},
+	"🏰": {
+		"nome": "Castelo",
+		"palavras": "castelo, emoji, símbolo"
+	},
+	"💒": {
+		"nome": "WEDDemG",
+		"palavras": "emoji, weddemg"
+	},
+	"🗼": {
+		"nome": "TokYO",
+		"palavras": "emoji, tokyo"
+	},
+	"🗽": {
+		"nome": "De",
+		"palavras": "de, emoji, U+1F5FD"
+	},
+	"⛪": {
+		"nome": "Igreja",
+		"palavras": "igreja, emoji, símbolo"
+	},
+	"🕌": {
+		"nome": "Mesquita",
+		"palavras": "mesquita, emoji, símbolo"
+	},
+	"🕍": {
+		"nome": "Sinagoga",
+		"palavras": "sinagoga, emoji, símbolo"
+	},
+	"⛩": {
+		"nome": "SHemTO SHRemE",
+		"palavras": "emoji, shemto shreme"
+	},
+	"🕋": {
+		"nome": "Caaba",
+		"palavras": "caaba, emoji, símbolo"
+	},
+	"⛲": {
+		"nome": "FOUNTAem",
+		"palavras": "emoji, fountaem"
+	},
+	"⛺": {
+		"nome": "Barraca de camping",
+		"palavras": "barraca de camping, emoji, símbolo"
+	},
+	"🌁": {
+		"nome": "Neblina",
+		"palavras": "neblina, emoji, símbolo"
+	},
+	"🌃": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F303"
+	},
+	"🌄": {
+		"nome": "SolRISE MOUNTAemS",
+		"palavras": "emoji, solrise mountaems"
+	},
+	"🌅": {
+		"nome": "SolRISE",
+		"palavras": "emoji, solrise"
+	},
+	"🌆": {
+		"nome": "Cidade ao entardecer",
+		"palavras": "cidade ao entardecer, emoji, símbolo"
+	},
+	"🌇": {
+		"nome": "SolSET BUILDemGS",
+		"palavras": "emoji, solset buildemgs"
+	},
+	"🌉": {
+		"nome": "Ponte à noite",
+		"palavras": "ponte à noite, emoji, símbolo"
+	},
+	"♨": {
+		"nome": "SPRemGS",
+		"palavras": "emoji, spremgs"
+	},
+	"🌌": {
+		"nome": "Via Láctea",
+		"palavras": "via láctea, emoji, símbolo"
+	},
+	"🎠": {
+		"nome": "Cavalo",
+		"palavras": "cavalo, emoji, U+1F3A0"
+	},
+	"🎡": {
+		"nome": "Roda-gigante",
+		"palavras": "roda-gigante, emoji, símbolo"
+	},
+	"🎢": {
+		"nome": "Montanha-russa",
+		"palavras": "montanha-russa, emoji, símbolo"
+	},
+	"💈": {
+		"nome": "Barber pole",
+		"palavras": "emoji, barber pole"
+	},
+	"🎪": {
+		"nome": "Circus barraca",
+		"palavras": "emoji, circus barraca"
+	},
+	"🎭": {
+		"nome": "PERFouMemG",
+		"palavras": "emoji, perfoumemg"
+	},
+	"🖼": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F5BC"
+	},
+	"🎨": {
+		"nome": "Artist palette",
+		"palavras": "emoji, artist palette"
+	},
+	"🎰": {
+		"nome": "MACHemE",
+		"palavras": "emoji, macheme"
+	},
+	"🚂": {
+		"nome": "ScháM",
+		"palavras": "emoji, schám"
+	},
+	"🚃": {
+		"nome": "Carro",
+		"palavras": "carro, emoji, U+1F683"
+	},
+	"🚄": {
+		"nome": "Trem",
+		"palavras": "trem, emoji, U+1F684"
+	},
+	"🚅": {
+		"nome": "Trem com",
+		"palavras": "trem com, emoji, U+1F685"
+	},
+	"🚆": {
+		"nome": "Trem",
+		"palavras": "trem, emoji, U+1F686"
+	},
+	"🚇": {
+		"nome": "Metro",
+		"palavras": "emoji, metro"
+	},
+	"🚈": {
+		"nome": "Luz",
+		"palavras": "luz, emoji, U+1F688"
+	},
+	"🚉": {
+		"nome": "STATIsobre",
+		"palavras": "emoji, statisobre"
+	},
+	"🚊": {
+		"nome": "Tcarneiro",
+		"palavras": "emoji, tcarneiro"
+	},
+	"🚝": {
+		"nome": "MsobreouAIL",
+		"palavras": "emoji, msobreouail"
+	},
+	"🚞": {
+		"nome": "MOUNTAem",
+		"palavras": "emoji, mountaem"
+	},
+	"🚋": {
+		"nome": "Carro",
+		"palavras": "carro, emoji, U+1F68B"
+	},
+	"🚌": {
+		"nome": "Ônibus",
+		"palavras": "transporte público, veículo"
+	},
+	"🚍": {
+		"nome": "Ônibus",
+		"palavras": "ônibus, emoji, U+1F68D"
+	},
+	"🚎": {
+		"nome": "TROLLEYônibus",
+		"palavras": "emoji, trolleyônibus"
+	},
+	"🚐": {
+		"nome": "MemIônibus",
+		"palavras": "emoji, memiônibus"
+	},
+	"🚑": {
+		"nome": "Ambulância",
+		"palavras": "emergência, saúde, hospital, veículo"
+	},
+	"🚒": {
+		"nome": "Caminhão de bombeiros",
+		"palavras": "bombeiro, incêndio, emergência"
+	},
+	"🚓": {
+		"nome": "Carro de polícia",
+		"palavras": "polícia, segurança, viatura"
+	},
+	"🚔": {
+		"nome": "Carro",
+		"palavras": "carro, emoji, U+1F694"
+	},
+	"🚕": {
+		"nome": "Táxi",
+		"palavras": "carro, transporte, corrida"
+	},
+	"🚖": {
+		"nome": "SobreCOMemG",
+		"palavras": "emoji, sobrecomemg"
+	},
+	"🚗": {
+		"nome": "Automóvel",
+		"palavras": "carro, veículo, transporte"
+	},
+	"🚘": {
+		"nome": "Automóvel",
+		"palavras": "automóvel, emoji, U+1F698"
+	},
+	"🚙": {
+		"nome": "RECREATIsobreAL",
+		"palavras": "emoji, recreatisobreal"
+	},
+	"🚚": {
+		"nome": "Delivery truck",
+		"palavras": "emoji, delivery truck"
+	},
+	"🚛": {
+		"nome": "LouRY",
+		"palavras": "emoji, loury"
+	},
+	"🚜": {
+		"nome": "TRACTou",
+		"palavras": "emoji, tractou"
+	},
+	"🚲": {
+		"nome": "Bicicleta",
+		"palavras": "ciclismo, transporte, pedal"
+	},
+	"🛴": {
+		"nome": "Scooter",
+		"palavras": "emoji, scooter"
+	},
+	"🛵": {
+		"nome": "MOTou",
+		"palavras": "emoji, motou"
+	},
+	"🚏": {
+		"nome": "Ônibus",
+		"palavras": "ônibus, emoji, U+1F68F"
+	},
+	"🛣": {
+		"nome": "MOTouWAY",
+		"palavras": "emoji, motouway"
+	},
+	"🛤": {
+		"nome": "Railláctea track",
+		"palavras": "emoji, railláctea track"
+	},
+	"⛽": {
+		"nome": "Fuel pump",
+		"palavras": "emoji, fuel pump"
+	},
+	"🚨": {
+		"nome": "Luz",
+		"palavras": "luz, emoji, U+1F6A8"
+	},
+	"🚥": {
+		"nome": "Luz",
+		"palavras": "luz, emoji, U+1F6A5"
+	},
+	"🚦": {
+		"nome": "Luz",
+		"palavras": "luz, emoji, U+1F6A6"
+	},
+	"🚧": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+1F6A7"
+	},
+	"🛑": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+1F6D1"
+	},
+	"⚓": {
+		"nome": "ANCHou",
+		"palavras": "emoji, anchou"
+	},
+	"⛵": {
+		"nome": "Sailboat",
+		"palavras": "emoji, sailboat"
+	},
+	"🛶": {
+		"nome": "CAnãoE",
+		"palavras": "emoji, canãoe"
+	},
+	"🚤": {
+		"nome": "Speedboat",
+		"palavras": "emoji, speedboat"
+	},
+	"🛳": {
+		"nome": "Passenger ship",
+		"palavras": "emoji, passenger ship"
+	},
+	"⛴": {
+		"nome": "Ferry",
+		"palavras": "emoji, ferry"
+	},
+	"🛥": {
+		"nome": "MOTou",
+		"palavras": "emoji, motou"
+	},
+	"🚢": {
+		"nome": "Ship",
+		"palavras": "emoji, ship"
+	},
+	"✈": {
+		"nome": "Avião",
+		"palavras": "avião, emoji, U+2708"
+	},
+	"🛩": {
+		"nome": "Avião",
+		"palavras": "avião, emoji, U+1F6E9"
+	},
+	"🛫": {
+		"nome": "Avião",
+		"palavras": "avião, emoji, U+1F6EB"
+	},
+	"🛬": {
+		"nome": "Avião",
+		"palavras": "avião, emoji, U+1F6EC"
+	},
+	"💺": {
+		"nome": "Seat",
+		"palavras": "emoji, seat"
+	},
+	"🚁": {
+		"nome": "Helicopter",
+		"palavras": "emoji, helicopter"
+	},
+	"🚟": {
+		"nome": "SUSPENSIsobre",
+		"palavras": "emoji, suspensisobre"
+	},
+	"🚠": {
+		"nome": "MOUNTAem",
+		"palavras": "emoji, mountaem"
+	},
+	"🚡": {
+		"nome": "Aerial tcarneiroláctea",
+		"palavras": "emoji, aerial tcarneiroláctea"
+	},
+	"🚀": {
+		"nome": "Foguete",
+		"palavras": "espaço, lançamento, velocidade, tecnologia"
+	},
+	"🛰": {
+		"nome": "Satellite",
+		"palavras": "emoji, satellite"
+	},
+	"🛎": {
+		"nome": "Sino",
+		"palavras": "sino, emoji, U+1F6CE"
+	},
+	"🚪": {
+		"nome": "DOou",
+		"palavras": "emoji, doou"
+	},
+	"🛌": {
+		"nome": "Dormindo",
+		"palavras": "dormindo, emoji, U+1F6CC"
+	},
+	"🛏": {
+		"nome": "Cama",
+		"palavras": "emoji, cama"
+	},
+	"🛋": {
+		"nome": "E",
+		"palavras": "emoji, e"
+	},
+	"🚽": {
+		"nome": "Vaso sanitário",
+		"palavras": "emoji, vaso sanitário"
+	},
+	"🚿": {
+		"nome": "Chuveiro",
+		"palavras": "emoji, chuveiro"
+	},
+	"🛀": {
+		"nome": "Banho",
+		"palavras": "emoji, banho"
+	},
+	"🛀🏻": {
+		"nome": "Banho (pele clara)",
+		"palavras": "emoji, banho, pele clara, tom de pele"
+	},
+	"🛀🏼": {
+		"nome": "Banho (pele clara média)",
+		"palavras": "emoji, banho, pele clara média, tom de pele"
+	},
+	"🛀🏽": {
+		"nome": "Banho (pele morena média)",
+		"palavras": "emoji, banho, pele morena média, tom de pele"
+	},
+	"🛀🏾": {
+		"nome": "Banho (pele morena escura)",
+		"palavras": "emoji, banho, pele morena escura, tom de pele"
+	},
+	"🛀🏿": {
+		"nome": "Banho (pele escura)",
+		"palavras": "emoji, banho, pele escura, tom de pele"
+	},
+	"🛁": {
+		"nome": "BanhoTUB",
+		"palavras": "emoji, banhotub"
+	},
+	"⌛": {
+		"nome": "Hourglass",
+		"palavras": "emoji, hourglass"
+	},
+	"⏳": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+23F3"
+	},
+	"⌚": {
+		"nome": "Relógio",
+		"palavras": "relógio, emoji, U+231A"
+	},
+	"⏰": {
+		"nome": "Despertador",
+		"palavras": "hora, alarme, acordar, tempo"
+	},
+	"⏱": {
+		"nome": "STOPrelógio",
+		"palavras": "emoji, stoprelógio"
+	},
+	"⏲": {
+		"nome": "Relógio",
+		"palavras": "relógio, emoji, U+23F2"
+	},
+	"🕰": {
+		"nome": "Relógio",
+		"palavras": "relógio, emoji, U+1F570"
+	},
+	"🕛": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F55B"
+	},
+	"🕧": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F567"
+	},
+	"🕐": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F550"
+	},
+	"🕜": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F55C"
+	},
+	"🕑": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F551"
+	},
+	"🕝": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F55D"
+	},
+	"🕒": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F552"
+	},
+	"🕞": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F55E"
+	},
+	"🕓": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F553"
+	},
+	"🕟": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F55F"
+	},
+	"🕔": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F554"
+	},
+	"🕠": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F560"
+	},
+	"🕕": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F555"
+	},
+	"🕡": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F561"
+	},
+	"🕖": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F556"
+	},
+	"🕢": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F562"
+	},
+	"🕗": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F557"
+	},
+	"🕣": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F563"
+	},
+	"🕘": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F558"
+	},
+	"🕤": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F564"
+	},
+	"🕙": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F559"
+	},
+	"🕥": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F565"
+	},
+	"🕚": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F55A"
+	},
+	"🕦": {
+		"nome": "Relógio rosto",
+		"palavras": "relógio rosto, emoji, U+1F566"
+	},
+	"🌑": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F311"
+	},
+	"🌒": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F312"
+	},
+	"🌓": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F313"
+	},
+	"🌔": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F314"
+	},
+	"🌕": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F315"
+	},
+	"🌖": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F316"
+	},
+	"🌗": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F317"
+	},
+	"🌘": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F318"
+	},
+	"🌙": {
+		"nome": "Lua crescente",
+		"palavras": "noite, lua, sono, céu"
+	},
+	"🌚": {
+		"nome": "Lua com rosto",
+		"palavras": "lua com rosto, emoji, U+1F31A"
+	},
+	"🌛": {
+		"nome": "Lua com rosto",
+		"palavras": "lua com rosto, emoji, U+1F31B"
+	},
+	"🌜": {
+		"nome": "Lua com rosto",
+		"palavras": "lua com rosto, emoji, U+1F31C"
+	},
+	"🌡": {
+		"nome": "Thermometer",
+		"palavras": "emoji, thermometer"
+	},
+	"☀": {
+		"nome": "Preto sol com",
+		"palavras": "preto sol com, emoji, U+2600"
+	},
+	"🌝": {
+		"nome": "Lua com rosto",
+		"palavras": "lua com rosto, emoji, U+1F31D"
+	},
+	"🌞": {
+		"nome": "Sol com rosto",
+		"palavras": "sol com rosto, emoji, U+1F31E"
+	},
+	"⭐": {
+		"nome": "Estrela",
+		"palavras": "estrela, favorito, avaliação, destaque"
+	},
+	"🌟": {
+		"nome": "Estrela brilhante",
+		"palavras": "destaque, brilho, sucesso, especial"
+	},
+	"🌠": {
+		"nome": "Estrela",
+		"palavras": "estrela, emoji, U+1F320"
+	},
+	"☁": {
+		"nome": "Nuvem",
+		"palavras": "nuvem, emoji, U+2601"
+	},
+	"⛅": {
+		"nome": "Sol nuvem",
+		"palavras": "sol nuvem, emoji, U+26C5"
+	},
+	"⛈": {
+		"nome": "Nuvem chuva",
+		"palavras": "nuvem chuva, emoji, U+26C8"
+	},
+	"🌤": {
+		"nome": "Branco sol com nuvem",
+		"palavras": "branco sol com nuvem, emoji, U+1F324"
+	},
+	"🌥": {
+		"nome": "Branco sol nuvem",
+		"palavras": "branco sol nuvem, emoji, U+1F325"
+	},
+	"🌦": {
+		"nome": "Branco sol nuvem com chuva",
+		"palavras": "branco sol nuvem com chuva, emoji, U+1F326"
+	},
+	"🌧": {
+		"nome": "Nuvem com chuva",
+		"palavras": "nuvem com chuva, emoji, U+1F327"
+	},
+	"🌨": {
+		"nome": "Nuvem com neve",
+		"palavras": "nuvem com neve, emoji, U+1F328"
+	},
+	"🌩": {
+		"nome": "Nuvem com",
+		"palavras": "nuvem com, emoji, U+1F329"
+	},
+	"🌪": {
+		"nome": "Nuvem com",
+		"palavras": "nuvem com, emoji, U+1F32A"
+	},
+	"🌫": {
+		"nome": "Neblina",
+		"palavras": "emoji, neblina"
+	},
+	"🌬": {
+		"nome": "Rosto",
+		"palavras": "rosto, emoji, U+1F32C"
+	},
+	"🌀": {
+		"nome": "CYCLsobreE",
+		"palavras": "emoji, cyclsobree"
+	},
+	"🌈": {
+		"nome": "Arco-íris",
+		"palavras": "chuva, cores, esperança, natureza"
+	},
+	"🌂": {
+		"nome": "Fechados",
+		"palavras": "fechados, emoji, U+1F302"
+	},
+	"☂": {
+		"nome": "Umbrella",
+		"palavras": "emoji, umbrella"
+	},
+	"☔": {
+		"nome": "Com chuva",
+		"palavras": "com chuva, emoji, U+2614"
+	},
+	"⛱": {
+		"nome": "Sobre",
+		"palavras": "emoji, sobre"
+	},
+	"⚡": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+26A1"
+	},
+	"❄": {
+		"nome": "NeveFLAKE",
+		"palavras": "emoji, neveflake"
+	},
+	"☃": {
+		"nome": "Nevehomem",
+		"palavras": "emoji, nevehomem"
+	},
+	"⛄": {
+		"nome": "Neve",
+		"palavras": "neve, emoji, U+26C4"
+	},
+	"☄": {
+		"nome": "Comet",
+		"palavras": "emoji, comet"
+	},
+	"🔥": {
+		"nome": "Fogo",
+		"palavras": "quente, incêndio, chama, incrível, tendência"
+	},
+	"💧": {
+		"nome": "Droplet",
+		"palavras": "emoji, droplet"
+	},
+	"🌊": {
+		"nome": "Onda do mar",
+		"palavras": "mar, oceano, água, praia, surf"
+	},
+	"🎃": {
+		"nome": "O",
+		"palavras": "emoji, o"
+	},
+	"🎄": {
+		"nome": "Árvore",
+		"palavras": "árvore, emoji, U+1F384"
+	},
+	"🎆": {
+		"nome": "FogoWouKS",
+		"palavras": "emoji, fogowouks"
+	},
+	"🎇": {
+		"nome": "FogoWouK",
+		"palavras": "emoji, fogowouk"
+	},
+	"✨": {
+		"nome": "Brilhos",
+		"palavras": "brilho, magia, destaque, novidade, limpeza"
+	},
+	"🎈": {
+		"nome": "Balão",
+		"palavras": "balão, emoji, U+1F388"
+	},
+	"🎉": {
+		"nome": "Lança-confetes",
+		"palavras": "festa, comemoração, parabéns"
+	},
+	"🎊": {
+		"nome": "Confetes",
+		"palavras": "confetes, emoji, U+1F38A"
+	},
+	"🎋": {
+		"nome": "Árvore",
+		"palavras": "árvore, emoji, U+1F38B"
+	},
+	"🎍": {
+		"nome": "PemE DECOratoIsobre",
+		"palavras": "emoji, peme decoratoisobre"
+	},
+	"🎎": {
+		"nome": "Japonês",
+		"palavras": "emoji, japonês"
+	},
+	"🎏": {
+		"nome": "CarroP",
+		"palavras": "emoji, carrop"
+	},
+	"🎐": {
+		"nome": "WemD",
+		"palavras": "emoji, wemd"
+	},
+	"🎑": {
+		"nome": "Lua",
+		"palavras": "lua, emoji, U+1F391"
+	},
+	"🎀": {
+		"nome": "RIBBsobre",
+		"palavras": "emoji, ribbsobre"
+	},
+	"🎁": {
+		"nome": "Presente embrulhado",
+		"palavras": "presente, surpresa, aniversário"
+	},
+	"🎗": {
+		"nome": "REMemDER RIBBsobre",
+		"palavras": "emoji, rememder ribbsobre"
+	},
+	"🎟": {
+		"nome": "ADMISSIsobre marca de seleçãoETS",
+		"palavras": "emoji, admissisobre marca de seleçãoets"
+	},
+	"🎫": {
+		"nome": "Marca de seleçãoET",
+		"palavras": "emoji, marca de seleçãoet"
+	},
+	"🎖": {
+		"nome": "Medalha",
+		"palavras": "medalha, emoji, U+1F396"
+	},
+	"🏆": {
+		"nome": "Troféu",
+		"palavras": "vitória, prêmio, competição"
+	},
+	"🏅": {
+		"nome": "Medalha",
+		"palavras": "medalha, emoji, U+1F3C5"
+	},
+	"🥇": {
+		"nome": "Medalha",
+		"palavras": "medalha, emoji, U+1F947"
+	},
+	"🥈": {
+		"nome": "Medalha",
+		"palavras": "medalha, emoji, U+1F948"
+	},
+	"🥉": {
+		"nome": "Medalha",
+		"palavras": "medalha, emoji, U+1F949"
+	},
+	"⚽": {
+		"nome": "Bola de futebol",
+		"palavras": "futebol, esporte, jogo"
+	},
+	"⚾": {
+		"nome": "BASEbola",
+		"palavras": "emoji, basebola"
+	},
+	"🏀": {
+		"nome": "Bola de basquete",
+		"palavras": "basquete, esporte, jogo"
+	},
+	"🏐": {
+		"nome": "VOLLEYbola",
+		"palavras": "emoji, volleybola"
+	},
+	"🏈": {
+		"nome": "Futebol",
+		"palavras": "futebol, emoji, U+1F3C8"
+	},
+	"🏉": {
+		"nome": "Futebol",
+		"palavras": "futebol, emoji, U+1F3C9"
+	},
+	"🎾": {
+		"nome": "Tênis e bola",
+		"palavras": "emoji, tênis e bola"
+	},
+	"🎱": {
+		"nome": "Billiards",
+		"palavras": "emoji, billiards"
+	},
+	"🎳": {
+		"nome": "BOWLemG",
+		"palavras": "emoji, bowlemg"
+	},
+	"🏏": {
+		"nome": "E bola",
+		"palavras": "emoji, e bola"
+	},
+	"🏑": {
+		"nome": "HOCchave Smarca de seleção e bola",
+		"palavras": "emoji, hocchave smarca de seleção e bola"
+	},
+	"🏒": {
+		"nome": "HOCchave Smarca de seleção e",
+		"palavras": "emoji, hocchave smarca de seleção e"
+	},
+	"🏓": {
+		"nome": "Tênis e bola",
+		"palavras": "emoji, tênis e bola"
+	},
+	"🏸": {
+		"nome": "BADMemTsobre e",
+		"palavras": "emoji, badmemtsobre e"
+	},
+	"🥊": {
+		"nome": "BOXemG Gamor",
+		"palavras": "emoji, boxemg gamor"
+	},
+	"🥋": {
+		"nome": "UNIFouM",
+		"palavras": "emoji, unifoum"
+	},
+	"🥅": {
+		"nome": "Goal net",
+		"palavras": "emoji, goal net"
+	},
+	"🎯": {
+		"nome": "Direct hit",
+		"palavras": "emoji, direct hit"
+	},
+	"⛳": {
+		"nome": "Bandeira",
+		"palavras": "bandeira, emoji, U+26F3"
+	},
+	"⛸": {
+		"nome": "Gelo skate",
+		"palavras": "emoji, gelo skate"
+	},
+	"🎣": {
+		"nome": "Peixe",
+		"palavras": "peixe, emoji, U+1F3A3"
+	},
+	"🎽": {
+		"nome": "Correndo com",
+		"palavras": "correndo com, emoji, U+1F3BD"
+	},
+	"🎿": {
+		"nome": "E",
+		"palavras": "emoji, e"
+	},
+	"🎮": {
+		"nome": "Controle de videogame",
+		"palavras": "videogame, jogos, console"
+	},
+	"🕹": {
+		"nome": "AlegriaSmarca de seleção",
+		"palavras": "emoji, alegriasmarca de seleção"
+	},
+	"🎲": {
+		"nome": "Jogo",
+		"palavras": "emoji, jogo"
+	},
+	"♠": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+2660"
+	},
+	"♥": {
+		"nome": "Preto coração",
+		"palavras": "preto coração, emoji, U+2665"
+	},
+	"♦": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+2666"
+	},
+	"♣": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+2663"
+	},
+	"🃏": {
+		"nome": "Cartão preto",
+		"palavras": "cartão preto, emoji, U+1F0CF"
+	},
+	"🀄": {
+		"nome": "Vermelho",
+		"palavras": "vermelho, emoji, U+1F004"
+	},
+	"🎴": {
+		"nome": "Flor",
+		"palavras": "flor, emoji, U+1F3B4"
+	},
+	"🔇": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F507"
+	},
+	"🔈": {
+		"nome": "Speaker",
+		"palavras": "emoji, speaker"
+	},
+	"🔉": {
+		"nome": "Com onda",
+		"palavras": "com onda, emoji, U+1F509"
+	},
+	"🔊": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F50A"
+	},
+	"📢": {
+		"nome": "Public advestido loudspeaker",
+		"palavras": "emoji, public advestido loudspeaker"
+	},
+	"📣": {
+		"nome": "CHEERemG MEGAtelefone",
+		"palavras": "emoji, cheeremg megatelefone"
+	},
+	"📯": {
+		"nome": "HouN",
+		"palavras": "emoji, houn"
+	},
+	"🔔": {
+		"nome": "Sino",
+		"palavras": "notificação, alerta, aviso"
+	},
+	"🔕": {
+		"nome": "Sino com",
+		"palavras": "sino com, emoji, U+1F515"
+	},
+	"🎼": {
+		"nome": "MúsicaAL SCouE",
+		"palavras": "emoji, músicaal scoue"
+	},
+	"🎵": {
+		"nome": "Nota musical",
+		"palavras": "música, som, melodia"
+	},
+	"🎶": {
+		"nome": "MúsicaAL notaS",
+		"palavras": "emoji, músicaal notas"
+	},
+	"🎙": {
+		"nome": "Microfone",
+		"palavras": "microfone, emoji, U+1F399"
+	},
+	"🎚": {
+		"nome": "Level slider",
+		"palavras": "emoji, level slider"
+	},
+	"🎛": {
+		"nome": "CsobreTROL KnãoBS",
+		"palavras": "emoji, csobretrol knãobs"
+	},
+	"🎤": {
+		"nome": "Microfone",
+		"palavras": "microfone, emoji, U+1F3A4"
+	},
+	"🎧": {
+		"nome": "Fones de ouvido",
+		"palavras": "música, áudio, ouvir"
+	},
+	"📻": {
+		"nome": "Radio",
+		"palavras": "emoji, radio"
+	},
+	"🎷": {
+		"nome": "SAXOtelefone",
+		"palavras": "emoji, saxotelefone"
+	},
+	"🎸": {
+		"nome": "Guitar",
+		"palavras": "emoji, guitar"
+	},
+	"🎹": {
+		"nome": "MúsicaAL chaveBOARD",
+		"palavras": "emoji, músicaal chaveboard"
+	},
+	"🎺": {
+		"nome": "Trumpet",
+		"palavras": "emoji, trumpet"
+	},
+	"🎻": {
+		"nome": "VIOLem",
+		"palavras": "emoji, violem"
+	},
+	"🥁": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F941"
+	},
+	"📱": {
+		"nome": "Celular",
+		"palavras": "telefone, smartphone, tecnologia"
+	},
+	"📲": {
+		"nome": "Telefone com seta",
+		"palavras": "telefone com seta, emoji, U+1F4F2"
+	},
+	"☎": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+260E"
+	},
+	"📞": {
+		"nome": "Telefone",
+		"palavras": "ligação, contato, chamada"
+	},
+	"📟": {
+		"nome": "Pager",
+		"palavras": "emoji, pager"
+	},
+	"📠": {
+		"nome": "MACHemE",
+		"palavras": "emoji, macheme"
+	},
+	"🔋": {
+		"nome": "Morcegotery",
+		"palavras": "emoji, morcegotery"
+	},
+	"🔌": {
+		"nome": "Electric plug",
+		"palavras": "emoji, electric plug"
+	},
+	"💻": {
+		"nome": "Computador portátil",
+		"palavras": "notebook, computador, tecnologia"
+	},
+	"🖥": {
+		"nome": "Computador",
+		"palavras": "computador, emoji, U+1F5A5"
+	},
+	"🖨": {
+		"nome": "PRemTER",
+		"palavras": "emoji, premter"
+	},
+	"⌨": {
+		"nome": "ChaveBOARD",
+		"palavras": "emoji, chaveboard"
+	},
+	"🖱": {
+		"nome": "Botão",
+		"palavras": "botão, emoji, U+1F5B1"
+	},
+	"🖲": {
+		"nome": "TRACKbola",
+		"palavras": "emoji, trackbola"
+	},
+	"💽": {
+		"nome": "MemIDISC",
+		"palavras": "emoji, memidisc"
+	},
+	"💾": {
+		"nome": "Floppy disk",
+		"palavras": "emoji, floppy disk"
+	},
+	"💿": {
+		"nome": "Optical disc",
+		"palavras": "emoji, optical disc"
+	},
+	"📀": {
+		"nome": "Dvd",
+		"palavras": "emoji, dvd"
+	},
+	"🎥": {
+		"nome": "Câmera",
+		"palavras": "câmera, emoji, U+1F3A5"
+	},
+	"🎞": {
+		"nome": "Film fcarneiroes",
+		"palavras": "emoji, film fcarneiroes"
+	},
+	"📽": {
+		"nome": "PROJECTou",
+		"palavras": "emoji, projectou"
+	},
+	"🎬": {
+		"nome": "Clapper javalid",
+		"palavras": "emoji, clapper javalid"
+	},
+	"📺": {
+		"nome": "TELEVISIsobre",
+		"palavras": "emoji, televisisobre"
+	},
+	"📷": {
+		"nome": "Câmera fotográfica",
+		"palavras": "foto, fotografia, imagem"
+	},
+	"📸": {
+		"nome": "Câmera com flash",
+		"palavras": "fotografia, foto, imagem"
+	},
+	"📹": {
+		"nome": "Vídeo câmera",
+		"palavras": "vídeo câmera, emoji, U+1F4F9"
+	},
+	"📼": {
+		"nome": "Videocassette",
+		"palavras": "emoji, videocassette"
+	},
+	"🔍": {
+		"nome": "Lupa voltada para a esquerda",
+		"palavras": "pesquisa, busca, procurar"
+	},
+	"🔎": {
+		"nome": "Copo",
+		"palavras": "copo, emoji, U+1F50E"
+	},
+	"🔬": {
+		"nome": "Microscope",
+		"palavras": "emoji, microscope"
+	},
+	"🔭": {
+		"nome": "Telescope",
+		"palavras": "emoji, telescope"
+	},
+	"📡": {
+		"nome": "Satellite formigaenna",
+		"palavras": "emoji, satellite formigaenna"
+	},
+	"🕯": {
+		"nome": "CeLE",
+		"palavras": "emoji, cele"
+	},
+	"💡": {
+		"nome": "Lâmpada",
+		"palavras": "ideia, inspiração, luz"
+	},
+	"🔦": {
+		"nome": "TouCH",
+		"palavras": "emoji, touch"
+	},
+	"🏮": {
+		"nome": "Izakaya lformigaern",
+		"palavras": "emoji, izakaya lformigaern"
+	},
+	"📔": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F4D4"
+	},
+	"📕": {
+		"nome": "Fechados livro",
+		"palavras": "fechados livro, emoji, U+1F4D5"
+	},
+	"📖": {
+		"nome": "Livro aberto",
+		"palavras": "leitura, livro, estudo"
+	},
+	"📗": {
+		"nome": "Verde livro",
+		"palavras": "verde livro, emoji, U+1F4D7"
+	},
+	"📘": {
+		"nome": "Azul livro",
+		"palavras": "azul livro, emoji, U+1F4D8"
+	},
+	"📙": {
+		"nome": "Livro",
+		"palavras": "livro, emoji, U+1F4D9"
+	},
+	"📚": {
+		"nome": "Livros",
+		"palavras": "leitura, biblioteca, estudo, educação"
+	},
+	"📓": {
+		"nome": "Notalivro",
+		"palavras": "emoji, notalivro"
+	},
+	"📒": {
+		"nome": "Ledger",
+		"palavras": "emoji, ledger"
+	},
+	"📃": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F4C3"
+	},
+	"📜": {
+		"nome": "Scroll",
+		"palavras": "emoji, scroll"
+	},
+	"📄": {
+		"nome": "Para cima",
+		"palavras": "para cima, emoji, U+1F4C4"
+	},
+	"📰": {
+		"nome": "NovoSpapel",
+		"palavras": "emoji, novospapel"
+	},
+	"🗞": {
+		"nome": "Para cima novoSpapel",
+		"palavras": "emoji, para cima novospapel"
+	},
+	"📑": {
+		"nome": "Livromarca",
+		"palavras": "emoji, livromarca"
+	},
+	"🔖": {
+		"nome": "Livromarca",
+		"palavras": "emoji, livromarca"
+	},
+	"🏷": {
+		"nome": "Label",
+		"palavras": "emoji, label"
+	},
+	"💰": {
+		"nome": "Saco de dinheiro",
+		"palavras": "dinheiro, riqueza, pagamento"
+	},
+	"💴": {
+		"nome": "Nota de dinheiro com sinal",
+		"palavras": "nota de dinheiro com sinal, emoji, U+1F4B4"
+	},
+	"💵": {
+		"nome": "Notas de dólar",
+		"palavras": "dinheiro, pagamento, moeda"
+	},
+	"💶": {
+		"nome": "Nota de dinheiro com sinal",
+		"palavras": "nota de dinheiro com sinal, emoji, U+1F4B6"
+	},
+	"💷": {
+		"nome": "Nota de dinheiro com sinal",
+		"palavras": "nota de dinheiro com sinal, emoji, U+1F4B7"
+	},
+	"💸": {
+		"nome": "Dinheiro com asas",
+		"palavras": "gasto, despesa, dinheiro perdido"
+	},
+	"💳": {
+		"nome": "Cartão de crédito",
+		"palavras": "pagamento, banco, compra"
+	},
+	"💹": {
+		"nome": "Com sinal",
+		"palavras": "com sinal, emoji, U+1F4B9"
+	},
+	"💱": {
+		"nome": "Currency exchange",
+		"palavras": "emoji, currency exchange"
+	},
+	"💲": {
+		"nome": "Dólar sinal",
+		"palavras": "dólar sinal, emoji, U+1F4B2"
+	},
+	"✉": {
+		"nome": "Envelope",
+		"palavras": "emoji, envelope"
+	},
+	"📧": {
+		"nome": "E-mail",
+		"palavras": "mensagem, correio eletrônico, contato"
+	},
+	"📨": {
+		"nome": "EmCOMemG",
+		"palavras": "emoji, emcomemg"
+	},
+	"📩": {
+		"nome": "Com seta",
+		"palavras": "com seta, emoji, U+1F4E9"
+	},
+	"📤": {
+		"nome": "Outbboi tray",
+		"palavras": "emoji, outbboi tray"
+	},
+	"📥": {
+		"nome": "EmBOX",
+		"palavras": "emoji, embox"
+	},
+	"📦": {
+		"nome": "Package",
+		"palavras": "emoji, package"
+	},
+	"📫": {
+		"nome": "Fechados com levantadas bandeira",
+		"palavras": "fechados com levantadas bandeira, emoji, U+1F4EB"
+	},
+	"📪": {
+		"nome": "Fechados com bandeira",
+		"palavras": "fechados com bandeira, emoji, U+1F4EA"
+	},
+	"📬": {
+		"nome": "Aberto com levantadas bandeira",
+		"palavras": "aberto com levantadas bandeira, emoji, U+1F4EC"
+	},
+	"📭": {
+		"nome": "Aberto com bandeira",
+		"palavras": "aberto com bandeira, emoji, U+1F4ED"
+	},
+	"📮": {
+		"nome": "Postbboi",
+		"palavras": "emoji, postbboi"
+	},
+	"🗳": {
+		"nome": "Voto com",
+		"palavras": "voto com, emoji, U+1F5F3"
+	},
+	"✏": {
+		"nome": "Lápis",
+		"palavras": "lápis, emoji, U+270F"
+	},
+	"✒": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+2712"
+	},
+	"🖋": {
+		"nome": "Esquerda FOUNTAem",
+		"palavras": "emoji, esquerda fountaem"
+	},
+	"🖊": {
+		"nome": "Esquerda bolaPOemT",
+		"palavras": "emoji, esquerda bolapoemt"
+	},
+	"🖌": {
+		"nome": "Esquerda PAemTBRUSH",
+		"palavras": "emoji, esquerda paemtbrush"
+	},
+	"🖍": {
+		"nome": "Esquerda CRAYsobre",
+		"palavras": "emoji, esquerda craysobre"
+	},
+	"📝": {
+		"nome": "Bloco de notas e lápis",
+		"palavras": "anotação, escrever, lembrete"
+	},
+	"💼": {
+		"nome": "Maleta",
+		"palavras": "trabalho, negócios, escritório, carreira"
+	},
+	"📁": {
+		"nome": "File fidosoer",
+		"palavras": "emoji, file fidosoer"
+	},
+	"📂": {
+		"nome": "Aberto",
+		"palavras": "aberto, emoji, U+1F4C2"
+	},
+	"🗂": {
+		"nome": "Cartão",
+		"palavras": "cartão, emoji, U+1F5C2"
+	},
+	"📅": {
+		"nome": "Calendário",
+		"palavras": "data, agenda, compromisso"
+	},
+	"📆": {
+		"nome": "Calendário",
+		"palavras": "calendário, emoji, U+1F4C6"
+	},
+	"🗒": {
+		"nome": "Nota musical",
+		"palavras": "nota musical, emoji, U+1F5D2"
+	},
+	"🗓": {
+		"nome": "Calendário",
+		"palavras": "calendário, emoji, U+1F5D3"
+	},
+	"📇": {
+		"nome": "Cartão",
+		"palavras": "cartão, emoji, U+1F4C7"
+	},
+	"📈": {
+		"nome": "Gráfico em alta",
+		"palavras": "crescimento, resultado, indicadores, lucro"
+	},
+	"📉": {
+		"nome": "Gráfico em baixa",
+		"palavras": "queda, prejuízo, redução"
+	},
+	"📊": {
+		"nome": "Gráfico de barras",
+		"palavras": "dados, estatística, relatório, indicadores"
+	},
+	"📋": {
+		"nome": "Clipjavalid",
+		"palavras": "emoji, clipjavalid"
+	},
+	"📌": {
+		"nome": "PUSHPem",
+		"palavras": "emoji, pushpem"
+	},
+	"📍": {
+		"nome": "PUSHPem",
+		"palavras": "emoji, pushpem"
+	},
+	"📎": {
+		"nome": "PapelCLIP",
+		"palavras": "emoji, papelclip"
+	},
+	"🖇": {
+		"nome": "LemKED papelCLIPS",
+		"palavras": "emoji, lemked papelclips"
+	},
+	"📏": {
+		"nome": "Straight ruler",
+		"palavras": "emoji, straight ruler"
+	},
+	"📐": {
+		"nome": "Triangular ruler",
+		"palavras": "emoji, triangular ruler"
+	},
+	"✂": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+2702"
+	},
+	"🗃": {
+		"nome": "Cartão",
+		"palavras": "cartão, emoji, U+1F5C3"
+	},
+	"🗄": {
+		"nome": "CABemET",
+		"palavras": "emoji, cabemet"
+	},
+	"🗑": {
+		"nome": "Wastebasket",
+		"palavras": "emoji, wastebasket"
+	},
+	"🔒": {
+		"nome": "Cadeado fechado",
+		"palavras": "segurança, bloqueio, privacidade"
+	},
+	"🔓": {
+		"nome": "Aberto cadeado",
+		"palavras": "aberto cadeado, emoji, U+1F513"
+	},
+	"🔏": {
+		"nome": "Cadeado com",
+		"palavras": "cadeado com, emoji, U+1F50F"
+	},
+	"🔐": {
+		"nome": "Fechados cadeado com chave",
+		"palavras": "fechados cadeado com chave, emoji, U+1F510"
+	},
+	"🔑": {
+		"nome": "Chave",
+		"palavras": "abrir, acesso, senha, segurança"
+	},
+	"🗝": {
+		"nome": "Chave",
+		"palavras": "chave, emoji, U+1F5DD"
+	},
+	"🔨": {
+		"nome": "Martelo",
+		"palavras": "martelo, emoji, U+1F528"
+	},
+	"⛏": {
+		"nome": "Pick",
+		"palavras": "emoji, pick"
+	},
+	"⚒": {
+		"nome": "Martelo",
+		"palavras": "martelo, emoji, U+2692"
+	},
+	"🛠": {
+		"nome": "Martelo chave inglesa",
+		"palavras": "martelo chave inglesa, emoji, U+1F6E0"
+	},
+	"🗡": {
+		"nome": "Faca",
+		"palavras": "faca, emoji, U+1F5E1"
+	},
+	"⚔": {
+		"nome": "CruzED espadaS",
+		"palavras": "emoji, cruzed espadas"
+	},
+	"🔫": {
+		"nome": "Pistol",
+		"palavras": "emoji, pistol"
+	},
+	"🏹": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+1F3F9"
+	},
+	"🛡": {
+		"nome": "Escudo",
+		"palavras": "proteção, defesa, segurança"
+	},
+	"🔧": {
+		"nome": "Chave inglesa",
+		"palavras": "ferramenta, conserto, manutenção"
+	},
+	"🔩": {
+		"nome": "Porca e parafuso",
+		"palavras": "ferramenta, mecânica, fixação"
+	},
+	"⚙": {
+		"nome": "Engrenagem",
+		"palavras": "mecânica, configuração, ajustes, sistema"
+	},
+	"🗜": {
+		"nome": "Morsa de bancada",
+		"palavras": "ferramenta, oficina, fixação"
+	},
+	"⚗": {
+		"nome": "Alambique",
+		"palavras": "química, laboratório, destilação"
+	},
+	"⚖": {
+		"nome": "Balança",
+		"palavras": "justiça, equilíbrio, peso, tribunal"
+	},
+	"🔗": {
+		"nome": "Elo de corrente",
+		"palavras": "link, conexão, corrente, vínculo"
+	},
+	"⛓": {
+		"nome": "Correntes",
+		"palavras": "corrente, elo, prisão, ligação"
+	},
+	"💉": {
+		"nome": "Seringa",
+		"palavras": "vacina, injeção, saúde"
+	},
+	"💊": {
+		"nome": "Cápsula",
+		"palavras": "remédio, medicamento, saúde"
+	},
+	"🚬": {
+		"nome": "Cigarro",
+		"palavras": "fumar, tabaco, cigarro"
+	},
+	"⚰": {
+		"nome": "Caixão",
+		"palavras": "funeral, morte, sepultamento"
+	},
+	"⚱": {
+		"nome": "Urna funerária",
+		"palavras": "cinzas, funeral, morte"
+	},
+	"🗿": {
+		"nome": "Estátua moai",
+		"palavras": "estátua, Ilha de Páscoa, monumento"
+	},
+	"🛢": {
+		"nome": "Barril de petróleo",
+		"palavras": "petróleo, combustível, barril"
+	},
+	"🔮": {
+		"nome": "Bola de cristal",
+		"palavras": "adivinhação, magia, futuro"
+	},
+	"🛒": {
+		"nome": "Carrinho de compras",
+		"palavras": "compras, supermercado, loja"
+	},
+	"🏧": {
+		"nome": "Caixa eletrônico",
+		"palavras": "banco, dinheiro, saque, ATM"
+	},
+	"🚮": {
+		"nome": "Pessoa jogando lixo na lixeira",
+		"palavras": "lixo, descarte, limpeza"
+	},
+	"🚰": {
+		"nome": "Água",
+		"palavras": "água, emoji, U+1F6B0"
+	},
+	"♿": {
+		"nome": "Símbolo de cadeira de rodas",
+		"palavras": "acessibilidade, deficiência, mobilidade"
+	},
+	"🚹": {
+		"nome": "Símbolo de banheiro masculino",
+		"palavras": "banheiro, sanitário, homens"
+	},
+	"🚺": {
+		"nome": "Símbolo de banheiro feminino",
+		"palavras": "banheiro, sanitário, mulheres"
+	},
+	"🚻": {
+		"nome": "Símbolo de banheiro",
+		"palavras": "banheiro, sanitário, toalete"
+	},
+	"🚼": {
+		"nome": "Bebê",
+		"palavras": "bebê, emoji, U+1F6BC"
+	},
+	"🚾": {
+		"nome": "Água",
+		"palavras": "água, emoji, U+1F6BE"
+	},
+	"🛂": {
+		"nome": "Controle de passaportes",
+		"palavras": "aeroporto, imigração, fronteira"
+	},
+	"🛃": {
+		"nome": "Alfândega",
+		"palavras": "fronteira, aeroporto, fiscalização"
+	},
+	"🛄": {
+		"nome": "Retirada de bagagem",
+		"palavras": "aeroporto, mala, viagem"
+	},
+	"🛅": {
+		"nome": "Guarda-volumes",
+		"palavras": "bagagem, mala, armário"
+	},
+	"⚠": {
+		"nome": "Alerta sinal",
+		"palavras": "alerta sinal, emoji, U+26A0"
+	},
+	"🚸": {
+		"nome": "Travessia de crianças",
+		"palavras": "escola, trânsito, segurança"
+	},
+	"⛔": {
+		"nome": "Não",
+		"palavras": "não, emoji, U+26D4"
+	},
+	"🚫": {
+		"nome": "Proibido",
+		"palavras": "proibição, bloqueio, não permitido"
+	},
+	"🚳": {
+		"nome": "Não",
+		"palavras": "não, emoji, U+1F6B3"
+	},
+	"🚭": {
+		"nome": "Não",
+		"palavras": "não, emoji, U+1F6AD"
+	},
+	"🚯": {
+		"nome": "Não jogar lixo",
+		"palavras": "proibição, lixo, limpeza"
+	},
+	"🚱": {
+		"nome": "Água",
+		"palavras": "água, emoji, U+1F6B1"
+	},
+	"🚷": {
+		"nome": "Não",
+		"palavras": "não, emoji, U+1F6B7"
+	},
+	"📵": {
+		"nome": "Não",
+		"palavras": "não, emoji, U+1F4F5"
+	},
+	"🔞": {
+		"nome": "Não",
+		"palavras": "não, emoji, U+1F51E"
+	},
+	"☢": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+2622"
+	},
+	"☣": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+2623"
+	},
+	"⬆": {
+		"nome": "Preto seta",
+		"palavras": "preto seta, emoji, U+2B06"
+	},
+	"↗": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2197"
+	},
+	"➡": {
+		"nome": "Preto seta",
+		"palavras": "preto seta, emoji, U+27A1"
+	},
+	"↘": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2198"
+	},
+	"⬇": {
+		"nome": "Preto seta",
+		"palavras": "preto seta, emoji, U+2B07"
+	},
+	"↙": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2199"
+	},
+	"⬅": {
+		"nome": "Preto seta",
+		"palavras": "preto seta, emoji, U+2B05"
+	},
+	"↖": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2196"
+	},
+	"↕": {
+		"nome": "Para cima para baixo seta",
+		"palavras": "para cima para baixo seta, emoji, U+2195"
+	},
+	"↔": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2194"
+	},
+	"↩": {
+		"nome": "Seta com",
+		"palavras": "seta com, emoji, U+21A9"
+	},
+	"↪": {
+		"nome": "Seta com",
+		"palavras": "seta com, emoji, U+21AA"
+	},
+	"⤴": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2934"
+	},
+	"⤵": {
+		"nome": "Seta",
+		"palavras": "seta, emoji, U+2935"
+	},
+	"🔃": {
+		"nome": "Aberto círculo",
+		"palavras": "aberto círculo, emoji, U+1F503"
+	},
+	"🔄": {
+		"nome": "Aberto círculo",
+		"palavras": "aberto círculo, emoji, U+1F504"
+	},
+	"🔙": {
+		"nome": "Com seta",
+		"palavras": "com seta, emoji, U+1F519"
+	},
+	"🔚": {
+		"nome": "Com seta",
+		"palavras": "com seta, emoji, U+1F51A"
+	},
+	"🔛": {
+		"nome": "Com seta",
+		"palavras": "com seta, emoji, U+1F51B"
+	},
+	"🔜": {
+		"nome": "Com seta",
+		"palavras": "com seta, emoji, U+1F51C"
+	},
+	"🔝": {
+		"nome": "Com seta",
+		"palavras": "com seta, emoji, U+1F51D"
+	},
+	"🛐": {
+		"nome": "De",
+		"palavras": "de, emoji, U+1F6D0"
+	},
+	"⚛": {
+		"nome": "Símbolo do átomo",
+		"palavras": "ciência, física, energia nuclear"
+	},
+	"🕉": {
+		"nome": "Símbolo Om",
+		"palavras": "mantra, espiritualidade, hinduísmo"
+	},
+	"✡": {
+		"nome": "Estrela de",
+		"palavras": "estrela de, emoji, U+2721"
+	},
+	"☸": {
+		"nome": "De",
+		"palavras": "de, emoji, U+2638"
+	},
+	"☯": {
+		"nome": "Símbolo yin-yang",
+		"palavras": "equilíbrio, dualidade, filosofia"
+	},
+	"✝": {
+		"nome": "Cruz",
+		"palavras": "cruz, emoji, U+271D"
+	},
+	"☦": {
+		"nome": "Cruz",
+		"palavras": "cruz, emoji, U+2626"
+	},
+	"☪": {
+		"nome": "Estrela",
+		"palavras": "estrela, emoji, U+262A"
+	},
+	"☮": {
+		"nome": "Símbolo da paz",
+		"palavras": "paz, pacifismo, harmonia"
+	},
+	"🕎": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F54E"
+	},
+	"🔯": {
+		"nome": "Estrela com",
+		"palavras": "estrela com, emoji, U+1F52F"
+	},
+	"♈": {
+		"nome": "Signo de Áries",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♉": {
+		"nome": "Signo de Touro",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♊": {
+		"nome": "Signo de Gêmeos",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♋": {
+		"nome": "Signo de Câncer",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♌": {
+		"nome": "Signo de Leão",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♍": {
+		"nome": "Signo de Virgem",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♎": {
+		"nome": "Signo de Libra",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♏": {
+		"nome": "Signo de Escorpião",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♐": {
+		"nome": "Signo de Sagitário",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♑": {
+		"nome": "Signo de Capricórnio",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♒": {
+		"nome": "Signo de Aquário",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"♓": {
+		"nome": "Signo de Peixes",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"⛎": {
+		"nome": "Signo de Ofiúco",
+		"palavras": "astrologia, zodíaco, horóscopo"
+	},
+	"🔀": {
+		"nome": "Botão de reprodução aleatória",
+		"palavras": "música, embaralhar, shuffle"
+	},
+	"🔁": {
+		"nome": "Aberto círculo",
+		"palavras": "aberto círculo, emoji, U+1F501"
+	},
+	"🔂": {
+		"nome": "Aberto círculo com",
+		"palavras": "aberto círculo com, emoji, U+1F502"
+	},
+	"▶": {
+		"nome": "Preto triângulo",
+		"palavras": "preto triângulo, emoji, U+25B6"
+	},
+	"⏩": {
+		"nome": "Preto triângulo",
+		"palavras": "preto triângulo, emoji, U+23E9"
+	},
+	"⏭": {
+		"nome": "Preto triângulo com",
+		"palavras": "preto triângulo com, emoji, U+23ED"
+	},
+	"⏯": {
+		"nome": "Preto triângulo com",
+		"palavras": "preto triângulo com, emoji, U+23EF"
+	},
+	"◀": {
+		"nome": "Preto triângulo",
+		"palavras": "preto triângulo, emoji, U+25C0"
+	},
+	"⏪": {
+		"nome": "Preto triângulo",
+		"palavras": "preto triângulo, emoji, U+23EA"
+	},
+	"⏮": {
+		"nome": "Preto triângulo com",
+		"palavras": "preto triângulo com, emoji, U+23EE"
+	},
+	"🔼": {
+		"nome": "Vermelho triângulo",
+		"palavras": "vermelho triângulo, emoji, U+1F53C"
+	},
+	"⏫": {
+		"nome": "Preto triângulo",
+		"palavras": "preto triângulo, emoji, U+23EB"
+	},
+	"🔽": {
+		"nome": "Vermelho triângulo",
+		"palavras": "vermelho triângulo, emoji, U+1F53D"
+	},
+	"⏬": {
+		"nome": "Preto triângulo",
+		"palavras": "preto triângulo, emoji, U+23EC"
+	},
+	"⏸": {
+		"nome": "Botão de pausa",
+		"palavras": "vídeo, áudio, parar temporariamente"
+	},
+	"⏹": {
+		"nome": "Preto quadrado",
+		"palavras": "preto quadrado, emoji, U+23F9"
+	},
+	"⏺": {
+		"nome": "Preto círculo",
+		"palavras": "preto círculo, emoji, U+23FA"
+	},
+	"⏏": {
+		"nome": "Botão de ejetar",
+		"palavras": "ejetar, mídia, dispositivo"
+	},
+	"🎦": {
+		"nome": "Cinema",
+		"palavras": "filme, cinema, vídeo"
+	},
+	"🔅": {
+		"nome": "Botão de brilho baixo",
+		"palavras": "brilho, tela, luminosidade"
+	},
+	"🔆": {
+		"nome": "Botão de brilho alto",
+		"palavras": "brilho, tela, luminosidade"
+	},
+	"📶": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F4F6"
+	},
+	"📳": {
+		"nome": "Modo vibratório",
+		"palavras": "celular, telefone, vibração"
+	},
+	"📴": {
+		"nome": "Telefone",
+		"palavras": "telefone, emoji, U+1F4F4"
+	},
+	"♻": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+267B"
+	},
+	"📛": {
+		"nome": "Crachá",
+		"palavras": "identificação, nome, etiqueta"
+	},
+	"⚜": {
+		"nome": "Flor-de-lis",
+		"palavras": "símbolo, heráldica, decoração"
+	},
+	"🔰": {
+		"nome": "Símbolo de iniciante japonês",
+		"palavras": "iniciante, principiante, Japão"
+	},
+	"🔱": {
+		"nome": "Tridente",
+		"palavras": "mitologia, mar, símbolo"
+	},
+	"⭕": {
+		"nome": "Círculo",
+		"palavras": "círculo, emoji, U+2B55"
+	},
+	"✅": {
+		"nome": "Marca de verificação verde",
+		"palavras": "certo, concluído, aprovado, confirmação"
+	},
+	"☑": {
+		"nome": "Voto com seleção",
+		"palavras": "voto com seleção, emoji, U+2611"
+	},
+	"✔": {
+		"nome": "Seleção",
+		"palavras": "seleção, emoji, U+2714"
+	},
+	"✖": {
+		"nome": "Sinal de multiplicação",
+		"palavras": "multiplicar, matemática, erro, fechar"
+	},
+	"❌": {
+		"nome": "X vermelho",
+		"palavras": "erro, cancelar, não, rejeitar"
+	},
+	"❎": {
+		"nome": "Cruz",
+		"palavras": "cruz, emoji, U+274E"
+	},
+	"➕": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+2795"
+	},
+	"➖": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+2796"
+	},
+	"➗": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+2797"
+	},
+	"➰": {
+		"nome": "Laço encaracolado",
+		"palavras": "símbolo, curva, laço"
+	},
+	"➿": {
+		"nome": "Laço duplo encaracolado",
+		"palavras": "símbolo, curva, laço"
+	},
+	"〽": {
+		"nome": "Marca de alternância japonesa",
+		"palavras": "símbolo, música, marca"
+	},
+	"✳": {
+		"nome": "Asterisco de oito pontas",
+		"palavras": "símbolo, estrela, decoração"
+	},
+	"✴": {
+		"nome": "Preto estrela",
+		"palavras": "preto estrela, emoji, U+2734"
+	},
+	"❇": {
+		"nome": "Brilho",
+		"palavras": "estrela, brilho, símbolo"
+	},
+	"‼": {
+		"nome": "Dois pontos de exclamação",
+		"palavras": "ênfase, surpresa, exclamação"
+	},
+	"⁉": {
+		"nome": "Exclamação e interrogação",
+		"palavras": "surpresa, dúvida, pergunta"
+	},
+	"❓": {
+		"nome": "Preto",
+		"palavras": "preto, emoji, U+2753"
+	},
+	"❔": {
+		"nome": "Branco",
+		"palavras": "branco, emoji, U+2754"
+	},
+	"❕": {
+		"nome": "Branco",
+		"palavras": "branco, emoji, U+2755"
+	},
+	"❗": {
+		"nome": "Ponto de exclamação",
+		"palavras": "alerta, ênfase, atenção"
+	},
+	"〰": {
+		"nome": "Linha ondulada",
+		"palavras": "linha, traço, símbolo"
+	},
+	"©": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+A9"
+	},
+	"®": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+AE"
+	},
+	"™": {
+		"nome": "Sinal",
+		"palavras": "sinal, emoji, U+2122"
+	},
+	"#️⃣": {
+		"nome": "Tecla cardinal",
+		"palavras": "hashtag, cerquilha, teclado, símbolo"
+	},
+	"*️⃣": {
+		"nome": "Tecla asterisco",
+		"palavras": "asterisco, teclado, símbolo"
+	},
+	"0️⃣": {
+		"nome": "Tecla 0",
+		"palavras": "zero, número, teclado"
+	},
+	"1️⃣": {
+		"nome": "Tecla 1",
+		"palavras": "um, número, teclado"
+	},
+	"2️⃣": {
+		"nome": "Tecla 2",
+		"palavras": "dois, número, teclado"
+	},
+	"3️⃣": {
+		"nome": "Tecla 3",
+		"palavras": "três, número, teclado"
+	},
+	"4️⃣": {
+		"nome": "Tecla 4",
+		"palavras": "quatro, número, teclado"
+	},
+	"5️⃣": {
+		"nome": "Tecla 5",
+		"palavras": "cinco, número, teclado"
+	},
+	"6️⃣": {
+		"nome": "Tecla 6",
+		"palavras": "seis, número, teclado"
+	},
+	"7️⃣": {
+		"nome": "Tecla 7",
+		"palavras": "sete, número, teclado"
+	},
+	"8️⃣": {
+		"nome": "Tecla 8",
+		"palavras": "oito, número, teclado"
+	},
+	"9️⃣": {
+		"nome": "Tecla 9",
+		"palavras": "nove, número, teclado"
+	},
+	"🔟": {
+		"nome": "Tecla dez",
+		"palavras": "número, dez, teclado"
+	},
+	"💯": {
+		"nome": "Cem pontos",
+		"palavras": "perfeito, nota máxima, concordância, total"
+	},
+	"🔠": {
+		"nome": "Entrada de letras maiúsculas",
+		"palavras": "alfabeto, letras, teclado"
+	},
+	"🔡": {
+		"nome": "Entrada de letras minúsculas",
+		"palavras": "alfabeto, letras, teclado"
+	},
+	"🔢": {
+		"nome": "Entrada numérica",
+		"palavras": "números, teclado, matemática"
+	},
+	"🔣": {
+		"nome": "Entrada de símbolos",
+		"palavras": "símbolos, teclado"
+	},
+	"🔤": {
+		"nome": "Entrada de letras",
+		"palavras": "alfabeto, letras, teclado"
+	},
+	"🅰": {
+		"nome": "Letra A em quadrado",
+		"palavras": "tipo sanguíneo, letra A, símbolo"
+	},
+	"🆎": {
+		"nome": "Tipo sanguíneo AB",
+		"palavras": "sangue, tipo sanguíneo, AB"
+	},
+	"🅱": {
+		"nome": "Letra B em quadrado",
+		"palavras": "tipo sanguíneo, letra B, símbolo"
+	},
+	"🆑": {
+		"nome": "Botão CL",
+		"palavras": "limpar, clear, botão"
+	},
+	"🆒": {
+		"nome": "Botão COOL",
+		"palavras": "legal, botão, símbolo"
+	},
+	"🆓": {
+		"nome": "Botão FREE",
+		"palavras": "grátis, gratuito, botão"
+	},
+	"ℹ": {
+		"nome": "Informações",
+		"palavras": "informação, ajuda, detalhes"
+	},
+	"🆔": {
+		"nome": "Botão de identificação",
+		"palavras": "identidade, identificação, ID"
+	},
+	"Ⓜ": {
+		"nome": "Letra M em círculo",
+		"palavras": "metrô, símbolo, letra M"
+	},
+	"🆕": {
+		"nome": "Botão NEW",
+		"palavras": "novo, novidade, botão"
+	},
+	"🆖": {
+		"nome": "Botão NG",
+		"palavras": "não aprovado, erro, símbolo"
+	},
+	"🅾": {
+		"nome": "Letra O em quadrado",
+		"palavras": "tipo sanguíneo, letra O, símbolo"
+	},
+	"🆗": {
+		"nome": "Botão OK",
+		"palavras": "ok, aprovado, certo"
+	},
+	"🅿": {
+		"nome": "Símbolo de estacionamento",
+		"palavras": "estacionamento, vaga, carro"
+	},
+	"🆘": {
+		"nome": "Botão SOS",
+		"palavras": "socorro, emergência, ajuda"
+	},
+	"🆙": {
+		"nome": "Para cima com",
+		"palavras": "para cima com, emoji, U+1F199"
+	},
+	"🆚": {
+		"nome": "Botão VS",
+		"palavras": "versus, confronto, competição"
+	},
+	"🈁": {
+		"nome": "Símbolo japonês de localização",
+		"palavras": "Japão, símbolo, localização"
+	},
+	"🈂": {
+		"nome": "Símbolo japonês de serviço",
+		"palavras": "Japão, serviço, símbolo"
+	},
+	"🈷": {
+		"nome": "Símbolo japonês de mensalidade",
+		"palavras": "Japão, mensalidade, mês"
+	},
+	"🈶": {
+		"nome": "Símbolo japonês de pago",
+		"palavras": "Japão, pago, tarifa"
+	},
+	"🈯": {
+		"nome": "Símbolo japonês de reservado",
+		"palavras": "Japão, reservado, marcação"
+	},
+	"🉐": {
+		"nome": "Símbolo japonês de vantagem",
+		"palavras": "Japão, oferta, desconto"
+	},
+	"🈹": {
+		"nome": "Símbolo japonês de desconto",
+		"palavras": "Japão, desconto, promoção"
+	},
+	"🈚": {
+		"nome": "Símbolo japonês de gratuito",
+		"palavras": "Japão, grátis, gratuito"
+	},
+	"🈲": {
+		"nome": "Símbolo japonês de proibido",
+		"palavras": "Japão, proibido, restrição"
+	},
+	"🉑": {
+		"nome": "Símbolo japonês de aceitável",
+		"palavras": "Japão, permitido, aceito"
+	},
+	"🈸": {
+		"nome": "Símbolo japonês de inscrição",
+		"palavras": "Japão, inscrição, solicitação"
+	},
+	"🈴": {
+		"nome": "Símbolo japonês de aprovado",
+		"palavras": "Japão, aprovado, exame"
+	},
+	"🈳": {
+		"nome": "Símbolo japonês de vaga disponível",
+		"palavras": "Japão, disponibilidade, vaga"
+	},
+	"㊗": {
+		"nome": "Símbolo de felicitações japonês",
+		"palavras": "Japão, parabéns, comemoração"
+	},
+	"㊙": {
+		"nome": "Símbolo de segredo japonês",
+		"palavras": "Japão, segredo, confidencial"
+	},
+	"🈺": {
+		"nome": "Símbolo japonês de aberto",
+		"palavras": "Japão, aberto, funcionamento"
+	},
+	"🈵": {
+		"nome": "Símbolo japonês de lotado",
+		"palavras": "Japão, lotado, sem vagas"
+	},
+	"▪": {
+		"nome": "Preto quadrado",
+		"palavras": "preto quadrado, emoji, U+25AA"
+	},
+	"▫": {
+		"nome": "Branco quadrado",
+		"palavras": "branco quadrado, emoji, U+25AB"
+	},
+	"◻": {
+		"nome": "Branco quadrado",
+		"palavras": "branco quadrado, emoji, U+25FB"
+	},
+	"◼": {
+		"nome": "Preto quadrado",
+		"palavras": "preto quadrado, emoji, U+25FC"
+	},
+	"◽": {
+		"nome": "Branco quadrado",
+		"palavras": "branco quadrado, emoji, U+25FD"
+	},
+	"◾": {
+		"nome": "Preto quadrado",
+		"palavras": "preto quadrado, emoji, U+25FE"
+	},
+	"⬛": {
+		"nome": "Preto quadrado",
+		"palavras": "preto quadrado, emoji, U+2B1B"
+	},
+	"⬜": {
+		"nome": "Branco quadrado",
+		"palavras": "branco quadrado, emoji, U+2B1C"
+	},
+	"🔶": {
+		"nome": "Losango grande laranja",
+		"palavras": "forma geométrica, laranja, símbolo"
+	},
+	"🔷": {
+		"nome": "Azul",
+		"palavras": "azul, emoji, U+1F537"
+	},
+	"🔸": {
+		"nome": "Losango pequeno laranja",
+		"palavras": "forma geométrica, laranja, símbolo"
+	},
+	"🔹": {
+		"nome": "Azul",
+		"palavras": "azul, emoji, U+1F539"
+	},
+	"🔺": {
+		"nome": "Vermelho triângulo",
+		"palavras": "vermelho triângulo, emoji, U+1F53A"
+	},
+	"🔻": {
+		"nome": "Vermelho triângulo",
+		"palavras": "vermelho triângulo, emoji, U+1F53B"
+	},
+	"💠": {
+		"nome": "Com",
+		"palavras": "com, emoji, U+1F4A0"
+	},
+	"🔘": {
+		"nome": "Botão",
+		"palavras": "botão, emoji, U+1F518"
+	},
+	"🔲": {
+		"nome": "Preto quadrado botão",
+		"palavras": "preto quadrado botão, emoji, U+1F532"
+	},
+	"🔳": {
+		"nome": "Branco quadrado botão",
+		"palavras": "branco quadrado botão, emoji, U+1F533"
+	},
+	"⚪": {
+		"nome": "Branco círculo",
+		"palavras": "branco círculo, emoji, U+26AA"
+	},
+	"⚫": {
+		"nome": "Preto círculo",
+		"palavras": "preto círculo, emoji, U+26AB"
+	},
+	"🔴": {
+		"nome": "Vermelho círculo",
+		"palavras": "vermelho círculo, emoji, U+1F534"
+	},
+	"🔵": {
+		"nome": "Azul círculo",
+		"palavras": "azul círculo, emoji, U+1F535"
+	},
+	"🏁": {
+		"nome": "Bandeira",
+		"palavras": "bandeira, emoji, U+1F3C1"
+	},
+	"🚩": {
+		"nome": "Bandeira",
+		"palavras": "bandeira, emoji, U+1F6A9"
+	},
+	"🎌": {
+		"nome": "Bandeiras cruzadas",
+		"palavras": "Japão, bandeiras, celebração"
+	},
+	"🏴": {
+		"nome": "Preto bandeira",
+		"palavras": "preto bandeira, emoji, U+1F3F4"
+	},
+	"🏳": {
+		"nome": "Branco bandeira",
+		"palavras": "branco bandeira, emoji, U+1F3F3"
+	},
+	"🇦🇨": {
+		"nome": "Bandeira de Ilha de Ascensão",
+		"palavras": "bandeira, Ilha de Ascensão, país, nacionalidade, AC"
+	},
+	"🇦🇩": {
+		"nome": "Bandeira de Andorra",
+		"palavras": "bandeira, Andorra, país, nacionalidade, AD"
+	},
+	"🇦🇪": {
+		"nome": "Bandeira dos Emirados Árabes Unidos",
+		"palavras": "bandeira, s emirados árabes unidos, país, nacionalidade"
+	},
+	"🇦🇫": {
+		"nome": "Bandeira de Afeganistão",
+		"palavras": "bandeira, Afeganistão, país, nacionalidade, AF"
+	},
+	"🇦🇬": {
+		"nome": "Bandeira de Antígua e Barbuda",
+		"palavras": "bandeira, Antígua e Barbuda, país, nacionalidade, AG"
+	},
+	"🇦🇮": {
+		"nome": "Bandeira de Anguila",
+		"palavras": "bandeira, Anguila, país, nacionalidade, AI"
+	},
+	"🇦🇱": {
+		"nome": "Bandeira de Albânia",
+		"palavras": "bandeira, Albânia, país, nacionalidade, AL"
+	},
+	"🇦🇲": {
+		"nome": "Bandeira de Armênia",
+		"palavras": "bandeira, Armênia, país, nacionalidade, AM"
+	},
+	"🇦🇴": {
+		"nome": "Bandeira de Angola",
+		"palavras": "bandeira, Angola, país, nacionalidade, AO"
+	},
+	"🇦🇶": {
+		"nome": "Bandeira de Antártida",
+		"palavras": "bandeira, Antártida, país, nacionalidade, AQ"
+	},
+	"🇦🇷": {
+		"nome": "Bandeira da Argentina",
+		"palavras": "bandeira,  argentina, país, nacionalidade"
+	},
+	"🇦🇸": {
+		"nome": "Bandeira de Samoa Americana",
+		"palavras": "bandeira, Samoa Americana, país, nacionalidade, AS"
+	},
+	"🇦🇹": {
+		"nome": "Bandeira de Áustria",
+		"palavras": "bandeira, Áustria, país, nacionalidade, AT"
+	},
+	"🇦🇺": {
+		"nome": "Bandeira da Austrália",
+		"palavras": "bandeira,  austrália, país, nacionalidade"
+	},
+	"🇦🇼": {
+		"nome": "Bandeira de Aruba",
+		"palavras": "bandeira, Aruba, país, nacionalidade, AW"
+	},
+	"🇦🇽": {
+		"nome": "Bandeira de Ilhas Aland",
+		"palavras": "bandeira, Ilhas Aland, país, nacionalidade, AX"
+	},
+	"🇦🇿": {
+		"nome": "Bandeira de Azerbaijão",
+		"palavras": "bandeira, Azerbaijão, país, nacionalidade, AZ"
+	},
+	"🇧🇦": {
+		"nome": "Bandeira de Bósnia e Herzegovina",
+		"palavras": "bandeira, Bósnia e Herzegovina, país, nacionalidade, BA"
+	},
+	"🇧🇧": {
+		"nome": "Bandeira de Barbados",
+		"palavras": "bandeira, Barbados, país, nacionalidade, BB"
+	},
+	"🇧🇩": {
+		"nome": "Bandeira de Bangladesh",
+		"palavras": "bandeira, Bangladesh, país, nacionalidade, BD"
+	},
+	"🇧🇪": {
+		"nome": "Bandeira de Bélgica",
+		"palavras": "bandeira, Bélgica, país, nacionalidade, BE"
+	},
+	"🇧🇫": {
+		"nome": "Bandeira de Burquina Faso",
+		"palavras": "bandeira, Burquina Faso, país, nacionalidade, BF"
+	},
+	"🇧🇬": {
+		"nome": "Bandeira de Bulgária",
+		"palavras": "bandeira, Bulgária, país, nacionalidade, BG"
+	},
+	"🇧🇭": {
+		"nome": "Bandeira de Barein",
+		"palavras": "bandeira, Barein, país, nacionalidade, BH"
+	},
+	"🇧🇮": {
+		"nome": "Bandeira de Burundi",
+		"palavras": "bandeira, Burundi, país, nacionalidade, BI"
+	},
+	"🇧🇯": {
+		"nome": "Bandeira de Benin",
+		"palavras": "bandeira, Benin, país, nacionalidade, BJ"
+	},
+	"🇧🇱": {
+		"nome": "Bandeira de São Bartolomeu",
+		"palavras": "bandeira, São Bartolomeu, país, nacionalidade, BL"
+	},
+	"🇧🇲": {
+		"nome": "Bandeira de Bermudas",
+		"palavras": "bandeira, Bermudas, país, nacionalidade, BM"
+	},
+	"🇧🇳": {
+		"nome": "Bandeira de Brunei",
+		"palavras": "bandeira, Brunei, país, nacionalidade, BN"
+	},
+	"🇧🇴": {
+		"nome": "Bandeira de Bolívia",
+		"palavras": "bandeira, Bolívia, país, nacionalidade, BO"
+	},
+	"🇧🇶": {
+		"nome": "Bandeira de Países Baixos Caribenhos",
+		"palavras": "bandeira, Países Baixos Caribenhos, país, nacionalidade, BQ"
+	},
+	"🇧🇷": {
+		"nome": "Bandeira do Brasil",
+		"palavras": "bandeira,  brasil, país, nacionalidade"
+	},
+	"🇧🇸": {
+		"nome": "Bandeira de Bahamas",
+		"palavras": "bandeira, Bahamas, país, nacionalidade, BS"
+	},
+	"🇧🇹": {
+		"nome": "Bandeira de Butão",
+		"palavras": "bandeira, Butão, país, nacionalidade, BT"
+	},
+	"🇧🇻": {
+		"nome": "Bandeira de Ilha Bouvet",
+		"palavras": "bandeira, Ilha Bouvet, país, nacionalidade, BV"
+	},
+	"🇧🇼": {
+		"nome": "Bandeira de Botsuana",
+		"palavras": "bandeira, Botsuana, país, nacionalidade, BW"
+	},
+	"🇧🇾": {
+		"nome": "Bandeira de Bielorrússia",
+		"palavras": "bandeira, Bielorrússia, país, nacionalidade, BY"
+	},
+	"🇧🇿": {
+		"nome": "Bandeira de Belize",
+		"palavras": "bandeira, Belize, país, nacionalidade, BZ"
+	},
+	"🇨🇦": {
+		"nome": "Bandeira do Canadá",
+		"palavras": "bandeira,  canadá, país, nacionalidade"
+	},
+	"🇨🇨": {
+		"nome": "Bandeira de Ilhas Cocos (Keeling)",
+		"palavras": "bandeira, Ilhas Cocos (Keeling), país, nacionalidade, CC"
+	},
+	"🇨🇩": {
+		"nome": "Bandeira de Congo - Kinshasa",
+		"palavras": "bandeira, Congo - Kinshasa, país, nacionalidade, CD"
+	},
+	"🇨🇫": {
+		"nome": "Bandeira de República Centro-Africana",
+		"palavras": "bandeira, República Centro-Africana, país, nacionalidade, CF"
+	},
+	"🇨🇬": {
+		"nome": "Bandeira de República do Congo",
+		"palavras": "bandeira, República do Congo, país, nacionalidade, CG"
+	},
+	"🇨🇭": {
+		"nome": "Bandeira de Suíça",
+		"palavras": "bandeira, Suíça, país, nacionalidade, CH"
+	},
+	"🇨🇮": {
+		"nome": "Bandeira de Costa do Marfim",
+		"palavras": "bandeira, Costa do Marfim, país, nacionalidade, CI"
+	},
+	"🇨🇰": {
+		"nome": "Bandeira de Ilhas Cook",
+		"palavras": "bandeira, Ilhas Cook, país, nacionalidade, CK"
+	},
+	"🇨🇱": {
+		"nome": "Bandeira do Chile",
+		"palavras": "bandeira,  chile, país, nacionalidade"
+	},
+	"🇨🇲": {
+		"nome": "Bandeira de Camarões",
+		"palavras": "bandeira, Camarões, país, nacionalidade, CM"
+	},
+	"🇨🇳": {
+		"nome": "Bandeira da China",
+		"palavras": "bandeira,  china, país, nacionalidade"
+	},
+	"🇨🇴": {
+		"nome": "Bandeira da Colômbia",
+		"palavras": "bandeira,  colômbia, país, nacionalidade"
+	},
+	"🇨🇵": {
+		"nome": "Bandeira de Ilha de Clipperton",
+		"palavras": "bandeira, Ilha de Clipperton, país, nacionalidade, CP"
+	},
+	"🇨🇷": {
+		"nome": "Bandeira de Costa Rica",
+		"palavras": "bandeira, Costa Rica, país, nacionalidade, CR"
+	},
+	"🇨🇺": {
+		"nome": "Bandeira de Cuba",
+		"palavras": "bandeira, Cuba, país, nacionalidade, CU"
+	},
+	"🇨🇻": {
+		"nome": "Bandeira de Cabo Verde",
+		"palavras": "bandeira, Cabo Verde, país, nacionalidade, CV"
+	},
+	"🇨🇼": {
+		"nome": "Bandeira de Curaçao",
+		"palavras": "bandeira, Curaçao, país, nacionalidade, CW"
+	},
+	"🇨🇽": {
+		"nome": "Bandeira de Ilha Christmas",
+		"palavras": "bandeira, Ilha Christmas, país, nacionalidade, CX"
+	},
+	"🇨🇾": {
+		"nome": "Bandeira de Chipre",
+		"palavras": "bandeira, Chipre, país, nacionalidade, CY"
+	},
+	"🇨🇿": {
+		"nome": "Bandeira de Tchéquia",
+		"palavras": "bandeira, Tchéquia, país, nacionalidade, CZ"
+	},
+	"🇩🇪": {
+		"nome": "Bandeira da Alemanha",
+		"palavras": "bandeira,  alemanha, país, nacionalidade"
+	},
+	"🇩🇬": {
+		"nome": "Bandeira de Diego Garcia",
+		"palavras": "bandeira, Diego Garcia, país, nacionalidade, DG"
+	},
+	"🇩🇯": {
+		"nome": "Bandeira de Djibuti",
+		"palavras": "bandeira, Djibuti, país, nacionalidade, DJ"
+	},
+	"🇩🇰": {
+		"nome": "Bandeira de Dinamarca",
+		"palavras": "bandeira, Dinamarca, país, nacionalidade, DK"
+	},
+	"🇩🇲": {
+		"nome": "Bandeira de Dominica",
+		"palavras": "bandeira, Dominica, país, nacionalidade, DM"
+	},
+	"🇩🇴": {
+		"nome": "Bandeira de República Dominicana",
+		"palavras": "bandeira, República Dominicana, país, nacionalidade, DO"
+	},
+	"🇩🇿": {
+		"nome": "Bandeira de Argélia",
+		"palavras": "bandeira, Argélia, país, nacionalidade, DZ"
+	},
+	"🇪🇦": {
+		"nome": "Bandeira de Ceuta e Melilla",
+		"palavras": "bandeira, Ceuta e Melilla, país, nacionalidade, EA"
+	},
+	"🇪🇨": {
+		"nome": "Bandeira de Equador",
+		"palavras": "bandeira, Equador, país, nacionalidade, EC"
+	},
+	"🇪🇪": {
+		"nome": "Bandeira de Estônia",
+		"palavras": "bandeira, Estônia, país, nacionalidade, EE"
+	},
+	"🇪🇬": {
+		"nome": "Bandeira de Egito",
+		"palavras": "bandeira, Egito, país, nacionalidade, EG"
+	},
+	"🇪🇭": {
+		"nome": "Bandeira de Saara Ocidental",
+		"palavras": "bandeira, Saara Ocidental, país, nacionalidade, EH"
+	},
+	"🇪🇷": {
+		"nome": "Bandeira de Eritreia",
+		"palavras": "bandeira, Eritreia, país, nacionalidade, ER"
+	},
+	"🇪🇸": {
+		"nome": "Bandeira da Espanha",
+		"palavras": "bandeira,  espanha, país, nacionalidade"
+	},
+	"🇪🇹": {
+		"nome": "Bandeira de Etiópia",
+		"palavras": "bandeira, Etiópia, país, nacionalidade, ET"
+	},
+	"🇪🇺": {
+		"nome": "Bandeira de União Europeia",
+		"palavras": "bandeira, União Europeia, país, nacionalidade, EU"
+	},
+	"🇫🇮": {
+		"nome": "Bandeira de Finlândia",
+		"palavras": "bandeira, Finlândia, país, nacionalidade, FI"
+	},
+	"🇫🇯": {
+		"nome": "Bandeira de Fiji",
+		"palavras": "bandeira, Fiji, país, nacionalidade, FJ"
+	},
+	"🇫🇰": {
+		"nome": "Bandeira de Ilhas Malvinas",
+		"palavras": "bandeira, Ilhas Malvinas, país, nacionalidade, FK"
+	},
+	"🇫🇲": {
+		"nome": "Bandeira de Micronésia",
+		"palavras": "bandeira, Micronésia, país, nacionalidade, FM"
+	},
+	"🇫🇴": {
+		"nome": "Bandeira de Ilhas Faroé",
+		"palavras": "bandeira, Ilhas Faroé, país, nacionalidade, FO"
+	},
+	"🇫🇷": {
+		"nome": "Bandeira da França",
+		"palavras": "bandeira,  frança, país, nacionalidade"
+	},
+	"🇬🇦": {
+		"nome": "Bandeira de Gabão",
+		"palavras": "bandeira, Gabão, país, nacionalidade, GA"
+	},
+	"🇬🇧": {
+		"nome": "Bandeira do Reino Unido",
+		"palavras": "bandeira,  reino unido, país, nacionalidade"
+	},
+	"🇬🇩": {
+		"nome": "Bandeira de Granada",
+		"palavras": "bandeira, Granada, país, nacionalidade, GD"
+	},
+	"🇬🇪": {
+		"nome": "Bandeira de Geórgia",
+		"palavras": "bandeira, Geórgia, país, nacionalidade, GE"
+	},
+	"🇬🇫": {
+		"nome": "Bandeira de Guiana Francesa",
+		"palavras": "bandeira, Guiana Francesa, país, nacionalidade, GF"
+	},
+	"🇬🇬": {
+		"nome": "Bandeira de Guernsey",
+		"palavras": "bandeira, Guernsey, país, nacionalidade, GG"
+	},
+	"🇬🇭": {
+		"nome": "Bandeira de Gana",
+		"palavras": "bandeira, Gana, país, nacionalidade, GH"
+	},
+	"🇬🇮": {
+		"nome": "Bandeira de Gibraltar",
+		"palavras": "bandeira, Gibraltar, país, nacionalidade, GI"
+	},
+	"🇬🇱": {
+		"nome": "Bandeira de Groenlândia",
+		"palavras": "bandeira, Groenlândia, país, nacionalidade, GL"
+	},
+	"🇬🇲": {
+		"nome": "Bandeira de Gâmbia",
+		"palavras": "bandeira, Gâmbia, país, nacionalidade, GM"
+	},
+	"🇬🇳": {
+		"nome": "Bandeira de Guiné",
+		"palavras": "bandeira, Guiné, país, nacionalidade, GN"
+	},
+	"🇬🇵": {
+		"nome": "Bandeira de Guadalupe",
+		"palavras": "bandeira, Guadalupe, país, nacionalidade, GP"
+	},
+	"🇬🇶": {
+		"nome": "Bandeira de Guiné Equatorial",
+		"palavras": "bandeira, Guiné Equatorial, país, nacionalidade, GQ"
+	},
+	"🇬🇷": {
+		"nome": "Bandeira de Grécia",
+		"palavras": "bandeira, Grécia, país, nacionalidade, GR"
+	},
+	"🇬🇸": {
+		"nome": "Bandeira de Ilhas Geórgia do Sul e Sandwich do Sul",
+		"palavras": "bandeira, Ilhas Geórgia do Sul e Sandwich do Sul, país, nacionalidade, GS"
+	},
+	"🇬🇹": {
+		"nome": "Bandeira de Guatemala",
+		"palavras": "bandeira, Guatemala, país, nacionalidade, GT"
+	},
+	"🇬🇺": {
+		"nome": "Bandeira de Guam",
+		"palavras": "bandeira, Guam, país, nacionalidade, GU"
+	},
+	"🇬🇼": {
+		"nome": "Bandeira de Guiné-Bissau",
+		"palavras": "bandeira, Guiné-Bissau, país, nacionalidade, GW"
+	},
+	"🇬🇾": {
+		"nome": "Bandeira de Guiana",
+		"palavras": "bandeira, Guiana, país, nacionalidade, GY"
+	},
+	"🇭🇰": {
+		"nome": "Bandeira de Hong Kong, RAE da China",
+		"palavras": "bandeira, Hong Kong, RAE da China, país, nacionalidade, HK"
+	},
+	"🇭🇲": {
+		"nome": "Bandeira de Ilhas Heard e McDonald",
+		"palavras": "bandeira, Ilhas Heard e McDonald, país, nacionalidade, HM"
+	},
+	"🇭🇳": {
+		"nome": "Bandeira de Honduras",
+		"palavras": "bandeira, Honduras, país, nacionalidade, HN"
+	},
+	"🇭🇷": {
+		"nome": "Bandeira de Croácia",
+		"palavras": "bandeira, Croácia, país, nacionalidade, HR"
+	},
+	"🇭🇹": {
+		"nome": "Bandeira de Haiti",
+		"palavras": "bandeira, Haiti, país, nacionalidade, HT"
+	},
+	"🇭🇺": {
+		"nome": "Bandeira de Hungria",
+		"palavras": "bandeira, Hungria, país, nacionalidade, HU"
+	},
+	"🇮🇨": {
+		"nome": "Bandeira de Ilhas Canárias",
+		"palavras": "bandeira, Ilhas Canárias, país, nacionalidade, IC"
+	},
+	"🇮🇩": {
+		"nome": "Bandeira de Indonésia",
+		"palavras": "bandeira, Indonésia, país, nacionalidade, ID"
+	},
+	"🇮🇪": {
+		"nome": "Bandeira da Irlanda",
+		"palavras": "bandeira,  irlanda, país, nacionalidade"
+	},
+	"🇮🇱": {
+		"nome": "Bandeira de Israel",
+		"palavras": "bandeira, Israel, país, nacionalidade, IL"
+	},
+	"🇮🇲": {
+		"nome": "Bandeira de Ilha de Man",
+		"palavras": "bandeira, Ilha de Man, país, nacionalidade, IM"
+	},
+	"🇮🇳": {
+		"nome": "Bandeira da Índia",
+		"palavras": "bandeira,  índia, país, nacionalidade"
+	},
+	"🇮🇴": {
+		"nome": "Bandeira de Território Britânico do Oceano Índico",
+		"palavras": "bandeira, Território Britânico do Oceano Índico, país, nacionalidade, IO"
+	},
+	"🇮🇶": {
+		"nome": "Bandeira de Iraque",
+		"palavras": "bandeira, Iraque, país, nacionalidade, IQ"
+	},
+	"🇮🇷": {
+		"nome": "Bandeira de Irã",
+		"palavras": "bandeira, Irã, país, nacionalidade, IR"
+	},
+	"🇮🇸": {
+		"nome": "Bandeira de Islândia",
+		"palavras": "bandeira, Islândia, país, nacionalidade, IS"
+	},
+	"🇮🇹": {
+		"nome": "Bandeira da Itália",
+		"palavras": "bandeira,  itália, país, nacionalidade"
+	},
+	"🇯🇪": {
+		"nome": "Bandeira de Jersey",
+		"palavras": "bandeira, Jersey, país, nacionalidade, JE"
+	},
+	"🇯🇲": {
+		"nome": "Bandeira de Jamaica",
+		"palavras": "bandeira, Jamaica, país, nacionalidade, JM"
+	},
+	"🇯🇴": {
+		"nome": "Bandeira de Jordânia",
+		"palavras": "bandeira, Jordânia, país, nacionalidade, JO"
+	},
+	"🇯🇵": {
+		"nome": "Bandeira do Japão",
+		"palavras": "bandeira,  japão, país, nacionalidade"
+	},
+	"🇰🇪": {
+		"nome": "Bandeira de Quênia",
+		"palavras": "bandeira, Quênia, país, nacionalidade, KE"
+	},
+	"🇰🇬": {
+		"nome": "Bandeira de Quirguistão",
+		"palavras": "bandeira, Quirguistão, país, nacionalidade, KG"
+	},
+	"🇰🇭": {
+		"nome": "Bandeira de Camboja",
+		"palavras": "bandeira, Camboja, país, nacionalidade, KH"
+	},
+	"🇰🇮": {
+		"nome": "Bandeira de Quiribati",
+		"palavras": "bandeira, Quiribati, país, nacionalidade, KI"
+	},
+	"🇰🇲": {
+		"nome": "Bandeira de Comores",
+		"palavras": "bandeira, Comores, país, nacionalidade, KM"
+	},
+	"🇰🇳": {
+		"nome": "Bandeira de São Cristóvão e Névis",
+		"palavras": "bandeira, São Cristóvão e Névis, país, nacionalidade, KN"
+	},
+	"🇰🇵": {
+		"nome": "Bandeira de Coreia do Norte",
+		"palavras": "bandeira, Coreia do Norte, país, nacionalidade, KP"
+	},
+	"🇰🇷": {
+		"nome": "Bandeira da Coreia do Sul",
+		"palavras": "bandeira,  coreia do sul, país, nacionalidade"
+	},
+	"🇰🇼": {
+		"nome": "Bandeira de Kuwait",
+		"palavras": "bandeira, Kuwait, país, nacionalidade, KW"
+	},
+	"🇰🇾": {
+		"nome": "Bandeira de Ilhas Cayman",
+		"palavras": "bandeira, Ilhas Cayman, país, nacionalidade, KY"
+	},
+	"🇰🇿": {
+		"nome": "Bandeira de Cazaquistão",
+		"palavras": "bandeira, Cazaquistão, país, nacionalidade, KZ"
+	},
+	"🇱🇦": {
+		"nome": "Bandeira de Laos",
+		"palavras": "bandeira, Laos, país, nacionalidade, LA"
+	},
+	"🇱🇧": {
+		"nome": "Bandeira de Líbano",
+		"palavras": "bandeira, Líbano, país, nacionalidade, LB"
+	},
+	"🇱🇨": {
+		"nome": "Bandeira de Santa Lúcia",
+		"palavras": "bandeira, Santa Lúcia, país, nacionalidade, LC"
+	},
+	"🇱🇮": {
+		"nome": "Bandeira de Liechtenstein",
+		"palavras": "bandeira, Liechtenstein, país, nacionalidade, LI"
+	},
+	"🇱🇰": {
+		"nome": "Bandeira de Sri Lanka",
+		"palavras": "bandeira, Sri Lanka, país, nacionalidade, LK"
+	},
+	"🇱🇷": {
+		"nome": "Bandeira de Libéria",
+		"palavras": "bandeira, Libéria, país, nacionalidade, LR"
+	},
+	"🇱🇸": {
+		"nome": "Bandeira de Lesoto",
+		"palavras": "bandeira, Lesoto, país, nacionalidade, LS"
+	},
+	"🇱🇹": {
+		"nome": "Bandeira de Lituânia",
+		"palavras": "bandeira, Lituânia, país, nacionalidade, LT"
+	},
+	"🇱🇺": {
+		"nome": "Bandeira de Luxemburgo",
+		"palavras": "bandeira, Luxemburgo, país, nacionalidade, LU"
+	},
+	"🇱🇻": {
+		"nome": "Bandeira de Letônia",
+		"palavras": "bandeira, Letônia, país, nacionalidade, LV"
+	},
+	"🇱🇾": {
+		"nome": "Bandeira de Líbia",
+		"palavras": "bandeira, Líbia, país, nacionalidade, LY"
+	},
+	"🇲🇦": {
+		"nome": "Bandeira de Marrocos",
+		"palavras": "bandeira, Marrocos, país, nacionalidade, MA"
+	},
+	"🇲🇨": {
+		"nome": "Bandeira de Mônaco",
+		"palavras": "bandeira, Mônaco, país, nacionalidade, MC"
+	},
+	"🇲🇩": {
+		"nome": "Bandeira de Moldávia",
+		"palavras": "bandeira, Moldávia, país, nacionalidade, MD"
+	},
+	"🇲🇪": {
+		"nome": "Bandeira de Montenegro",
+		"palavras": "bandeira, Montenegro, país, nacionalidade, ME"
+	},
+	"🇲🇫": {
+		"nome": "Bandeira de São Martinho",
+		"palavras": "bandeira, São Martinho, país, nacionalidade, MF"
+	},
+	"🇲🇬": {
+		"nome": "Bandeira de Madagascar",
+		"palavras": "bandeira, Madagascar, país, nacionalidade, MG"
+	},
+	"🇲🇭": {
+		"nome": "Bandeira de Ilhas Marshall",
+		"palavras": "bandeira, Ilhas Marshall, país, nacionalidade, MH"
+	},
+	"🇲🇰": {
+		"nome": "Bandeira de Macedônia do Norte",
+		"palavras": "bandeira, Macedônia do Norte, país, nacionalidade, MK"
+	},
+	"🇲🇱": {
+		"nome": "Bandeira de Mali",
+		"palavras": "bandeira, Mali, país, nacionalidade, ML"
+	},
+	"🇲🇲": {
+		"nome": "Bandeira de Mianmar (Birmânia)",
+		"palavras": "bandeira, Mianmar (Birmânia), país, nacionalidade, MM"
+	},
+	"🇲🇳": {
+		"nome": "Bandeira de Mongólia",
+		"palavras": "bandeira, Mongólia, país, nacionalidade, MN"
+	},
+	"🇲🇴": {
+		"nome": "Bandeira de Macau, RAE da China",
+		"palavras": "bandeira, Macau, RAE da China, país, nacionalidade, MO"
+	},
+	"🇲🇵": {
+		"nome": "Bandeira de Ilhas Marianas do Norte",
+		"palavras": "bandeira, Ilhas Marianas do Norte, país, nacionalidade, MP"
+	},
+	"🇲🇶": {
+		"nome": "Bandeira de Martinica",
+		"palavras": "bandeira, Martinica, país, nacionalidade, MQ"
+	},
+	"🇲🇷": {
+		"nome": "Bandeira de Mauritânia",
+		"palavras": "bandeira, Mauritânia, país, nacionalidade, MR"
+	},
+	"🇲🇸": {
+		"nome": "Bandeira de Montserrat",
+		"palavras": "bandeira, Montserrat, país, nacionalidade, MS"
+	},
+	"🇲🇹": {
+		"nome": "Bandeira de Malta",
+		"palavras": "bandeira, Malta, país, nacionalidade, MT"
+	},
+	"🇲🇺": {
+		"nome": "Bandeira de Maurício",
+		"palavras": "bandeira, Maurício, país, nacionalidade, MU"
+	},
+	"🇲🇻": {
+		"nome": "Bandeira de Maldivas",
+		"palavras": "bandeira, Maldivas, país, nacionalidade, MV"
+	},
+	"🇲🇼": {
+		"nome": "Bandeira de Malaui",
+		"palavras": "bandeira, Malaui, país, nacionalidade, MW"
+	},
+	"🇲🇽": {
+		"nome": "Bandeira do México",
+		"palavras": "bandeira,  méxico, país, nacionalidade"
+	},
+	"🇲🇾": {
+		"nome": "Bandeira de Malásia",
+		"palavras": "bandeira, Malásia, país, nacionalidade, MY"
+	},
+	"🇲🇿": {
+		"nome": "Bandeira de Moçambique",
+		"palavras": "bandeira, Moçambique, país, nacionalidade, MZ"
+	},
+	"🇳🇦": {
+		"nome": "Bandeira de Namíbia",
+		"palavras": "bandeira, Namíbia, país, nacionalidade, NA"
+	},
+	"🇳🇨": {
+		"nome": "Bandeira de Nova Caledônia",
+		"palavras": "bandeira, Nova Caledônia, país, nacionalidade, NC"
+	},
+	"🇳🇪": {
+		"nome": "Bandeira de Níger",
+		"palavras": "bandeira, Níger, país, nacionalidade, NE"
+	},
+	"🇳🇫": {
+		"nome": "Bandeira de Ilha Norfolk",
+		"palavras": "bandeira, Ilha Norfolk, país, nacionalidade, NF"
+	},
+	"🇳🇬": {
+		"nome": "Bandeira de Nigéria",
+		"palavras": "bandeira, Nigéria, país, nacionalidade, NG"
+	},
+	"🇳🇮": {
+		"nome": "Bandeira de Nicarágua",
+		"palavras": "bandeira, Nicarágua, país, nacionalidade, NI"
+	},
+	"🇳🇱": {
+		"nome": "Bandeira dos Países Baixos",
+		"palavras": "bandeira, s países baixos, país, nacionalidade"
+	},
+	"🇳🇴": {
+		"nome": "Bandeira de Noruega",
+		"palavras": "bandeira, Noruega, país, nacionalidade, NO"
+	},
+	"🇳🇵": {
+		"nome": "Bandeira de Nepal",
+		"palavras": "bandeira, Nepal, país, nacionalidade, NP"
+	},
+	"🇳🇷": {
+		"nome": "Bandeira de Nauru",
+		"palavras": "bandeira, Nauru, país, nacionalidade, NR"
+	},
+	"🇳🇺": {
+		"nome": "Bandeira de Niue",
+		"palavras": "bandeira, Niue, país, nacionalidade, NU"
+	},
+	"🇳🇿": {
+		"nome": "Bandeira da Nova Zelândia",
+		"palavras": "bandeira,  nova zelândia, país, nacionalidade"
+	},
+	"🇴🇲": {
+		"nome": "Bandeira de Omã",
+		"palavras": "bandeira, Omã, país, nacionalidade, OM"
+	},
+	"🇵🇦": {
+		"nome": "Bandeira de Panamá",
+		"palavras": "bandeira, Panamá, país, nacionalidade, PA"
+	},
+	"🇵🇪": {
+		"nome": "Bandeira de Peru",
+		"palavras": "bandeira, Peru, país, nacionalidade, PE"
+	},
+	"🇵🇫": {
+		"nome": "Bandeira de Polinésia Francesa",
+		"palavras": "bandeira, Polinésia Francesa, país, nacionalidade, PF"
+	},
+	"🇵🇬": {
+		"nome": "Bandeira de Papua-Nova Guiné",
+		"palavras": "bandeira, Papua-Nova Guiné, país, nacionalidade, PG"
+	},
+	"🇵🇭": {
+		"nome": "Bandeira de Filipinas",
+		"palavras": "bandeira, Filipinas, país, nacionalidade, PH"
+	},
+	"🇵🇰": {
+		"nome": "Bandeira de Paquistão",
+		"palavras": "bandeira, Paquistão, país, nacionalidade, PK"
+	},
+	"🇵🇱": {
+		"nome": "Bandeira de Polônia",
+		"palavras": "bandeira, Polônia, país, nacionalidade, PL"
+	},
+	"🇵🇲": {
+		"nome": "Bandeira de São Pedro e Miquelão",
+		"palavras": "bandeira, São Pedro e Miquelão, país, nacionalidade, PM"
+	},
+	"🇵🇳": {
+		"nome": "Bandeira de Ilhas Pitcairn",
+		"palavras": "bandeira, Ilhas Pitcairn, país, nacionalidade, PN"
+	},
+	"🇵🇷": {
+		"nome": "Bandeira de Porto Rico",
+		"palavras": "bandeira, Porto Rico, país, nacionalidade, PR"
+	},
+	"🇵🇸": {
+		"nome": "Bandeira de Territórios palestinos",
+		"palavras": "bandeira, Territórios palestinos, país, nacionalidade, PS"
+	},
+	"🇵🇹": {
+		"nome": "Bandeira de Portugal",
+		"palavras": "bandeira,  portugal, país, nacionalidade"
+	},
+	"🇵🇼": {
+		"nome": "Bandeira de Palau",
+		"palavras": "bandeira, Palau, país, nacionalidade, PW"
+	},
+	"🇵🇾": {
+		"nome": "Bandeira de Paraguai",
+		"palavras": "bandeira, Paraguai, país, nacionalidade, PY"
+	},
+	"🇶🇦": {
+		"nome": "Bandeira de Catar",
+		"palavras": "bandeira, Catar, país, nacionalidade, QA"
+	},
+	"🇷🇪": {
+		"nome": "Bandeira de Reunião",
+		"palavras": "bandeira, Reunião, país, nacionalidade, RE"
+	},
+	"🇷🇴": {
+		"nome": "Bandeira de Romênia",
+		"palavras": "bandeira, Romênia, país, nacionalidade, RO"
+	},
+	"🇷🇸": {
+		"nome": "Bandeira de Sérvia",
+		"palavras": "bandeira, Sérvia, país, nacionalidade, RS"
+	},
+	"🇷🇺": {
+		"nome": "Bandeira da Rússia",
+		"palavras": "bandeira,  rússia, país, nacionalidade"
+	},
+	"🇷🇼": {
+		"nome": "Bandeira de Ruanda",
+		"palavras": "bandeira, Ruanda, país, nacionalidade, RW"
+	},
+	"🇸🇦": {
+		"nome": "Bandeira da Arábia Saudita",
+		"palavras": "bandeira,  arábia saudita, país, nacionalidade"
+	},
+	"🇸🇧": {
+		"nome": "Bandeira de Ilhas Salomão",
+		"palavras": "bandeira, Ilhas Salomão, país, nacionalidade, SB"
+	},
+	"🇸🇨": {
+		"nome": "Bandeira de Seicheles",
+		"palavras": "bandeira, Seicheles, país, nacionalidade, SC"
+	},
+	"🇸🇩": {
+		"nome": "Bandeira de Sudão",
+		"palavras": "bandeira, Sudão, país, nacionalidade, SD"
+	},
+	"🇸🇪": {
+		"nome": "Bandeira de Suécia",
+		"palavras": "bandeira, Suécia, país, nacionalidade, SE"
+	},
+	"🇸🇬": {
+		"nome": "Bandeira de Singapura",
+		"palavras": "bandeira, Singapura, país, nacionalidade, SG"
+	},
+	"🇸🇭": {
+		"nome": "Bandeira de Santa Helena",
+		"palavras": "bandeira, Santa Helena, país, nacionalidade, SH"
+	},
+	"🇸🇮": {
+		"nome": "Bandeira de Eslovênia",
+		"palavras": "bandeira, Eslovênia, país, nacionalidade, SI"
+	},
+	"🇸🇯": {
+		"nome": "Bandeira de Svalbard e Jan Mayen",
+		"palavras": "bandeira, Svalbard e Jan Mayen, país, nacionalidade, SJ"
+	},
+	"🇸🇰": {
+		"nome": "Bandeira de Eslováquia",
+		"palavras": "bandeira, Eslováquia, país, nacionalidade, SK"
+	},
+	"🇸🇱": {
+		"nome": "Bandeira de Serra Leoa",
+		"palavras": "bandeira, Serra Leoa, país, nacionalidade, SL"
+	},
+	"🇸🇲": {
+		"nome": "Bandeira de San Marino",
+		"palavras": "bandeira, San Marino, país, nacionalidade, SM"
+	},
+	"🇸🇳": {
+		"nome": "Bandeira de Senegal",
+		"palavras": "bandeira, Senegal, país, nacionalidade, SN"
+	},
+	"🇸🇴": {
+		"nome": "Bandeira de Somália",
+		"palavras": "bandeira, Somália, país, nacionalidade, SO"
+	},
+	"🇸🇷": {
+		"nome": "Bandeira de Suriname",
+		"palavras": "bandeira, Suriname, país, nacionalidade, SR"
+	},
+	"🇸🇸": {
+		"nome": "Bandeira de Sudão do Sul",
+		"palavras": "bandeira, Sudão do Sul, país, nacionalidade, SS"
+	},
+	"🇸🇹": {
+		"nome": "Bandeira de São Tomé e Príncipe",
+		"palavras": "bandeira, São Tomé e Príncipe, país, nacionalidade, ST"
+	},
+	"🇸🇻": {
+		"nome": "Bandeira de El Salvador",
+		"palavras": "bandeira, El Salvador, país, nacionalidade, SV"
+	},
+	"🇸🇽": {
+		"nome": "Bandeira de Sint Maarten",
+		"palavras": "bandeira, Sint Maarten, país, nacionalidade, SX"
+	},
+	"🇸🇾": {
+		"nome": "Bandeira de Síria",
+		"palavras": "bandeira, Síria, país, nacionalidade, SY"
+	},
+	"🇸🇿": {
+		"nome": "Bandeira de Essuatíni",
+		"palavras": "bandeira, Essuatíni, país, nacionalidade, SZ"
+	},
+	"🇹🇦": {
+		"nome": "Bandeira de Tristão da Cunha",
+		"palavras": "bandeira, Tristão da Cunha, país, nacionalidade, TA"
+	},
+	"🇹🇨": {
+		"nome": "Bandeira de Ilhas Turcas e Caicos",
+		"palavras": "bandeira, Ilhas Turcas e Caicos, país, nacionalidade, TC"
+	},
+	"🇹🇩": {
+		"nome": "Bandeira de Chade",
+		"palavras": "bandeira, Chade, país, nacionalidade, TD"
+	},
+	"🇹🇫": {
+		"nome": "Bandeira de Territórios Franceses do Sul",
+		"palavras": "bandeira, Territórios Franceses do Sul, país, nacionalidade, TF"
+	},
+	"🇹🇬": {
+		"nome": "Bandeira de Togo",
+		"palavras": "bandeira, Togo, país, nacionalidade, TG"
+	},
+	"🇹🇭": {
+		"nome": "Bandeira de Tailândia",
+		"palavras": "bandeira, Tailândia, país, nacionalidade, TH"
+	},
+	"🇹🇯": {
+		"nome": "Bandeira de Tadjiquistão",
+		"palavras": "bandeira, Tadjiquistão, país, nacionalidade, TJ"
+	},
+	"🇹🇰": {
+		"nome": "Bandeira de Tokelau",
+		"palavras": "bandeira, Tokelau, país, nacionalidade, TK"
+	},
+	"🇹🇱": {
+		"nome": "Bandeira de Timor-Leste",
+		"palavras": "bandeira, Timor-Leste, país, nacionalidade, TL"
+	},
+	"🇹🇲": {
+		"nome": "Bandeira de Turcomenistão",
+		"palavras": "bandeira, Turcomenistão, país, nacionalidade, TM"
+	},
+	"🇹🇳": {
+		"nome": "Bandeira de Tunísia",
+		"palavras": "bandeira, Tunísia, país, nacionalidade, TN"
+	},
+	"🇹🇴": {
+		"nome": "Bandeira de Tonga",
+		"palavras": "bandeira, Tonga, país, nacionalidade, TO"
+	},
+	"🇹🇷": {
+		"nome": "Bandeira de Turquia",
+		"palavras": "bandeira, Turquia, país, nacionalidade, TR"
+	},
+	"🇹🇹": {
+		"nome": "Bandeira de Trinidad e Tobago",
+		"palavras": "bandeira, Trinidad e Tobago, país, nacionalidade, TT"
+	},
+	"🇹🇻": {
+		"nome": "Bandeira de Tuvalu",
+		"palavras": "bandeira, Tuvalu, país, nacionalidade, TV"
+	},
+	"🇹🇼": {
+		"nome": "Bandeira de Taiwan",
+		"palavras": "bandeira, Taiwan, país, nacionalidade, TW"
+	},
+	"🇹🇿": {
+		"nome": "Bandeira de Tanzânia",
+		"palavras": "bandeira, Tanzânia, país, nacionalidade, TZ"
+	},
+	"🇺🇦": {
+		"nome": "Bandeira da Ucrânia",
+		"palavras": "bandeira,  ucrânia, país, nacionalidade"
+	},
+	"🇺🇬": {
+		"nome": "Bandeira de Uganda",
+		"palavras": "bandeira, Uganda, país, nacionalidade, UG"
+	},
+	"🇺🇲": {
+		"nome": "Bandeira de Ilhas Menores Distantes dos EUA",
+		"palavras": "bandeira, Ilhas Menores Distantes dos EUA, país, nacionalidade, UM"
+	},
+	"🇺🇸": {
+		"nome": "Bandeira dos Estados Unidos",
+		"palavras": "bandeira, s estados unidos, país, nacionalidade"
+	},
+	"🇺🇾": {
+		"nome": "Bandeira de Uruguai",
+		"palavras": "bandeira, Uruguai, país, nacionalidade, UY"
+	},
+	"🇺🇿": {
+		"nome": "Bandeira de Uzbequistão",
+		"palavras": "bandeira, Uzbequistão, país, nacionalidade, UZ"
+	},
+	"🇻🇦": {
+		"nome": "Bandeira de Cidade do Vaticano",
+		"palavras": "bandeira, Cidade do Vaticano, país, nacionalidade, VA"
+	},
+	"🇻🇨": {
+		"nome": "Bandeira de São Vicente e Granadinas",
+		"palavras": "bandeira, São Vicente e Granadinas, país, nacionalidade, VC"
+	},
+	"🇻🇪": {
+		"nome": "Bandeira de Venezuela",
+		"palavras": "bandeira, Venezuela, país, nacionalidade, VE"
+	},
+	"🇻🇬": {
+		"nome": "Bandeira de Ilhas Virgens Britânicas",
+		"palavras": "bandeira, Ilhas Virgens Britânicas, país, nacionalidade, VG"
+	},
+	"🇻🇮": {
+		"nome": "Bandeira de Ilhas Virgens Americanas",
+		"palavras": "bandeira, Ilhas Virgens Americanas, país, nacionalidade, VI"
+	},
+	"🇻🇳": {
+		"nome": "Bandeira de Vietnã",
+		"palavras": "bandeira, Vietnã, país, nacionalidade, VN"
+	},
+	"🇻🇺": {
+		"nome": "Bandeira de Vanuatu",
+		"palavras": "bandeira, Vanuatu, país, nacionalidade, VU"
+	},
+	"🇼🇫": {
+		"nome": "Bandeira de Wallis e Futuna",
+		"palavras": "bandeira, Wallis e Futuna, país, nacionalidade, WF"
+	},
+	"🇼🇸": {
+		"nome": "Bandeira de Samoa",
+		"palavras": "bandeira, Samoa, país, nacionalidade, WS"
+	},
+	"🇽🇰": {
+		"nome": "Bandeira de Kosovo",
+		"palavras": "bandeira, Kosovo, país, nacionalidade, XK"
+	},
+	"🇾🇪": {
+		"nome": "Bandeira de Iêmen",
+		"palavras": "bandeira, Iêmen, país, nacionalidade, YE"
+	},
+	"🇾🇹": {
+		"nome": "Bandeira de Mayotte",
+		"palavras": "bandeira, Mayotte, país, nacionalidade, YT"
+	},
+	"🇿🇦": {
+		"nome": "Bandeira da África do Sul",
+		"palavras": "bandeira,  áfrica do sul, país, nacionalidade"
+	},
+	"🇿🇲": {
+		"nome": "Bandeira de Zâmbia",
+		"palavras": "bandeira, Zâmbia, país, nacionalidade, ZM"
+	},
+	"🇿🇼": {
+		"nome": "Bandeira de Zimbábue",
+		"palavras": "bandeira, Zimbábue, país, nacionalidade, ZW"
+	}
+}

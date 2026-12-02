@@ -1,0 +1,77 @@
+{
+	"name": "HeadCircles",
+    "mapFile": "headcircles.gif",
+	"colors":  [
+		{
+			"colorKey": "#224466",
+			"reference": "occipital",
+			"tooltip": "região occipital do crânio",
+			"action": "place"
+		},
+		{
+			"colorKey": "#556677",
+			"reference": "left leg",
+			"action": "place"
+		},
+		{
+			"colorKey": "#010101",
+			"reference": "woman",
+			"action": "click"
+		}
+	],
+	"groups": [
+		{
+			"reference": "tronco",
+			"groups": [
+				{
+					"reference": "torax"
+				},
+				{
+					"reference": "abdomen"
+				}
+			]
+		},
+		{
+			"reference": "head",
+			"groups": [
+				{
+					"reference": "occiptal"
+				},
+				{
+					"reference": "parental"
+				},
+				{
+					"reference": "left eye"
+				},
+				{
+					"reference": "right eye"
+				},
+				{
+					"reference": "ears"
+				}
+			]
+		},
+		{
+			"reference": "eyes",
+			"groups": [
+				{
+					"reference": "left eye"
+				},
+				{
+					"reference": "right eye"
+				}
+			]
+		},
+		{
+			"reference": "ears",
+			"groups": [
+				{
+					"reference": "left ear"
+				},
+				{
+					"reference": "right ear"
+				}
+			]
+		}
+	],
+}

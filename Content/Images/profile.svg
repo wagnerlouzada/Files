@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   width="512px"
+   height="512px"
+   style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+   id="svg14"
+   sodipodi:docname="profile.svg"
+   inkscape:version="1.0.2 (e86c870879, 2021-01-15, custom)">
+  <metadata
+     id="metadata20">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs18" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1317"
+     inkscape:window-height="813"
+     id="namedview16"
+     showgrid="false"
+     inkscape:zoom="1.2314263"
+     inkscape:cx="256"
+     inkscape:cy="256"
+     inkscape:window-x="1171"
+     inkscape:window-y="513"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg14" />
+  <g
+     id="g4"
+     style="fill:#d45500">
+    <path
+       style="opacity:0.998;fill:#d45500"
+       fill="#1e88e5"
+       d="m 132.5,-0.5 c 82,0 164,0 246,0 75.331,13.3313 119.665,57.6646 133,133 0,82 0,164 0,246 -13.335,75.335 -57.669,119.669 -133,133 -82,0 -164,0 -246,0 -74.8742,-13.208 -119.2076,-57.208 -133,-132 0,-82.667 0,-165.333 0,-248 13.7924,-74.7925 58.1258,-118.7925 133,-132 z"
+       id="path2" />
+  </g>
+  <g
+     id="g8">
+    <path
+       style="opacity:1"
+       fill="#fefefe"
+       d="M 244.5,65.5 C 292.352,63.4853 325.185,84.4853 343,128.5C 353.408,167.943 343.574,201.443 313.5,229C 274.818,256.303 236.152,256.303 197.5,229C 168.434,202.466 158.267,169.966 167,131.5C 180.149,94.5118 205.982,72.5118 244.5,65.5 Z"
+       id="path6" />
+  </g>
+  <g
+     id="g12">
+    <path
+       style="opacity:1"
+       fill="#fefefe"
+       d="M 334.5,257.5 C 347.115,256.898 358.115,260.731 367.5,269C 412.515,313.706 427.682,366.873 413,428.5C 407.188,436.827 399.354,442.327 389.5,445C 300.167,445.667 210.833,445.667 121.5,445C 106.667,440.833 97.1667,431.333 93,416.5C 85.6534,356.179 104.153,305.679 148.5,265C 160.107,257.887 172.44,256.554 185.5,261C 223.513,285.421 263.513,289.088 305.5,272C 315.021,266.573 324.688,261.739 334.5,257.5 Z"
+       id="path10" />
+  </g>
+</svg>

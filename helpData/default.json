@@ -1,0 +1,17 @@
+{
+  "blocks": [
+    {
+      "type": "header",
+      "data": {
+        "text": "Smart Images",
+        "level": 1
+      }
+    },
+    {
+      "type": "paragraph",
+      "data" : {
+        "text": "Utilize este resurso para criar, melhorar ou expandir as informações."
+      }
+    }
+  ]
+}

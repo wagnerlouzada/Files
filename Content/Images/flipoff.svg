@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   viewBox="0.00 0.00 24.00 24.00"
+   id="svg6"
+   sodipodi:docname="flipon.svg"
+   inkscape:version="1.0.2 (e86c870879, 2021-01-15, custom)">
+  <path
+     fill="#000000"
+     fill-opacity="0.361"
+     d="M 6.4405343,7.3495629 C 6.7725046,6.574694 9.4006038,-1.8197204 11.184943,1.7963349 a 0.25718643,0.1979529 30.485357 0 1 0.02766,0.1033158 V 21.323033 q 0,1.975916 -2.1301432,2.053403 l -5.6296586,0.193717 a 2.849412,2.6603835 0 0 1 -2.7110909,-3.7452 Q 3.8401001,13.380626 6.4405343,7.3495629 Z"
+     id="path4-7"
+     style="fill:#ffffff;fill-opacity:1;stroke-width:1.33654" />
+  <metadata
+     id="metadata12">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1895"
+     inkscape:window-height="1368"
+     id="namedview8"
+     showgrid="false"
+     inkscape:zoom="24.282683"
+     inkscape:cx="12.071186"
+     inkscape:cy="14.979617"
+     inkscape:window-x="656"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg6"
+     inkscape:document-rotation="0" />
+  <path
+     fill="#000000"
+     fill-opacity="0.361"
+     d="m 17.552263,7.3155966 c -0.338522,-0.774869 -3.018494,-9.169283 -4.838054,-5.5532277 a 0.1988965,0.26101851 61.358848 0 0 -0.02822,0.1033159 V 21.289068 q 0,1.975916 2.172188,2.053403 l 5.740782,0.193717 a 2.905653,2.6603835 0 0 0 2.764602,-3.7452 Q 20.204018,13.346661 17.552256,7.3155966 Z"
+     id="path4"
+     style="fill:#ffffff;fill-opacity:0.50498337;stroke-width:1.34966" />
+</svg>

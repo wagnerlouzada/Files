@@ -1,0 +1,264 @@
+<template>
+    <div>
+        <h2>Actors - Master/Detail</h2>
+        <div v-for="item in items" :key="item.id">
+            <div>
+                
+                <span>{{ item.Id }} </span>
+                
+
+                <span>{{ item.TenantId }} </span>
+                
+
+                <span>{{ item.Email }} </span>
+                
+
+                <span>{{ item.DateName }} </span>
+                
+
+                <span>{{ item.DateValue }} </span>
+                
+
+                <span>{{ item.ExtraPropertyName }} </span>
+                
+
+                <span>{{ item.ExtraPropertyValue }} </span>
+                
+
+                <span>{{ item.PaperType }} </span>
+                
+
+                <span>{{ item.Info }} </span>
+                
+
+                <span>{{ item.Parms }} </span>
+                
+
+                <span>{{ item.LocationId }} </span>
+                
+
+                <span>{{ item.Status }} </span>
+                
+
+                <span>{{ item.IdentityCode }} </span>
+                
+
+                <span>{{ item.Phone }} </span>
+                
+
+                <span>{{ item.PhoneData }} </span>
+                
+
+                <span>{{ item.Paper }} </span>
+                
+
+                <span>{{ item.PaperData }} </span>
+                
+
+                <span>{{ item.Name }} </span>
+                
+
+                <span>{{ item.Soundex }} </span>
+                
+
+                <span>{{ item.Longitude }} </span>
+                
+
+                <span>{{ item.Latitude }} </span>
+                
+
+                <span>{{ item.Altitude }} </span>
+                
+
+                <span>{{ item.Documents }} </span>
+                
+
+                <span>{{ item.ActorAddresses }} </span>
+                
+
+                <span>{{ item.ActorDiagnosis }} </span>
+                
+
+                <span>{{ item.ActorRelationsActorFather }} </span>
+                
+
+                <span>{{ item.ActorRelationsActorSon }} </span>
+                
+
+                <span>{{ item.ActorRoles }} </span>
+                
+
+                <span>{{ item.ActorUser }} </span>
+                
+
+                <span>{{ item.ObjectTags }} </span>
+                
+
+                <span>{{ item.TransactionActors }} </span>
+                
+
+                <span>{{ item.TransactionProducts }} </span>
+                
+
+                <span>{{ item.Transactions }} </span>
+                
+
+                <span>{{ item.UserProfiles }} </span>
+                
+
+                <span>{{ item.TransactionHistory }} </span>
+                
+
+                <span>{{ item.CreateUser }} </span>
+                
+
+                <span>{{ item.UpdateUser }} </span>
+                
+
+                <span>{{ item.CreateDate }} </span>
+                
+
+                <span>{{ item.LastUpdate }} </span>
+                <button @click="select(item)">Detalhes</button>
+            </div>
+        </div>
+        <div v-if="selected">
+            <h3>Detalhes</h3>
+            
+            <div><strong>Chave:</strong> {{ selected.Id }}</div>
+            
+
+            <div><strong>TenantId:</strong> {{ selected.TenantId }}</div>
+            
+
+            <div><strong>Email:</strong> {{ selected.Email }}</div>
+            
+
+            <div><strong>DateName:</strong> {{ selected.DateName }}</div>
+            
+
+            <div><strong>DateValue:</strong> {{ selected.DateValue }}</div>
+            
+
+            <div><strong>ExtraPropertyName:</strong> {{ selected.ExtraPropertyName }}</div>
+            
+
+            <div><strong>ExtraPropertyValue:</strong> {{ selected.ExtraPropertyValue }}</div>
+            
+
+            <div><strong>PaperType:</strong> {{ selected.PaperType }}</div>
+            
+
+            <div><strong>Info:</strong> {{ selected.Info }}</div>
+            
+
+            <div><strong>Parms:</strong> {{ selected.Parms }}</div>
+            
+
+            <div><strong>LocationId:</strong> {{ selected.LocationId }}</div>
+            
+
+            <div><strong>Status:</strong> {{ selected.Status }}</div>
+            
+
+            <div><strong>IdentityCode:</strong> {{ selected.IdentityCode }}</div>
+            
+
+            <div><strong>Phone:</strong> {{ selected.Phone }}</div>
+            
+
+            <div><strong>PhoneData:</strong> {{ selected.PhoneData }}</div>
+            
+
+            <div><strong>Paper:</strong> {{ selected.Paper }}</div>
+            
+
+            <div><strong>PaperData:</strong> {{ selected.PaperData }}</div>
+            
+
+            <div><strong>Name:</strong> {{ selected.Name }}</div>
+            
+
+            <div><strong>Soundex:</strong> {{ selected.Soundex }}</div>
+            
+
+            <div><strong>Longitude:</strong> {{ selected.Longitude }}</div>
+            
+
+            <div><strong>Latitude:</strong> {{ selected.Latitude }}</div>
+            
+
+            <div><strong>Altitude:</strong> {{ selected.Altitude }}</div>
+            
+
+            <div><strong>Documents:</strong> {{ selected.Documents }}</div>
+            
+
+            <div><strong>ActorAddresses:</strong> {{ selected.ActorAddresses }}</div>
+            
+
+            <div><strong>ActorDiagnosis:</strong> {{ selected.ActorDiagnosis }}</div>
+            
+
+            <div><strong>ActorRelationsActorFather:</strong> {{ selected.ActorRelationsActorFather }}</div>
+            
+
+            <div><strong>ActorRelationsActorSon:</strong> {{ selected.ActorRelationsActorSon }}</div>
+            
+
+            <div><strong>ActorRoles:</strong> {{ selected.ActorRoles }}</div>
+            
+
+            <div><strong>ActorUser:</strong> {{ selected.ActorUser }}</div>
+            
+
+            <div><strong>ObjectTags:</strong> {{ selected.ObjectTags }}</div>
+            
+
+            <div><strong>TransactionActors:</strong> {{ selected.TransactionActors }}</div>
+            
+
+            <div><strong>TransactionProducts:</strong> {{ selected.TransactionProducts }}</div>
+            
+
+            <div><strong>Transactions:</strong> {{ selected.Transactions }}</div>
+            
+
+            <div><strong>UserProfiles:</strong> {{ selected.UserProfiles }}</div>
+            
+
+            <div><strong>TransactionHistory:</strong> {{ selected.TransactionHistory }}</div>
+            
+
+            <div><strong>Criado por:</strong> {{ selected.CreateUser }}</div>
+            
+
+            <div><strong>Atualizado por:</strong> {{ selected.UpdateUser }}</div>
+            
+
+            <div><strong>Criado em:</strong> {{ selected.CreateDate }}</div>
+            
+
+            <div><strong>Atualizado em:</strong> {{ selected.LastUpdate }}</div>
+        </div>
+    </div>
+</template>
+
+<script>
+    export default {
+        data() {
+            return {
+                items: [],
+                selected: null
+            }
+        },
+        mounted() {
+            // carregar items
+        },
+        methods: {
+            select(item) {
+                this.selected = item;
+            }
+        }
+    }
+</script>

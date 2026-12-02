@@ -1,0 +1,37 @@
+<template>
+<div>
+<h2>{{EntityName}} - Master/Detail</h2>
+<div v-for="item in items" :key="item.id">
+<div>
+{{#EachAttribute}}
+<span>{{ item.{{Name}} }} </span>
+{{/EachAttribute}}
+<button @click="select(item)">Detalhes</button>
+</div>
+</div>
+<div v-if="selected">
+<h3>Detalhes</h3>
+{{#EachAttribute}}
+<div><strong>{{Label}}:</strong> {{ selected.{{Name}} }}</div>
+{{/EachAttribute}}
+</div>
+</div>
+</template>
+<script>
+export default {
+data() {
+return {
+items: [],
+selected: null
+}
+},
+mounted() {
+// carregar items
+},
+methods: {
+select(item) {
+this.selected = item;
+}
+}
+}
+</script>

@@ -1,0 +1,261 @@
+<template>
+    <div>
+        <h2>Lista de Actors</h2>
+        <table>
+            <thead>
+                <tr>
+                    
+                    <th>Chave</th>
+                    
+
+                    <th>TenantId</th>
+                    
+
+                    <th>Email</th>
+                    
+
+                    <th>DateName</th>
+                    
+
+                    <th>DateValue</th>
+                    
+
+                    <th>ExtraPropertyName</th>
+                    
+
+                    <th>ExtraPropertyValue</th>
+                    
+
+                    <th>PaperType</th>
+                    
+
+                    <th>Info</th>
+                    
+
+                    <th>Parms</th>
+                    
+
+                    <th>LocationId</th>
+                    
+
+                    <th>Status</th>
+                    
+
+                    <th>IdentityCode</th>
+                    
+
+                    <th>Phone</th>
+                    
+
+                    <th>PhoneData</th>
+                    
+
+                    <th>Paper</th>
+                    
+
+                    <th>PaperData</th>
+                    
+
+                    <th>Name</th>
+                    
+
+                    <th>Soundex</th>
+                    
+
+                    <th>Longitude</th>
+                    
+
+                    <th>Latitude</th>
+                    
+
+                    <th>Altitude</th>
+                    
+
+                    <th>Documents</th>
+                    
+
+                    <th>ActorAddresses</th>
+                    
+
+                    <th>ActorDiagnosis</th>
+                    
+
+                    <th>ActorRelationsActorFather</th>
+                    
+
+                    <th>ActorRelationsActorSon</th>
+                    
+
+                    <th>ActorRoles</th>
+                    
+
+                    <th>ActorUser</th>
+                    
+
+                    <th>ObjectTags</th>
+                    
+
+                    <th>TransactionActors</th>
+                    
+
+                    <th>TransactionProducts</th>
+                    
+
+                    <th>Transactions</th>
+                    
+
+                    <th>UserProfiles</th>
+                    
+
+                    <th>TransactionHistory</th>
+                    
+
+                    <th>Criado por</th>
+                    
+
+                    <th>Atualizado por</th>
+                    
+
+                    <th>Criado em</th>
+                    
+
+                    <th>Atualizado em</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr v-for="item in items" :key="item.id">
+                    
+                    <td>{{ item.Id }}</td>
+                    
+
+                    <td>{{ item.TenantId }}</td>
+                    
+
+                    <td>{{ item.Email }}</td>
+                    
+
+                    <td>{{ item.DateName }}</td>
+                    
+
+                    <td>{{ item.DateValue }}</td>
+                    
+
+                    <td>{{ item.ExtraPropertyName }}</td>
+                    
+
+                    <td>{{ item.ExtraPropertyValue }}</td>
+                    
+
+                    <td>{{ item.PaperType }}</td>
+                    
+
+                    <td>{{ item.Info }}</td>
+                    
+
+                    <td>{{ item.Parms }}</td>
+                    
+
+                    <td>{{ item.LocationId }}</td>
+                    
+
+                    <td>{{ item.Status }}</td>
+                    
+
+                    <td>{{ item.IdentityCode }}</td>
+                    
+
+                    <td>{{ item.Phone }}</td>
+                    
+
+                    <td>{{ item.PhoneData }}</td>
+                    
+
+                    <td>{{ item.Paper }}</td>
+                    
+
+                    <td>{{ item.PaperData }}</td>
+                    
+
+                    <td>{{ item.Name }}</td>
+                    
+
+                    <td>{{ item.Soundex }}</td>
+                    
+
+                    <td>{{ item.Longitude }}</td>
+                    
+
+                    <td>{{ item.Latitude }}</td>
+                    
+
+                    <td>{{ item.Altitude }}</td>
+                    
+
+                    <td>{{ item.Documents }}</td>
+                    
+
+                    <td>{{ item.ActorAddresses }}</td>
+                    
+
+                    <td>{{ item.ActorDiagnosis }}</td>
+                    
+
+                    <td>{{ item.ActorRelationsActorFather }}</td>
+                    
+
+                    <td>{{ item.ActorRelationsActorSon }}</td>
+                    
+
+                    <td>{{ item.ActorRoles }}</td>
+                    
+
+                    <td>{{ item.ActorUser }}</td>
+                    
+
+                    <td>{{ item.ObjectTags }}</td>
+                    
+
+                    <td>{{ item.TransactionActors }}</td>
+                    
+
+                    <td>{{ item.TransactionProducts }}</td>
+                    
+
+                    <td>{{ item.Transactions }}</td>
+                    
+
+                    <td>{{ item.UserProfiles }}</td>
+                    
+
+                    <td>{{ item.TransactionHistory }}</td>
+                    
+
+                    <td>{{ item.CreateUser }}</td>
+                    
+
+                    <td>{{ item.UpdateUser }}</td>
+                    
+
+                    <td>{{ item.CreateDate }}</td>
+                    
+
+                    <td>{{ item.LastUpdate }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</template>
+
+<script>
+    export default {
+        data() {
+            return {
+                items: [] // Buscar lista de entidades
+            }
+        },
+        mounted() {
+            // Lógica para carregar lista
+        }
+    }
+</script>
+

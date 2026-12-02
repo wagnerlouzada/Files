@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   viewBox="0.00 0.00 48.00 48.00"
+   id="svg6"
+   sodipodi:docname="text.svg"
+   inkscape:version="1.0.2 (e86c870879, 2021-01-15, custom)">
+  <metadata
+     id="metadata12">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="872"
+     inkscape:window-height="480"
+     id="namedview8"
+     showgrid="false"
+     inkscape:zoom="5.229572"
+     inkscape:cx="24"
+     inkscape:cy="24"
+     inkscape:window-x="748"
+     inkscape:window-y="274"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg6" />
+  <path
+     fill="#000000"
+     d="   M 8.19 10.69   C 8.36 6.93 12.76 6.89 15.42 7.01   A 0.73 0.72 10.4 0 0 16.15 6.51   C 17.83 1.27 29.99 1.42 31.90 6.53   Q 32.08 7.01 32.60 7.00   C 37.04 6.92 39.95 7.33 39.97 12.36   Q 40.04 24.89 39.98 37.41   C 39.96 41.01 38.57 42.94 34.93 42.97   Q 24.25 43.05 13.58 42.97   C 11.07 42.95 8.12 41.90 8.07 39.19   Q 7.73 20.74 8.19 10.69   Z   M 28.97 7.45   A 1.44 1.44 0.0 0 0 27.53 6.01   L 20.47 6.01   A 1.44 1.44 0.0 0 0 19.03 7.45   L 19.03 7.55   A 1.44 1.44 0.0 0 0 20.47 8.99   L 27.53 8.99   A 1.44 1.44 0.0 0 0 28.97 7.55   L 28.97 7.45   Z   M 11.00 11.30   L 11.00 38.75   A 1.25 1.25 0.0 0 0 12.25 40.00   L 35.62 40.00   A 1.38 1.37 0.0 0 0 37.00 38.63   L 37.00 11.50   A 1.50 1.50 0.0 0 0 35.50 10.00   L 31.92 10.00   Q 31.32 10.00 30.90 10.43   C 28.54 12.87 23.00 11.99 19.76 12.01   Q 19.19 12.02 18.76 11.63   Q 15.89 9.05 11.80 10.24   Q 11.00 10.47 11.00 11.30   Z"
+     id="path2"
+     style="fill:#ffffff" />
+  <path
+     fill="#000000"
+     d="   M 26.87 31.03   L 21.05 30.98   A 0.79 0.79 0.0 0 0 20.27 31.65   Q 20.13 32.54 19.71 33.32   A 1.46 1.46 0.0 0 1 17.07 32.09   L 22.55 18.06   A 1.55 1.55 0.0 0 1 25.44 18.06   L 31.03 32.36   A 0.99 0.98 -19.6 0 1 30.41 33.66   L 29.38 34.00   Q 28.64 34.24 28.35 33.52   L 27.54 31.49   A 0.74 0.73 -10.2 0 0 26.87 31.03   Z   M 22.09 27.45   A 0.40 0.40 0.0 0 0 22.47 27.99   L 25.49 28.01   A 0.40 0.40 0.0 0 0 25.87 27.48   L 24.38 23.37   A 0.40 0.40 0.0 0 0 23.63 23.37   L 22.09 27.45   Z"
+     id="path4"
+     style="fill:#ffffff" />
+</svg>

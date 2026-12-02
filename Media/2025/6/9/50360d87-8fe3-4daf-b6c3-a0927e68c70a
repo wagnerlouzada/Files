@@ -1,0 +1,36 @@
+<template>
+  <div>
+    <h2>Editar::::: {{ EntityName }}</h2>
+    <form @submit.prevent="update">
+      {{#EachAttribute}}
+      <div>
+        <label>{{ Label }}:</label>
+        <input v-model="form.{{Name}}" type="text" />
+      </div>
+      {{/EachAttribute}}
+      <button type="submit">Atualizar</button>
+    </form>
+  </div>
+</template>
+<script>
+export default {
+  props: ['id'],
+  data() {
+    return {
+      form: {
+{{#EachAttribute}}
+{{Name}}: '',
+{{/EachAttribute}}
+      },
+    };
+  },
+  mounted() {
+    // Buscar dados com this.id
+  },
+  methods: {
+    update() {
+      console.log('Atualizar:', this.form);
+    },
+  },
+};
+</script>

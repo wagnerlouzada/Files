@@ -1,0 +1,100 @@
+{
+	"name": "HeadClean",
+	"skinFile": "HeadClean.png",
+	"colorMap": "Head",
+	"title": "Prancha lmpa de cabeça para exemplo",
+	"scale":1,	
+	"toolbars": [
+		{
+			"name": "agent",
+			"tools": [
+				{
+					"name": "virus",
+					"icon": "virus.png",
+					"action": "place"
+				},
+				{
+					"name": "fungo",
+					"icon": "fungo.png",
+					"action": "place"
+				},
+				{
+					"name": "bactheria",
+					"icon": "bacteria.png",
+					"action": "place",
+					"tools": [
+						{
+							"name": "coco",
+							"icon": "coco.png",
+							"action": "click"
+						},
+						{
+							"name": "staphilo",
+							"icon": "staphilo.png"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "symptoms",
+			"tools": [
+				{
+					"name": "pain",
+					"icon": "dor.png",
+					"action": "place",
+					"tools": [
+						{
+							"name": "extreme pain",
+							"icon": "xtrm.png"
+						},
+						{
+							"name": "calm",
+							"icon": "calm.png"
+						}
+					]
+				} 
+			]
+		},
+		{
+			"name": "treatment",
+			"tools": [
+				{
+					"name": "medicament",
+					"icon": "comprimido.png",
+					"action": "place"
+				},
+				{
+					"name": "oil",
+					"icon": "unguento.png",
+					"action": "place"
+				}
+			]
+		}
+	],
+	"actions": [
+		{
+			"event": "click",
+			"action": "load",
+			"param": "$reference"
+		},
+		{
+			"event": "place",
+			"toolbar": "symptom",
+			"action": "getIDC",
+			"param": "$tool"
+		},
+		{
+			"event": "place",
+			"toolbar": "agent",
+			"action": "getIDC",
+			"param": "$tool"
+		},
+		{
+			"event": "place",
+			"toolbar": "treatment",
+			"action": "getProc",
+			"param": "$tool"
+		}
+	]
+}
