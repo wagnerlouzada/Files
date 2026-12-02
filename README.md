@@ -1,1 +1,1 @@
-DAdos para JNZ - esta separado para possibilitar storages distintos
+Dados para JNZ - esta separado para possibilitar storages distintos
